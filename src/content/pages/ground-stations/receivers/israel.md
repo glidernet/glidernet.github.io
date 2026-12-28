@@ -19,6 +19,6 @@ breadcrumb:
 
 | No. | APRS name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
-|  | [LLBS](http://ognrange.onglide.com/#LLBS) | Currently testing in Israel |  | [range](http://ognrange.glidernet.org/#LLBS) | [Nir](mailto:ngetter@gmail.com?subject=OGN%20receiver:%20LLBS) |
-|  | [LLMG](http://ognrange.onglide.com/#LLMG) | Meggido Gliding Club |  | [range](http://ognrange.glidernet.org/#LLMG) | [Boris Lyadov](mailto:borisldv@gmail.com?subject=OGN%20receiver:Meggido%20Tower) |
-|  | [BSCTY](http://ognrange.onglide.com/#BSCTY) | Negev Gliding club on Beer Sheva |  | [range](http://ognrange.glidernet.org/#BSCTY) | [Nir](mailto:ngetter@gmail.com?subject=OGN%20receiver:BSCTY) |
+|  | [LLBS](http://ognrange.onglide.com/#LLBS) | Currently testing in Israel |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LLBS" alt="Status for LLBS" loading="lazy" /> | [Nir](mailto:ngetter@gmail.com?subject=OGN%20receiver:%20LLBS) |
+|  | [LLMG](http://ognrange.onglide.com/#LLMG) | Meggido Gliding Club |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LLMG" alt="Status for LLMG" loading="lazy" /> | [Boris Lyadov](mailto:borisldv@gmail.com?subject=OGN%20receiver:Meggido%20Tower) |
+|  | [BSCTY](http://ognrange.onglide.com/#BSCTY) | Negev Gliding club on Beer Sheva |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=BSCTY" alt="Status for BSCTY" loading="lazy" /> | [Nir](mailto:ngetter@gmail.com?subject=OGN%20receiver:BSCTY) |

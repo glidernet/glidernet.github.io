@@ -20,4 +20,4 @@ breadcrumb:
 | No. | APRS name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
-|  | [USMAN](http://ognrange.onglide.com/#USMAN) | Receiver located at club <http://atsk-sapsan.ru> . Now reciever in the test mode. |  | [range](http://ognrange.glidernet.org/#USMAN) | [Alexander](mailto:digi@front.ru?subject=OGN%20receiver:%20USMAN) |
+|  | [USMAN](http://ognrange.onglide.com/#USMAN) | Receiver located at club <http://atsk-sapsan.ru> . Now reciever in the test mode. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=USMAN" alt="Status for USMAN" loading="lazy" /> | [Alexander](mailto:digi@front.ru?subject=OGN%20receiver:%20USMAN) |

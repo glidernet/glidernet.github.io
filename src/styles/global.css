@@ -317,11 +317,14 @@ h3 {
   font-size: 0.98rem;
 }
 
-.prose,
 .page,
 .lede,
 .site-footer {
   overflow-wrap: anywhere;
+}
+
+.prose {
+  overflow-wrap: break-word;
 }
 
 .prose :where(p, ul, ol, table, pre, blockquote) {
@@ -347,6 +350,29 @@ code {
   margin: 0.8rem 0 1.1rem;
   background: transparent;
   border: 0;
+}
+
+.prose img.receiver-status {
+  display: inline-block;
+  margin: 0;
+  height: 24px;
+  width: auto;
+  max-width: none;
+  max-height: none;
+  vertical-align: middle;
+}
+
+.page-wide .prose table th:first-child,
+.page-wide .prose table td:first-child {
+  display: none;
+}
+
+.page-wide .prose table th:nth-child(2),
+.page-wide .prose table td:nth-child(2),
+.page-wide .prose table th:nth-child(5),
+.page-wide .prose table td:nth-child(5) {
+  white-space: nowrap;
+  width: 1%;
 }
 
 .prose pre,
@@ -580,6 +606,23 @@ code {
     color: var(--muted);
     font-size: 0.8rem;
     margin-bottom: 0.15rem;
+  }
+
+  .page-wide .prose table th:first-child,
+  .page-wide .prose table td:first-child {
+    display: none;
+  }
+
+  .page-wide .prose table th:nth-child(2),
+  .page-wide .prose table td:nth-child(2),
+  .page-wide .prose table th:nth-child(5),
+  .page-wide .prose table td:nth-child(5) {
+    white-space: normal;
+    width: auto;
+  }
+
+  .prose td img.receiver-status {
+    height: 24px;
   }
 }
 

@@ -19,6 +19,6 @@ breadcrumb:
 
 | No. | APRS name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
-|  | [VAPOGCP](http://ognrange.onglide.com/#VAPOGCP) | Receiver located at Gliding Centre Pune, Rpi 2B+ RTL-SDR V3 |  | [range](http://ognrange.glidernet.org/#VAPOGCP) | [S N](mailto:srinivas@aeroclubofpune.in?subject=OGN%20receiver:%20VAPOGCP) |
+|  | [VAPOGCP](http://ognrange.onglide.com/#VAPOGCP) | Receiver located at Gliding Centre Pune, Rpi 2B+ RTL-SDR V3 |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=VAPOGCP" alt="Status for VAPOGCP" loading="lazy" /> | [S N](mailto:srinivas@aeroclubofpune.in?subject=OGN%20receiver:%20VAPOGCP) |
 
 - [List of receivers](/ground-stations/receivers/)

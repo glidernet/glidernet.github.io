@@ -19,6 +19,6 @@ breadcrumb:
 
 | No. | APRS name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
-|  | [BISS](http://ognrange.onglide.com/#BISS) | RaspberryPi receiver located at glider field Sandskeid, 15km sout-east of Reykjavik |  | [range](http://ognrange.glidernet.org/#BISS) | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20BISS) |
-|  | [Moso](http://ognrange.onglide.com/#Moso) | RaspberryPi receiver located in Mosfellsbaer, 12km north east of Reykjavik |  | [range](http://ognrange.glidernet.org/#Moso) | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20Moso) |
-|  | [Skalholt](http://ognrange.onglide.com/#Skalholt) | RaspberryPi receiver located 4km nw of Skálholt, 12km west of Flúdir in south-west of Iceland |  | [range](http://ognrange.glidernet.org/#Skalholt) | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20Skalholt) |
+|  | [BISS](http://ognrange.onglide.com/#BISS) | RaspberryPi receiver located at glider field Sandskeid, 15km sout-east of Reykjavik |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=BISS" alt="Status for BISS" loading="lazy" /> | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20BISS) |
+|  | [Moso](http://ognrange.onglide.com/#Moso) | RaspberryPi receiver located in Mosfellsbaer, 12km north east of Reykjavik |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Moso" alt="Status for Moso" loading="lazy" /> | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20Moso) |
+|  | [Skalholt](http://ognrange.onglide.com/#Skalholt) | RaspberryPi receiver located 4km nw of Skálholt, 12km west of Flúdir in south-west of Iceland |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Skalholt" alt="Status for Skalholt" loading="lazy" /> | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20Skalholt) |

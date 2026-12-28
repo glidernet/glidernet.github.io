@@ -19,4 +19,4 @@ breadcrumb:
 
 | No. | APRS name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
-|  | [WARJ](http://ognrange.onglide.com/#WARJ) | Receiver near WAHH/WARJ/WIIJ Adisutjipto Airport Yogyakarta. Cubieboard 2, RTL-SDR, and homebrew antenna |  | [range](http://ognrange.glidernet.org/#WARJ) | [kusri hatmoyo](mailto:kusri.hatmoyo@gmail.com?subject=OGN%20receiver:WARJ) |
+|  | [WARJ](http://ognrange.onglide.com/#WARJ) | Receiver near WAHH/WARJ/WIIJ Adisutjipto Airport Yogyakarta. Cubieboard 2, RTL-SDR, and homebrew antenna |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=WARJ" alt="Status for WARJ" loading="lazy" /> | [kusri hatmoyo](mailto:kusri.hatmoyo@gmail.com?subject=OGN%20receiver:WARJ) |
