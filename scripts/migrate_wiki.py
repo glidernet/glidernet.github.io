@@ -28,7 +28,7 @@ ROUTE_PREFIX = [
     ("/docs/developers", "/developers"),
     ("/docs/trackers", "/pilots/trackers"),
     ("/docs/faq", "/about/faq"),
-    ("/live-tracking", "/live-and-apps"),
+    ("/live-tracking", "/apps"),
     ("/community/ideas", "/about/ideas"),
 ]
 
@@ -96,7 +96,7 @@ COUNTRY_TITLES = {
 
 SECTION_LABELS = {
     "about": "About",
-    "live-and-apps": "Live & Apps",
+    "apps": "Apps",
     "pilots": "Pilots",
     "ground-stations": "Ground Stations",
     "developers": "Developers",
@@ -154,8 +154,8 @@ def section_of(route: str) -> str:
         if route in ("/contact/", "/terms/", "/privacy/"):
             return "about"
         return "about"
-    if route.startswith("/live-and-apps"):
-        return "live-and-apps"
+    if route.startswith("/apps"):
+        return "apps"
     if route.startswith("/pilots"):
         return "pilots"
     if route.startswith("/ground-stations"):
@@ -592,7 +592,7 @@ def main() -> None:
                 "/developers/clients/": "Client libraries",
                 "/ground-stations/installation/other-boards/": "Other board installation",
                 "/ground-stations/reliability/": "Receiver reliability",
-                "/live-and-apps/": "Live tracking",
+                "/apps/": "Live tracking",
                 "/pilots/": "Pilots",
                 "/about/faq/": "Frequently asked questions",
                 "/terms/": "Terms of use",

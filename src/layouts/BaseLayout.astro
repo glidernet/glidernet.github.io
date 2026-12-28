@@ -27,14 +27,16 @@ const pathname = Astro.url.pathname.endsWith("/")
   : `${Astro.url.pathname}/`;
 
 const nav = [
+  { href: "/", label: "Home", match: "/" },
   { href: "/pilots/", label: "Pilots", match: "/pilots" },
-  { href: "/live-and-apps/", label: "Apps", match: "/live-and-apps" },
+  { href: "/apps/", label: "Apps", match: "/apps" },
   { href: "/ground-stations/", label: "Ground Stations", match: "/ground-stations" },
   { href: "/developers/", label: "Developers", match: "/developers" },
   { href: "/about/", label: "About", match: "/about" },
 ];
 
 function isCurrent(match: string) {
+  if (match === "/") return pathname === "/";
   return pathname === `${match}/` || pathname.startsWith(`${match}/`);
 }
 

@@ -1,0 +1,134 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import apps from "../../data/apps.json";
+
+const kinds = [...new Set(apps.map((app) => app.kind))].sort();
+---
+
+<BaseLayout
+  title="Apps"
+  description="Live OGN map, logbooks, and apps that use or publish OGN data."
+  section="apps"
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "Apps", href: "/apps/" },
+  ]}
+  wide
+>
+  <h1>Apps</h1>
+  <p class="lede">
+    Watch traffic on the official live map, then browse websites and apps that use OGN data.
+    Publisher status is taken from <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt">tocalls.txt</a> and <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md">Publishing_to_OGN.md</a>.
+  </p>
+  <p class="hero-actions">
+    <a class="btn btn-primary" href="https://live.glidernet.org">Open live.glidernet.org</a>
+    <a class="btn btn-secondary" href="/apps/using-live-data/">Phone and map notes</a>
+    <a class="btn btn-secondary" href="/apps/competitions/">Competition tracking</a>
+  </p>
+
+  <section class="live-url-options" aria-labelledby="live-url-heading">
+    <h2 id="live-url-heading">Custom live map links</h2>
+    <p>
+      The official live map is <a href="https://live.glidernet.org/">live.glidernet.org</a>.
+      Add options after <code>#</code> to open a chosen view.
+    </p>
+    <details>
+      <summary>Live map URL options</summary>
+      <table>
+        <thead>
+          <tr><th>Option</th><th>Meaning</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>c=latitude,longitude</code></td><td>Map centre</td></tr>
+          <tr><td><code>w=0</code></td><td>Hide the warning window</td></tr>
+          <tr><td><code>z=</code></td><td>Zoom level</td></tr>
+          <tr><td><code>o=1</code></td><td>Show offline aircraft</td></tr>
+          <tr><td><code>m=</code></td><td>Map type: <code>s</code> satellite, <code>h</code> hybrid, <code>r</code> roadmap, <code>t</code> relief</td></tr>
+          <tr><td><code>b=lat_max,lat_min,lon_max,lon_min</code></td><td>Map bounds</td></tr>
+          <tr><td><code>s=1</code></td><td>Fit the map automatically</td></tr>
+          <tr><td><code>l=</code></td><td>Layers: <code>v</code> wind, <code>p</code> pressure, <code>z</code> airspaces, <code>a</code> airports, <code>r</code> receivers</td></tr>
+          <tr><td><code>u=i</code></td><td>Imperial units</td></tr>
+          <tr><td><code>p=</code></td><td>Path length. Default is 5 minutes. <code>p=2</code> is 10 minutes. <code>p=3</code> shows all points.</td></tr>
+          <tr><td><code>n=0</code></td><td>Hide the side panel</td></tr>
+          <tr><td><code>t=</code></td><td>URL of a JSON task file</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Example:
+        <a href="https://live.glidernet.org/#c=44.84593,5.83412&amp;z=6&amp;o=1&amp;b=46.3069,42.5792,11.0471,0.5003&amp;l=pr&amp;w=0&amp;p=2&amp;t=http://cunimb.fr/tasks_example.txt">open this live map view</a>.
+      </p>
+      <p>A task file looks like this:</p>
+      <pre><code>{`{"tasks": [
+{"name": "15m", "color": "0000FF", "legs": [ [47.3,1.55],["L",3000],[48.2,2.3],["C",30000],[47.5,-1.3],["C",50000],[47.3,1.5],["L",1000] ] },
+{"name": "standard","color": "00FF00","legs": [ [47.2,1.55],["Q180",3000],[46.5,2.3],["Q",10000],[46.5,-0.2],["Q",10000],[47,-0.2],["Q",10000],[47.2,1.5],["Q180",3000] ] },
+{"name": "open","color": "000000","legs": [ [47.25,1.6],["L",3000],[48,3],["C",500],[46,3],["C",500],[47.22,1.6],["L",1000] ],"wlist": ["DD1111", "DD2222", "DD3333", "DD4444"]}
+]}`}</code></pre>
+      <p>
+        <a href="http://www.spsys.demon.co.uk/software/cup2ogn.exe">cup2ogn.exe</a> can generate a task file from a SeeYou <code>.CUC</code> or <code>.CUP</code> file.
+      </p>
+    </details>
+  </section>
+
+  <div class="filters">
+    <input id="app-search" type="search" placeholder="Search apps and websites" />
+    <select id="app-kind">
+      <option value="">All types</option>
+      {kinds.map((kind) => <option value={kind}>{kind}</option>)}
+    </select>
+    <select id="app-publish">
+      <option value="">Any publisher status</option>
+      <option value="yes">Publishes to OGN</option>
+      <option value="no">Uses OGN data only</option>
+    </select>
+  </div>
+
+  <div class="app-grid" id="app-grid">
+    {
+      apps.map((app) => (
+        <article
+          class="app-card"
+          data-name={`${app.name} ${app.summary}`.toLowerCase()}
+          data-kind={app.kind}
+          data-publish={app.publishes ? "yes" : "no"}
+        >
+          <h2>
+            <a href={app.url}>{app.name}</a>
+          </h2>
+          <p>{app.summary}</p>
+          <p>
+            <span class="badge">{app.kind}</span>
+            {app.publishes ? (
+              <span class="badge badge-publish">Publishes to OGN · {app.tocall}</span>
+            ) : (
+              <span class="badge">Uses OGN data</span>
+            )}
+          </p>
+          {app.publisherNote && <p>{app.publisherNote}</p>}
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<script>
+  const search = document.getElementById("app-search") as HTMLInputElement | null;
+  const kind = document.getElementById("app-kind") as HTMLSelectElement | null;
+  const publish = document.getElementById("app-publish") as HTMLSelectElement | null;
+  const cards = [...document.querySelectorAll<HTMLElement>("#app-grid .app-card")];
+
+  function apply() {
+    const q = (search?.value || "").trim().toLowerCase();
+    const k = kind?.value || "";
+    const p = publish?.value || "";
+    for (const card of cards) {
+      const okQ = !q || (card.dataset.name || "").includes(q);
+      const okK = !k || card.dataset.kind === k;
+      const okP = !p || card.dataset.publish === p;
+      card.hidden = !(okQ && okK && okP);
+    }
+  }
+
+  search?.addEventListener("input", apply);
+  kind?.addEventListener("change", apply);
+  publish?.addEventListener("change", apply);
+</script>

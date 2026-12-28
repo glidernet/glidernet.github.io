@@ -1,16 +1,16 @@
 ---
 title: "Using live OGN data on phones and maps"
 description: "Using APRSDroid on Android (2015)."
-path: "/live-and-apps/using-live-data/"
-section: "live-and-apps"
+path: "/apps/using-live-data/"
+section: "apps"
 layout: "article"
 breadcrumb:
   - label: "Home"
     href: "/"
   - label: "Apps"
-    href: "/live-and-apps/"
+    href: "/apps/"
   - label: "Using live OGN data"
-    href: "/live-and-apps/using-live-data/"
+    href: "/apps/using-live-data/"
 ---
 
 ## For Android Users

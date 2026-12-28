@@ -54,34 +54,34 @@ breadcrumb:
 | 27.03.2015 |  |  | X |  | Flarm Technology GmbH suggests OGN send all raw (encrypted) data to the TrackingServer and enables OGN access to the TackingServer service |
 | 28.03.2015 | X |  |  |  | OGN clarifies that they neither used nor wanted the access to the TrackingServer |
 | 12.04.2015 | X |  |  |  | OGN receiver update v0.2.2 - first stable release for Flarm v6 |
-| 14.04.2015 | X |  |  |  | [OGN devices db](http://ddb.glidernet.org/) includes 1000 devices |
+| 14.04.2015 | X |  |  |  | [OGN devices db](https://ddb.glidernet.org/) includes 1000 devices |
 | 08.05.2015 |  | X |  |  | Jetvision releases a active 23dbi OGN antenna[8] |
 | 27.06.2015 | X |  |  |  | OGN receiver update v0.2.3 - increased sensitivity |
-| 19.07.2015 | X |  |  |  | [OGN devices db](http://ddb.glidernet.org/) includes 3000 devices |
+| 19.07.2015 | X |  |  |  | [OGN devices db](https://ddb.glidernet.org/) includes 3000 devices |
 | 05.09.2015 |  | X |  |  | > 400 OGN receivers working |
 | 25.10.2015 | X |  |  |  | OGN receiver update v0.2.4 - optional strict opt-in using data from OGN DDB |
 | 03.12.2015 |  |  |  | X | OGN is used for [live tracking & scoring](https://www.facebook.com/OpenGliderNetwork/photos/a.720173984748592.1073741828.719041031528554/852139134885409/?type=3&theater) of Gliding Parallel Race at [Dubai FAI World Air Games](https://www.wagdubai.ae) |
 | 16.12.2015 |  |  |  | X | 1000 likes on [OGN Facebook page](https://www.facebook.com/OpenGliderNetwork/) |
-| 16.12.2015 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 4000 devices |
+| 16.12.2015 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 4000 devices |
 | 22.04.2016 |  | X |  |  | > 500 OGN receivers working |
-| 24.04.2016 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 5000 devices |
+| 24.04.2016 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 5000 devices |
 | 22.06.2016 |  | X |  |  | > 600 OGN receivers working |
-| 27.06.2016 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 6000 devices |
+| 27.06.2016 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 6000 devices |
 | 29.08.2016 | X |  |  |  | OGN receiver update v0.2.5 - optional local OGN DDB and more receiver stats |
-| 02.10.2016 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 7000 devices |
+| 02.10.2016 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 7000 devices |
 | 01.02.2017 |  |  |  | X | OGN is mandatory for all competing gliders during the "2nd FAI World 13.5 metre Class Gliding Championship"[9] |
 | 25.02.2017 |  | X |  |  | German online shop [segelflugbedarf24.de](http://shop.segelflugbedarf24.de/Airport-equipment/OGN/OGN-station-antenna::1692.html?language=en) is offering the 9dB antenna |
 | 01.04.2017 |  |  | X |  | Without prior notice from Flarm Technology GmbH the encryption keys are changed, so Flarms are not visible for OGN anymore |
 | 01.04.2017 | X |  |  |  | OGN receiver update v0.2.6 - updated decryption keys |
-| 15.04.2017 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 8000 devices |
+| 15.04.2017 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 8000 devices |
 | 13.05.2017 |  | X |  |  | > 800 OGN receivers working |
-| 16.06.2017 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 9000 devices |
+| 16.06.2017 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 9000 devices |
 | 17.07.2017 |  |  |  | X | 1000 members subscribed to OGN google discussion group forum |
-| 25.09.2017 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 10000 devices |
-| 12.06.2018 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 15000 devices |
+| 25.09.2017 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 10000 devices |
+| 12.06.2018 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 15000 devices |
 | 12.06.2019 |  |  |  | X | EASA gives an award to OGN for their contribution to the safety on aviation |
 | 12.03.2024 |  |  |  | X | FLARM implements a new radio protocol/format OGN release version 0.3.0 to be compliant |
-| 12.03.2025 |  |  |  | X | [OGN devices db](http://ddb.glidernet.org/) includes 30000 devices |
+| 12.03.2025 |  |  |  | X | [OGN devices db](https://ddb.glidernet.org/) includes 30000 devices |
 | 12.03.2025 |  |  |  | X | OGN release version 0.3.3 to support Flarm, OGNTP, FANET, ADS-B and ADS-L |
 | 12.04.2025 |  |  |  | X | OGN becomes part of the EASA ADS-L coalition |
 

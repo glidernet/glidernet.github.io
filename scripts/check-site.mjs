@@ -31,7 +31,7 @@ const publicFiles = new Set(
 );
 
 const problems = [];
-const banned = [/www\.glidernet\.org/i, /\bMatrix\b/, /matrix\.org/i, /matrix\.to/i, /\bIRC\b/, /libera\.chat/i, /freenode/i, /webchat/i, /wiki\.glidernet\.org/i, /ognproject\.wdfiles\.com/i];
+const banned = [/www\.glidernet\.org/i, /\bMatrix\b/, /matrix\.org/i, /matrix\.to/i, /\bIRC\b/, /libera\.chat/i, /freenode/i, /webchat/i, /wiki\.glidernet\.org/i, /ognproject\.wdfiles\.com/i, /\/live-and-apps\//, /http:\/\/ddb\.glidernet\.org/i];
 
 for (const file of htmlFiles) {
   const html = await readFile(file, "utf8");
@@ -54,7 +54,9 @@ for (const file of htmlFiles) {
 const required = [
   "/",
   "/about/",
-  "/live-and-apps/",
+  "/apps/",
+  "/apps/using-live-data/",
+  "/apps/competitions/",
   "/pilots/",
   "/ground-stations/",
   "/ground-stations/receivers/france/",

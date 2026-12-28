@@ -649,20 +649,20 @@
     ]
   },
   {
-    "path": "/live-and-apps/",
+    "path": "/apps/",
     "title": "Live tracking",
     "description": "Using APRSDroid on Android (2015).",
-    "section": "live-and-apps",
+    "section": "apps",
     "sources": [
       "for-android-users",
       "stats"
     ]
   },
   {
-    "path": "/live-and-apps/competitions/",
+    "path": "/apps/competitions/",
     "title": "Competition tracking",
     "description": "Live competition tracking tools and task setup (updated Aug 2026).",
-    "section": "live-and-apps",
+    "section": "apps",
     "sources": [
       "wiki:competition-tracking"
     ]

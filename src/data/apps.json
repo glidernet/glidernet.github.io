@@ -7,7 +7,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Official display of the OGN feed. Not listed as a publishing TOCALL."
+    "publisherNote": "Official display of the OGN feed."
   },
   {
     "name": "OGN Range",
@@ -47,7 +47,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live display."
   },
   {
     "name": "Glidertracker",
@@ -57,7 +57,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live display."
   },
   {
     "name": "KTrax",
@@ -67,7 +67,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live display."
   },
   {
     "name": "navplan.ch",
@@ -77,7 +77,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live display."
   },
   {
     "name": "GlideAndSeek",
@@ -87,7 +87,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live display."
   },
   {
     "name": "Airgaze",
@@ -97,7 +97,17 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live display."
+  },
+  {
+    "name": "SafeSky Live",
+    "url": "https://live.safesky.app/",
+    "kind": "Website",
+    "summary": "Live traffic from SafeSky, OGN, and other feed providers.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display."
   },
   {
     "name": "SafeSky",
@@ -240,6 +250,86 @@
     "publisherNote": "tocalls.txt lists OGNXCS for XCSoar Cloud."
   },
   {
+    "name": "KTrax Logbook",
+    "url": "http://www.kisstech.ch/logbook/",
+    "kind": "Website",
+    "summary": "Takeoffs and landings with launch method detection.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a logbook."
+  },
+  {
+    "name": "Ibisek Logbook",
+    "url": "https://logbook.ibisek.com/",
+    "kind": "Website",
+    "summary": "Flight logbook using OGN data.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a logbook."
+  },
+  {
+    "name": "SkyHop",
+    "url": "https://skyhop.org/archive.html",
+    "kind": "Website",
+    "summary": "Online logbook that uses OGN data.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a logbook."
+  },
+  {
+    "name": "FLARM Live Range Analyzer",
+    "url": "http://www.kisstech.ch/flarm-liverange/",
+    "kind": "Website",
+    "summary": "Transmit-performance analysis from OGN receiver signal strength, with a SAR list.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as an analysis tool."
+  },
+  {
+    "name": "OGN viewer",
+    "url": "https://play.google.com/store/apps/details?id=com.meisterschueler.ognviewer",
+    "kind": "App",
+    "summary": "Android live viewer for OGN traffic.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live app."
+  },
+  {
+    "name": "Radar2",
+    "url": "https://play.google.com/store/apps/details?id=adn.Radar2.Free",
+    "kind": "App",
+    "summary": "Tracker and anti-collision app.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live app."
+  },
+  {
+    "name": "Aufwind",
+    "url": "https://apps.apple.com/de/app/aufwind-glider-tracker/id1526313985?l=en",
+    "kind": "App",
+    "summary": "iPhone live viewer for OGN.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live app."
+  },
+  {
+    "name": "XAstir",
+    "url": "http://xastir.sourceforge.net",
+    "kind": "App",
+    "summary": "Desktop APRS client that can connect to an OGN server.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as PC software."
+  },
+  {
     "name": "ognLogBook",
     "url": "https://ognlogbook.com/",
     "kind": "Website",
@@ -247,7 +337,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a logbook."
   },
   {
     "name": "APRSDroid",
@@ -257,7 +347,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Wiki setup guide tells users to disable position reporting. No publishing TOCALL."
+    "publisherNote": "Wiki setup guide tells users to disable position reporting."
   },
   {
     "name": "XCguide",
@@ -267,7 +357,7 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app. No publishing TOCALL in tocalls.txt."
+    "publisherNote": "Listed on the wiki as a live app."
   },
   {
     "name": "Capturs",

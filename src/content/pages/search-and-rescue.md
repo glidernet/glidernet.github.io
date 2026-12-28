@@ -51,7 +51,7 @@ If you find a possible match, record the exact time zone, last known position, l
 
 # What to do before facing a situation like this
 
-- Register your FLARM or OGN tracker in <http://ddb.glidernet.org/> and keep it up-to-date.
+- Register your FLARM or OGN tracker in <https://ddb.glidernet.org/> and keep it up-to-date.
 - If you don't want to be tracked, prefer setting the OGN's "I don't want this device to be tracked" rather than FLARM's (hardware) "No track" option
 - Be sure you give the right person your cell phone number
 - Fly with a cell phone switched On and with sufficient battery. Keep your cell phone attached to you and not to the glider (in case you have to bail out)

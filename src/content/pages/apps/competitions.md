@@ -1,16 +1,16 @@
 ---
 title: "Competition tracking"
 description: "Live competition tracking tools and task setup (updated Aug 2026)."
-path: "/live-and-apps/competitions/"
-section: "live-and-apps"
+path: "/apps/competitions/"
+section: "apps"
 layout: "article"
 breadcrumb:
   - label: "Home"
     href: "/"
   - label: "Apps"
-    href: "/live-and-apps/"
+    href: "/apps/"
   - label: "Competition tracking"
-    href: "/live-and-apps/competitions/"
+    href: "/apps/competitions/"
 ---
 
 This section explains how you can use OGN to track a gliding competition live.
