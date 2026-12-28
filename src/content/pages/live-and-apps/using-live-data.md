@@ -7,7 +7,7 @@ layout: "article"
 breadcrumb:
   - label: "Home"
     href: "/"
-  - label: "Live & Apps"
+  - label: "Apps"
     href: "/live-and-apps/"
   - label: "Using live OGN data"
     href: "/live-and-apps/using-live-data/"

@@ -27,11 +27,11 @@ const pathname = Astro.url.pathname.endsWith("/")
   : `${Astro.url.pathname}/`;
 
 const nav = [
-  { href: "/about/", label: "About", match: "/about" },
-  { href: "/live-and-apps/", label: "Live & Apps", match: "/live-and-apps" },
   { href: "/pilots/", label: "Pilots", match: "/pilots" },
+  { href: "/live-and-apps/", label: "Apps", match: "/live-and-apps" },
   { href: "/ground-stations/", label: "Ground Stations", match: "/ground-stations" },
   { href: "/developers/", label: "Developers", match: "/developers" },
+  { href: "/about/", label: "About", match: "/about" },
 ];
 
 function isCurrent(match: string) {

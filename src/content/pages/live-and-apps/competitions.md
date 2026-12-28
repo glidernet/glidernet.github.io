@@ -7,7 +7,7 @@ layout: "article"
 breadcrumb:
   - label: "Home"
     href: "/"
-  - label: "Live & Apps"
+  - label: "Apps"
     href: "/live-and-apps/"
   - label: "Competition tracking"
     href: "/live-and-apps/competitions/"
