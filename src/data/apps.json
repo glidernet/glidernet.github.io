@@ -56,7 +56,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display.",
     "contactLabel": "per@qvarforth.se",
     "contactHref": "mailto:per@qvarforth.se"
   },
@@ -68,7 +67,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display.",
     "contactLabel": "lukasluecking@yahoo.de",
     "contactHref": "mailto:lukasluecking@yahoo.de"
   },
@@ -80,7 +78,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display.",
     "contactLabel": "gewesp@gmail.com",
     "contactHref": "mailto:gewesp@gmail.com"
   },
@@ -92,7 +89,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display.",
     "contactLabel": "info@navplan.ch",
     "contactHref": "mailto:info@navplan.ch"
   },
@@ -104,7 +100,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display.",
     "contactLabel": "support@glideandseek.com",
     "contactHref": "mailto:support@glideandseek.com"
   },
@@ -115,8 +110,7 @@
     "summary": "Gliding traffic and weather webcams.",
     "uses": true,
     "publishes": false,
-    "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "tocall": null
   },
   {
     "name": "SafeSky Live",
@@ -126,7 +120,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display.",
     "contactLabel": "SafeSky support",
     "contactHref": "https://www.safesky.app/support"
   },
