@@ -784,7 +784,7 @@ Download the correct version for you device from the list on this page:
 
 This image needs to be copied to a suitably sized SD card using a disk imaging program (see the instruction for the PI for help)
 
-It is also possible that you will need to update the firmware on your device to allow it to boot from an SD card. There are instructions on how to do this on the web, or email ku.oc.raceulbelttil|8813kr-assilem#ku.oc.raceulbelttil|8813kr-assilem if you need help.
+It is also possible that you will need to update the firmware on your device to allow it to boot from an SD card. There are instructions on how to do this on the web, or email [melissa-rk3188@littlebluecar.co.uk](mailto:melissa-rk3188@littlebluecar.co.uk) if you need help.
 
 The SDR Stick and the Ethernet plug into the normal looking USB port on the short side of the device. I used a powered HUB as it didn't appear to power both my Ethernet adapter and the RTL card properly.
 

@@ -27,7 +27,7 @@ Pilotaware also have an active forum on the subject and detailed new build instr
 
 ---
 
-This example uses the same transmitter as in the PilotAware device itself, giving a ready made, purpose designed solution. PilotAware are supportive of us doing this and have agreed to provide it (they call it the Bridge) at heavily discounted price for this purpose, circa £40, if you email them at this special email address moc.erawatolip|NGO#moc.erawatolip|NGO.
+This example uses the same transmitter as in the PilotAware device itself, giving a ready made, purpose designed solution. PilotAware are supportive of us doing this and have agreed to provide it (they call it the Bridge) at heavily discounted price for this purpose, circa £40, if you email them at this special email address [OGN@pilotaware.com](mailto:OGN@pilotaware.com).
 
 This approach offers a number of substantial advantages, not only is it physically very simple as it just plugs straight into the RPi GPIO socket but it also ensures we comply with the important transmitted power and bandwidth regulations on this radio band.
 

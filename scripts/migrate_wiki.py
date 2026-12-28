@@ -324,19 +324,17 @@ def remove_matrix(text: str) -> str:
 
 
 def decode_obfuscated_email(text: str) -> str:
-    # gro.tenredilg|tcatnoc -> contact@glidernet.org (reversed)
+    # Wikidot reverses the address and writes @ as |, often duplicated after #.
+    # moc.mralf|ofni#moc.mralf|ofni -> info@flarm.com
     def repl(match: re.Match) -> str:
-        raw = match.group(0)
-        cleaned = raw.replace("|", "").replace("#", "")
-        return cleaned[::-1]
+        half = match.group(0).split("#", 1)[0]
+        return half[::-1].replace("|", "@")
 
-    text = re.sub(
-        r"[a-z0-9.|#-]*gro\.tenredilg\|tcatnoc[a-z0-9.|#-]*",
-        "contact@glidernet.org",
+    return re.sub(
+        r"[A-Za-z0-9._%+-]+\|[A-Za-z0-9._%+-]+#[A-Za-z0-9._%+-]+\|[A-Za-z0-9._%+-]+",
+        repl,
         text,
-        flags=re.I,
     )
-    return text
 
 
 def rewrite_images(text: str, name_map: dict[str, str]) -> str:
