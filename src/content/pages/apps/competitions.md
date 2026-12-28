@@ -236,9 +236,4 @@ This sections compares the different tracking tools and their features.
 | Can display multiple tasks for different classes at same time | Yes | No | Yes | Yes | Yes | Gliders | Yes | Yes (Pro): Presenter mode draws the tasks of all classes on the map at the same time, each in its class colour. The normal view shows one task at a time, but can additionally display the gliders of the other classes |
 | Open Source | No | No | [Yes](https://github.com/glidernet/ogn-live) | No | No | [Yes](https://github.com/ifly7charlie/onglide) | No | No |
 
-## Software tools for tracking
-
-### CUP to OGN converter
-
-Here you can find a JAVA based CUP to OGN (JSON) task file converter.  
-[cupToOGN-Task](https://github.com/ubx/cupToOGN-Task)
+Task display on OGN Live, including CUP to OGN converters, is on the [OGN Live guide](/apps/OGNLive/).
