@@ -687,15 +687,6 @@
     ]
   },
   {
-    "path": "/pilots/igc-logs/",
-    "title": "IGC logs",
-    "description": "IGC flight logs, 24-hour availability and privacy limits.",
-    "section": "pilots",
-    "sources": [
-      "igc"
-    ]
-  },
-  {
     "path": "/pilots/privacy/",
     "title": "Opt In / Opt Out",
     "description": "How pilots opt in or out of tracking and identification.",

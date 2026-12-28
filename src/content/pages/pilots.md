@@ -16,7 +16,6 @@ Register your aircraft in the Device Database if you want to choose how it appea
 - Device Database: [ddb.glidernet.org](https://ddb.glidernet.org)
 - [Find your FLARM or device ID](/pilots/find-your-id/)
 - [Privacy, opt-in and opt-out](/pilots/privacy/)
-- [IGC logs](/pilots/igc-logs/)
 - [OGN trackers](/pilots/trackers/)
 - [ADS-L](/pilots/trackers/ads-l/)
 - [Live map](https://live.glidernet.org)
