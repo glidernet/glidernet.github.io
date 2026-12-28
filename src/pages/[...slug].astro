@@ -1,6 +1,8 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ReceiverFilter from "../components/ReceiverFilter.astro";
+import { loadReceiverIndex } from "../lib/receiver-index";
 
 export async function getStaticPaths() {
   const pages = await getCollection("pages");
@@ -16,6 +18,10 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const wide = entry.data.layout === "receivers";
+const isReceiverIndex = entry.data.path === "/ground-stations/receivers/";
+const receiversJson = isReceiverIndex
+  ? JSON.stringify(await loadReceiverIndex()).replace(/</g, "\\u003c")
+  : "[]";
 ---
 
 <BaseLayout
@@ -27,6 +33,8 @@ const wide = entry.data.layout === "receivers";
 >
   <article>
     <h1>{entry.data.title}</h1>
+    {wide && <ReceiverFilter mode="country" />}
+    {isReceiverIndex && <ReceiverFilter mode="index" receiversJson={receiversJson} />}
     <div class="prose">
       <Content />
     </div>

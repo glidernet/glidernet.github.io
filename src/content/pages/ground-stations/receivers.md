@@ -210,17 +210,4 @@ Statistics are for the 5 minute period preceding the time displayed.
 
 # How to edit
 
-Dear Colleagues.  
-Thank you in advance for updating the information about the OGN receivers you are hosting.  
-Please note that in order to edit this page you need to be on this WIKI's editors list. If you can, please attach some photos directly or (if you prefer) link to your photo gallery. We are all eager to see your installation!
-
-Below, a ready-to-copy-and-paste line of code for your new receiver. All you need is to to copy and paste into existing table for your country, replace the APRSNAME (with the name of your station) and put a few words for the description. Additionally you can link some photos if you wish.
-
-```
-|| || [[# APRSNAME]][*http://ognrange.onglide.com/#APRSNAME APRSNAME] || Description|| || [[image http://glidertracking.fai.org/[range](http://ognrange.glidernet.org/#APRSNAME)]] || [[[mailto:username@email?subject=OGN receiver:APRSNAME | Your Name]]] ||
-```
-
-Note: Although we have enough disk space (15Gb, which hopefully should be OK for some time;-), when attaching photos to this page, please keep their sizes "reasonable" and preferably in PNG format.  
-Thank you!
-
-Note: To reduce the load time of this page, each Country has been moved to a separate page. Thank you for your understanding.
+To add or correct a receiver, edit the country list in the website repository and open a pull request. See [how to edit this website](/contribute/).
