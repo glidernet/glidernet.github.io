@@ -11,7 +11,7 @@ breadcrumb:
     href: "/about/"
 ---
 
-# Motivation
+## Motivation
 
 We do it because we are passionate about aviation, and soaring in particular, and because it is a lot of fun.
 People of many professions and skills take part. What brings us together is gliding. Everyone can join, and everyone who joins brings something that makes **OGN** better.
@@ -19,7 +19,7 @@ People of many professions and skills take part. What brings us together is glid
 As reception coverage grows, we hope to improve safety where glider traffic meets larger aviation. Controllers often cannot see gliders on radar unless the aircraft has a transponder, which is uncommon, so OGN can be a useful alternative.
 OGN data can also help in [search and rescue](/search-and-rescue/).
 
-# How the network is organised
+## How the network is organised
 
 OGN has three tiers.
 
@@ -31,7 +31,7 @@ Pilots can choose how an aircraft appears by registering it in the [Device Datab
 
 ![OGN topology](/images/wiki/about/ogn-topology.png)
 
-# About and project pages
+## About and project pages
 
 - [History](/about/history/)
 - [News](/about/news/)
@@ -40,6 +40,5 @@ Pilots can choose how an aircraft appears by registering it in the [Device Datab
 - [Logos](/about/logos/)
 - [Press and presentations](/about/press/)
 - [Ideas](/about/ideas/)
-- [Search and Rescue](/search-and-rescue/)
 - [Contact](/contact/)
 - [How to edit this website](/contribute/)
