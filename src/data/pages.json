@@ -650,7 +650,16 @@
   },
   {
     "path": "/apps/",
-    "title": "Live tracking",
+    "title": "Apps",
+    "description": "Live OGN map, logbooks, and apps that use or publish OGN data.",
+    "section": "apps",
+    "sources": [
+      "live-tracking"
+    ]
+  },
+  {
+    "path": "/apps/APRSDroid/",
+    "title": "APRSDroid",
     "description": "Using APRSDroid on Android (2015).",
     "section": "apps",
     "sources": [

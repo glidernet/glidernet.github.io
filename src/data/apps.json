@@ -341,13 +341,13 @@
   },
   {
     "name": "APRSDroid",
-    "url": "http://aprsdroid.org",
+    "url": "/apps/APRSDroid/",
     "kind": "App",
     "summary": "Android APRS client that can display the OGN feed.",
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Wiki setup guide tells users to disable position reporting."
+    "publisherNote": "Setup guide for using APRSDroid with the OGN feed."
   },
   {
     "name": "XCguide",
