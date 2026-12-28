@@ -15,7 +15,7 @@ breadcrumb:
 
 # The map of OGN receivers
 
-An up-to-date map with all OGN receivers can be seen in the [OGN range tool](http://ognrange.glidernet.org).
+An up-to-date map with all OGN receivers can be seen in the [OGN range tool](https://range.glidernet.org/).
 
 # List of receivers by countries
 

@@ -14,7 +14,7 @@
   },
   {
     "name": "OGN Range",
-    "url": "https://ognrange.glidernet.org",
+    "url": "https://range.glidernet.org/",
     "kind": "Website",
     "summary": "Reception-range diagrams for OGN receivers.",
     "uses": true,
@@ -432,5 +432,78 @@
     "tocall": "OGNWMN",
     "contactLabel": "info@isolid.be",
     "contactHref": "mailto:info@isolid.be"
+  },
+  {
+    "name": "nmeaMixer",
+    "url": "https://nmeamixer.dev4c.fr/",
+    "kind": "App",
+    "summary": "Android app that sends FLARM, OGN, and GPS traffic to XCSoar and other flight navigation apps, and can publish the aircraft position to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNMIX",
+    "contactLabel": "nmeamixer@dev4c.fr",
+    "contactHref": "mailto:nmeamixer@dev4c.fr"
+  },
+  {
+    "name": "pgpilot",
+    "url": "https://pgpilot.app/",
+    "kind": "App",
+    "summary": "Paragliding flight instrument that can publish the pilot position to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGPGP",
+    "contactLabel": "hello@pgpilot.app",
+    "contactHref": "mailto:hello@pgpilot.app"
+  },
+  {
+    "name": "Alpium",
+    "url": "https://alpium.io/",
+    "kind": "Website",
+    "summary": "Live tracking, scoring, and safety platform for races, clubs, and flying sites.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNALP",
+    "contactLabel": "info@alpium.io",
+    "contactHref": "mailto:info@alpium.io"
+  },
+  {
+    "name": "SkySignals",
+    "url": "https://skysignals.app/",
+    "kind": "App",
+    "summary": "Android traffic app that can publish the pilot position to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNSIG",
+    "contactLabel": "vbelayev22@gmail.com",
+    "contactHref": "mailto:vbelayev22@gmail.com"
+  },
+  {
+    "name": "SITACO",
+    "url": "https://www.sitaco.de/",
+    "kind": "Website",
+    "summary": "Drone operations platform that publishes drone positions to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNSIT",
+    "contactLabel": "info@m4com.de",
+    "contactHref": "mailto:info@m4com.de"
+  },
+  {
+    "name": "eVario",
+    "url": "https://evario.variosoft.tech/",
+    "kind": "App",
+    "summary": "iPhone variometer that exchanges FLARM and OGN traffic data.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGEVARIO"
+  },
+  {
+    "name": "MyCloudbase Tracker",
+    "url": "https://mycloudbase.com/tracker/",
+    "kind": "App",
+    "summary": "Android tracking app that can send positions to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNMYC"
   }
 ]

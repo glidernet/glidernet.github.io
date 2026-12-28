@@ -419,7 +419,7 @@ def rewrite_links(text: str, slug_to_route: dict[str, str]) -> str:
             m = re.search(r"station=([^&\s]+)", original)
             if m:
                 station = m.group(1)
-                return f"[{station} range](http://ognrange.glidernet.org/#{station})"
+                return f"[{station} range](https://range.glidernet.org/#{station})"
             return label
         return match.group(0)
 
@@ -432,7 +432,7 @@ def rewrite_links(text: str, slug_to_route: dict[str, str]) -> str:
     # bare availability.php
     text = re.sub(
         r"(?<!\()availability\.php\?station=([A-Za-z0-9_-]+)",
-        r"[range](http://ognrange.glidernet.org/#\1)",
+        r"[range](https://range.glidernet.org/#\1)",
         text,
     )
     return text

@@ -365,10 +365,10 @@ Rx Threshold: 0.1mV
 
 Not mentioned parameters had the default parameter.
 
-The comparison of the [OGN coverage tool](https://ognrange.glidernet.org/) show that the simulation is quite good.  
+The comparison of the [OGN coverage tool](https://range.glidernet.org/) show that the simulation is quite good.  
 ![Coverage_Wank.jpg](/images/wiki/receiver-finding-good-location/Coverage_Wank.jpg)
 
-You can quickly check how much coverage there is in an area using either of the coverage maps [OGN coverage map (beta)](https://range.onglide.com/) or [OGN coverage tool](https://ognrange.glidernet.org/) . These tools allow you to choose different parameters to display but 'lowest altitude AGL' and 'expected gap' give a good indication of how good the existing local coverage is. Signal strengths are less predictive due to variable quality of aircraft installations and transmit power differences. Having many receivers in an area improves reliability and coverage closer to the ground.
+You can quickly check how much coverage there is in an area using either of the coverage maps [OGN coverage map (beta)](https://range.onglide.com/) or [OGN coverage tool](https://range.glidernet.org/) . These tools allow you to choose different parameters to display but 'lowest altitude AGL' and 'expected gap' give a good indication of how good the existing local coverage is. Signal strengths are less predictive due to variable quality of aircraft installations and transmit power differences. Having many receivers in an area improves reliability and coverage closer to the ground.
 
 
 ## Radio Stuff
