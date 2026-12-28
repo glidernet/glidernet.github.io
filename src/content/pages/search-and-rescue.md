@@ -1,16 +1,14 @@
 ---
 title: "SAR - Search And Rescue"
 description: "What to do when an aircraft is missing, and how OGN helps SAR."
-path: "/about/search-and-rescue/"
-section: "about"
+path: "/search-and-rescue/"
+section: "search-and-rescue"
 layout: "article"
 breadcrumb:
   - label: "Home"
     href: "/"
-  - label: "About"
-    href: "/about/"
-  - label: "SAR - Search And Rescue"
-    href: "/about/search-and-rescue/"
+  - label: "Search and Rescue"
+    href: "/search-and-rescue/"
 ---
 
 # What to do in case of missing aircraft?

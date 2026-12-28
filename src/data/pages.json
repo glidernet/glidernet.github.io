@@ -74,10 +74,10 @@
     ]
   },
   {
-    "path": "/about/search-and-rescue/",
+    "path": "/search-and-rescue/",
     "title": "SAR - Search And Rescue",
     "description": "What to do when an aircraft is missing, and how OGN helps SAR.",
-    "section": "about",
+    "section": "search-and-rescue",
     "sources": [
       "sar"
     ]
