@@ -266,7 +266,11 @@ h3 {
 }
 
 .hero {
-  padding: 1.4rem 0 0.4rem;
+  padding: 1.4rem 0 0.2rem;
+}
+
+.hero .lede {
+  margin: 0 0 0.35rem;
 }
 
 .hero-logo {
