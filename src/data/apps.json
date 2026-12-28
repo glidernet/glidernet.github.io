@@ -113,25 +113,16 @@
     "tocall": null
   },
   {
-    "name": "SafeSky Live",
-    "url": "https://live.safesky.app/",
-    "kind": "Website",
-    "summary": "Live traffic from SafeSky, OGN, and other feed providers.",
-    "uses": true,
-    "publishes": false,
-    "tocall": null,
-    "contactLabel": "SafeSky support",
-    "contactHref": "https://www.safesky.app/support"
-  },
-  {
     "name": "SafeSky",
     "url": "https://www.safesky.app",
+    "liveHref": "https://live.safesky.app/",
+    "liveLabel": "live.safesky.app",
+    "searchTerms": "SafeSky Live",
     "kind": "App",
-    "summary": "Traffic app and live map that includes OGN and other feeds.",
+    "summary": "Traffic app and live map for SafeSky, OGN, and other feeds.",
     "uses": true,
     "publishes": true,
     "tocall": "OGNSKY",
-    "publisherNote": "tocalls.txt lists OGNSKY for SafeSky devices/app.",
     "contactLabel": "SafeSky support",
     "contactHref": "https://www.safesky.app/support"
   },
@@ -143,7 +134,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNPAW",
-    "publisherNote": "tocalls.txt lists OGNPAW and OGPAW for PilotAware.",
     "contactLabel": "support@pilotaware.com",
     "contactHref": "mailto:support@pilotaware.com"
   },
@@ -155,7 +145,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSPOT",
-    "publisherNote": "tocalls.txt lists OGSPOT for SPOT.",
     "contactLabel": "SPOT support",
     "contactHref": "https://www.findmespot.com/en-us/support"
   },
@@ -167,7 +156,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSPID",
-    "publisherNote": "tocalls.txt lists OGSPID for Spider.",
     "contactLabel": "Vellox Group support",
     "contactHref": "https://www.velloxgroup.com/about/customer-hub/"
   },
@@ -179,7 +167,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGLT24",
-    "publisherNote": "tocalls.txt lists OGLT24 for LiveTrack24.",
     "contactLabel": "LiveTrack24 contact",
     "contactHref": "https://www.livetrack24.com/contact.php?topicID=2"
   },
@@ -191,7 +178,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSKYL",
-    "publisherNote": "tocalls.txt lists OGSKYL for Skyline.",
     "contactLabel": "SkyLines discussions",
     "contactHref": "https://github.com/skylines-project/skylines/discussions"
   },
@@ -203,7 +189,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGFLYM",
-    "publisherNote": "tocalls.txt lists OGFLYM for Flymaster devices.",
     "contactLabel": "support@flymaster-avionics.com",
     "contactHref": "mailto:support@flymaster-avionics.com"
   },
@@ -215,7 +200,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNINRE",
-    "publisherNote": "tocalls.txt lists OGNINRE for Garmin InReach devices.",
     "contactLabel": "Garmin support",
     "contactHref": "https://support.garmin.com/en-US/"
   },
@@ -227,7 +211,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSTUX",
-    "publisherNote": "tocalls.txt lists OGSTUX for Stratux trackers.",
     "contactLabel": "support@stratux.me",
     "contactHref": "mailto:support@stratux.me"
   },
@@ -239,7 +222,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGAIRM",
-    "publisherNote": "tocalls.txt lists OGAIRM for AirMate.",
     "contactLabel": "airmate@airmate.aero",
     "contactHref": "mailto:airmate@airmate.aero"
   },
@@ -251,7 +233,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "FXCAPP",
-    "publisherNote": "tocalls.txt lists FXCAPP for flyxc.",
     "contactLabel": "contact@flyxc.app",
     "contactHref": "mailto:contact@flyxc.app"
   },
@@ -263,7 +244,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNWGL",
-    "publisherNote": "tocalls.txt lists OGNWGL for WeGlide.",
     "contactLabel": "info@weglide.org",
     "contactHref": "mailto:info@weglide.org"
   },
@@ -275,7 +255,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNPUR",
-    "publisherNote": "tocalls.txt lists OGNPUR for PureTrack.",
     "contactLabel": "puretrack@pear.co.nz",
     "contactHref": "mailto:puretrack@pear.co.nz"
   },
@@ -287,7 +266,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNXCS",
-    "publisherNote": "tocalls.txt lists OGNXCS for XCSoar Cloud.",
     "contactLabel": "XCSoar discussions",
     "contactHref": "https://github.com/XCSoar/XCSoar/discussions"
   },
@@ -429,7 +407,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGCAPT",
-    "publisherNote": "tocalls.txt lists OGCAPT for Capture.",
     "contactLabel": "Capturs contact",
     "contactHref": "https://www.capturs.com/fr/contact/"
   },
@@ -441,7 +418,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNAVI",
-    "publisherNote": "tocalls.txt lists OGNAVI for Naviter devices.",
     "contactLabel": "Naviter contact",
     "contactHref": "https://naviter.com/contact-us/"
   },
@@ -453,7 +429,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNVOL",
-    "publisherNote": "tocalls.txt lists OGNVOL for Volandoo.",
     "contactLabel": "info@volandoo.com",
     "contactHref": "mailto:info@volandoo.com"
   },
@@ -465,7 +440,6 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNWMN",
-    "publisherNote": "tocalls.txt lists OGNWMN for Wingman.",
     "contactLabel": "info@isolid.be",
     "contactHref": "mailto:info@isolid.be"
   }

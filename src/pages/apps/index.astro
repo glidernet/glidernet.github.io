@@ -42,7 +42,7 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
       apps.map((app) => (
         <article
           class="app-card"
-          data-name={`${app.name} ${app.summary}`.toLowerCase()}
+          data-name={`${app.name} ${app.summary} ${app.searchTerms || ""}`.toLowerCase()}
           data-kind={app.kind}
           data-publish={app.publishes ? "yes" : "no"}
         >
@@ -69,6 +69,12 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
             <p class="app-contact">
               Guide:{" "}
               <a href={app.guideHref}>OGN Live guide</a>
+            </p>
+          )}
+          {app.liveHref && app.liveLabel && (
+            <p class="app-contact">
+              Live map:{" "}
+              <a href={app.liveHref}>{app.liveLabel}</a>
             </p>
           )}
           {app.contactHref && app.contactLabel && (
