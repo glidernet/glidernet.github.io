@@ -366,16 +366,6 @@
     "contactHref": "https://github.com/Xastir/Xastir/discussions"
   },
   {
-    "name": "ognLogBook",
-    "url": "https://ognlogbook.com/",
-    "kind": "Website",
-    "summary": "Logbook focused on eastern European countries.",
-    "uses": true,
-    "publishes": false,
-    "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook."
-  },
-  {
     "name": "APRSDroid",
     "url": "/apps/APRSDroid/",
     "kind": "App",
