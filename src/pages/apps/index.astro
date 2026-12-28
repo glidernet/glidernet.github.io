@@ -102,6 +102,14 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
             )}
           </p>
           {app.publisherNote && <p>{app.publisherNote}</p>}
+          {app.contactHref && app.contactLabel && (
+            <p class="app-contact">
+              Contact:{" "}
+              <a href={app.contactHref} aria-label={`Contact ${app.name}: ${app.contactLabel}`}>
+                {app.contactLabel}
+              </a>
+            </p>
+          )}
         </article>
       ))
     }

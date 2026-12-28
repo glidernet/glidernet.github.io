@@ -33,9 +33,8 @@ Following tools can be used for online tracking:
 3. [glideandseek.com](https://glideandseek.com/)
 4. [glidertracker.org](http://glidertracker.org/)
 5. [KTrax](http://ktrax.kisstech.ch/ktrax/)
-6. [ogn.cloud](https://ogn.cloud)
-7. [Onglide (All competitions scored live)](https://www.onglide.com)
-8. [PureTrack.io](https://puretrack.io)
+6. [Onglide (All competitions scored live)](https://www.onglide.com)
+7. [PureTrack.io](https://puretrack.io)
 
 The following sections explain how to use these tools to create a competition tracking.
 
@@ -128,13 +127,6 @@ DDDDDD is the Flarm-ID/OGN Tracker Id of the contest participant, The prefix (e.
 1. Make the file accessible via url. Please refer to the 'Make the .tsk file accessible online' section, e.g. <https://raw.githubusercontent.com/dspreitz/tasks/master/SGP_filter>
 2. Tell glider tracker the url of the filter file by adding &lst=
 3. <http://www.glidertracker.org/#tsk=https://pastebin.com/raw/Znv0zBGL&lst=https://raw.githubusercontent.com/dspreitz/tasks/master/SGP_filter>
-
----
-
-### ogn.cloud
-
-[ogn.cloud](https://ogn.cloud) offers live-scoring for Racing Tasks and AAT tasks. It uses the same filter and task input files as glidertracker.org  
-More info can be found on <https://github.com/Turbo87/ogn-web-viewer>
 
 ---
 
@@ -231,18 +223,18 @@ Basic competition tracking is free; weather and thermal layers, 3D view, barogra
 
 This sections compares the different tracking tools and their features.
 
-|  | [glideandseek.com](https://glideandseek.com) | ogn.cloud | glidertracker.org | live.glidernet.org | KTrax | SWS tracking | [Onglide](https://www.onglide.com) | [PureTrack.io](https://puretrack.io) | [Cloudracing](https://cloudracing.de) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Type of task tracking | 2D Map | 2D map | 2D map | 2D map | 2D map | [3D scenery](http://www.silentwings.no/s/images/studio/sa4.png) | 2D + 3D map | 2D map | 2D + 3D map |
-| Task overlay | Yes | Yes | Yes | Yes | Yes (not all kind of turn points supported) | Yes | Yes | Yes | Yes |
-| Contest participants filter | Yes - via url | Yes - via url | Yes - via url | Yes, however all participants must be registered in DDB | Yes - via wlist URL parameter | Yes | Yes | Yes, by Comp ID from SoaringSpot | Yes, automatic via SoaringSpot, CSV via import, or build a list via the favorite marker tool |
-| Accepts .tsk task files | No (direct SoaringSpot integration instead) | Yes | Yes | Yes | No | Yes Via converter | SoaringSpot | No | Yes |
-| Accepts .cup (SeeYou) task files | No | No | No | No | No | Yes | SoaringSpot | No | No |
-| Accepts JSON task files | Yes (custom schema: [details](https://glideandseek.com/about)) | No | No | Yes | Yes | Yes | SoaringSpot | No | No |
-| [SoaringSpot](https://www.soaringspot.com/en_gb/) Integration via API and key & secret | Yes (no need for key & secret) | No | No | No | No | Yes | Yes (No key needed) | Yes (no API key needed) | Yes (no key needed) |
-| Provides live scoring of task | No | Yes | No | No | No | Yes | Yes (Speed, DH & AAT) SGP Starts | No | Yes (Racing, AAT & SGP) |
-| Can display multiple tasks for different classes at same time | Yes | No | No | Yes | Yes | Yes | Gliders | Yes | Yes (Pro): Presenter mode draws the tasks of all classes on the map at the same time, each in its class colour. The normal view shows one task at a time, but can additionally display the gliders of the other classes |
-| Open Source | No | [Yes](https://github.com/Turbo87/ogn-web-viewer) | No | [Yes](https://github.com/glidernet/ogn-live) | No | No | [Yes](https://github.com/ifly7charlie/onglide) | No | No |
+|  | [glideandseek.com](https://glideandseek.com) | glidertracker.org | live.glidernet.org | KTrax | SWS tracking | [Onglide](https://www.onglide.com) | [PureTrack.io](https://puretrack.io) | [Cloudracing](https://cloudracing.de) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Type of task tracking | 2D Map | 2D map | 2D map | 2D map | [3D scenery](http://www.silentwings.no/s/images/studio/sa4.png) | 2D + 3D map | 2D map | 2D + 3D map |
+| Task overlay | Yes | Yes | Yes | Yes (not all kind of turn points supported) | Yes | Yes | Yes | Yes |
+| Contest participants filter | Yes - via url | Yes - via url | Yes, however all participants must be registered in DDB | Yes - via wlist URL parameter | Yes | Yes | Yes, by Comp ID from SoaringSpot | Yes, automatic via SoaringSpot, CSV via import, or build a list via the favorite marker tool |
+| Accepts .tsk task files | No (direct SoaringSpot integration instead) | Yes | Yes | No | Yes Via converter | SoaringSpot | No | Yes |
+| Accepts .cup (SeeYou) task files | No | No | No | No | Yes | SoaringSpot | No | No |
+| Accepts JSON task files | Yes (custom schema: [details](https://glideandseek.com/about)) | No | Yes | Yes | Yes | SoaringSpot | No | No |
+| [SoaringSpot](https://www.soaringspot.com/en_gb/) Integration via API and key & secret | Yes (no need for key & secret) | No | No | No | Yes | Yes (No key needed) | Yes (no API key needed) | Yes (no key needed) |
+| Provides live scoring of task | No | No | No | No | Yes | Yes (Speed, DH & AAT) SGP Starts | No | Yes (Racing, AAT & SGP) |
+| Can display multiple tasks for different classes at same time | Yes | No | Yes | Yes | Yes | Gliders | Yes | Yes (Pro): Presenter mode draws the tasks of all classes on the map at the same time, each in its class colour. The normal view shows one task at a time, but can additionally display the gliders of the other classes |
+| Open Source | No | No | [Yes](https://github.com/glidernet/ogn-live) | No | No | [Yes](https://github.com/ifly7charlie/onglide) | No | No |
 
 ## Software tools for tracking
 

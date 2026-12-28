@@ -653,6 +653,15 @@ code {
   font-size: 1.15rem;
 }
 
+.app-contact {
+  margin: 0.55rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.app-contact a {
+  overflow-wrap: anywhere;
+}
+
 .badge {
   display: inline-block;
   border: 1px solid var(--line);

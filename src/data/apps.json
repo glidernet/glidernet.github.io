@@ -7,7 +7,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Official display of the OGN feed."
+    "publisherNote": "Official display of the OGN feed.",
+    "contactLabel": "OGN discussion group",
+    "contactHref": "https://groups.google.com/forum/#!forum/openglidernetwork"
   },
   {
     "name": "OGN Range",
@@ -17,7 +19,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Uses OGN data for coverage analysis."
+    "publisherNote": "Uses OGN data for coverage analysis.",
+    "contactLabel": "OGN discussion group",
+    "contactHref": "https://groups.google.com/forum/#!forum/openglidernetwork"
   },
   {
     "name": "OGN Flight Logbook",
@@ -27,7 +31,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Uses OGN data."
+    "publisherNote": "Uses OGN data.",
+    "contactLabel": "OGN discussion group",
+    "contactHref": "https://groups.google.com/forum/#!forum/openglidernetwork"
   },
   {
     "name": "Device Database",
@@ -37,7 +43,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Registration service, not a position publisher."
+    "publisherNote": "Registration service, not a position publisher.",
+    "contactLabel": "contact@glidernet.org",
+    "contactHref": "mailto:contact@glidernet.org"
   },
   {
     "name": "Gliderradar",
@@ -47,7 +55,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "publisherNote": "Listed on the wiki as a live display.",
+    "contactLabel": "per@qvarforth.se",
+    "contactHref": "mailto:per@qvarforth.se"
   },
   {
     "name": "Glidertracker",
@@ -57,7 +67,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "publisherNote": "Listed on the wiki as a live display.",
+    "contactLabel": "lukasluecking@yahoo.de",
+    "contactHref": "mailto:lukasluecking@yahoo.de"
   },
   {
     "name": "KTrax",
@@ -67,7 +79,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "publisherNote": "Listed on the wiki as a live display.",
+    "contactLabel": "gewesp@gmail.com",
+    "contactHref": "mailto:gewesp@gmail.com"
   },
   {
     "name": "navplan.ch",
@@ -77,7 +91,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "publisherNote": "Listed on the wiki as a live display.",
+    "contactLabel": "info@navplan.ch",
+    "contactHref": "mailto:info@navplan.ch"
   },
   {
     "name": "GlideAndSeek",
@@ -87,7 +103,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "publisherNote": "Listed on the wiki as a live display.",
+    "contactLabel": "support@glideandseek.com",
+    "contactHref": "mailto:support@glideandseek.com"
   },
   {
     "name": "Airgaze",
@@ -107,7 +125,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live display."
+    "publisherNote": "Listed on the wiki as a live display.",
+    "contactLabel": "SafeSky support",
+    "contactHref": "https://www.safesky.app/support"
   },
   {
     "name": "SafeSky",
@@ -117,7 +137,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNSKY",
-    "publisherNote": "tocalls.txt lists OGNSKY for SafeSky devices/app."
+    "publisherNote": "tocalls.txt lists OGNSKY for SafeSky devices/app.",
+    "contactLabel": "SafeSky support",
+    "contactHref": "https://www.safesky.app/support"
   },
   {
     "name": "PilotAware",
@@ -127,7 +149,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNPAW",
-    "publisherNote": "tocalls.txt lists OGNPAW and OGPAW for PilotAware."
+    "publisherNote": "tocalls.txt lists OGNPAW and OGPAW for PilotAware.",
+    "contactLabel": "support@pilotaware.com",
+    "contactHref": "mailto:support@pilotaware.com"
   },
   {
     "name": "SPOT",
@@ -137,7 +161,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSPOT",
-    "publisherNote": "tocalls.txt lists OGSPOT for SPOT."
+    "publisherNote": "tocalls.txt lists OGSPOT for SPOT.",
+    "contactLabel": "SPOT support",
+    "contactHref": "https://www.findmespot.com/en-us/support"
   },
   {
     "name": "Spidertracks",
@@ -147,7 +173,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSPID",
-    "publisherNote": "tocalls.txt lists OGSPID for Spider."
+    "publisherNote": "tocalls.txt lists OGSPID for Spider.",
+    "contactLabel": "Vellox Group support",
+    "contactHref": "https://www.velloxgroup.com/about/customer-hub/"
   },
   {
     "name": "LiveTrack24",
@@ -157,7 +185,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGLT24",
-    "publisherNote": "tocalls.txt lists OGLT24 for LiveTrack24."
+    "publisherNote": "tocalls.txt lists OGLT24 for LiveTrack24.",
+    "contactLabel": "LiveTrack24 contact",
+    "contactHref": "https://www.livetrack24.com/contact.php?topicID=2"
   },
   {
     "name": "Skylines",
@@ -167,7 +197,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSKYL",
-    "publisherNote": "tocalls.txt lists OGSKYL for Skyline."
+    "publisherNote": "tocalls.txt lists OGSKYL for Skyline.",
+    "contactLabel": "SkyLines discussions",
+    "contactHref": "https://github.com/skylines-project/skylines/discussions"
   },
   {
     "name": "Flymaster",
@@ -177,7 +209,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGFLYM",
-    "publisherNote": "tocalls.txt lists OGFLYM for Flymaster devices."
+    "publisherNote": "tocalls.txt lists OGFLYM for Flymaster devices.",
+    "contactLabel": "support@flymaster-avionics.com",
+    "contactHref": "mailto:support@flymaster-avionics.com"
   },
   {
     "name": "Garmin inReach",
@@ -187,7 +221,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNINRE",
-    "publisherNote": "tocalls.txt lists OGNINRE for Garmin InReach devices."
+    "publisherNote": "tocalls.txt lists OGNINRE for Garmin InReach devices.",
+    "contactLabel": "Garmin support",
+    "contactHref": "https://support.garmin.com/en-US/"
   },
   {
     "name": "Stratux",
@@ -197,7 +233,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGSTUX",
-    "publisherNote": "tocalls.txt lists OGSTUX for Stratux trackers."
+    "publisherNote": "tocalls.txt lists OGSTUX for Stratux trackers.",
+    "contactLabel": "support@stratux.me",
+    "contactHref": "mailto:support@stratux.me"
   },
   {
     "name": "AirMate",
@@ -207,7 +245,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGAIRM",
-    "publisherNote": "tocalls.txt lists OGAIRM for AirMate."
+    "publisherNote": "tocalls.txt lists OGAIRM for AirMate.",
+    "contactLabel": "airmate@airmate.aero",
+    "contactHref": "mailto:airmate@airmate.aero"
   },
   {
     "name": "flyxc",
@@ -217,7 +257,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "FXCAPP",
-    "publisherNote": "tocalls.txt lists FXCAPP for flyxc."
+    "publisherNote": "tocalls.txt lists FXCAPP for flyxc.",
+    "contactLabel": "contact@flyxc.app",
+    "contactHref": "mailto:contact@flyxc.app"
   },
   {
     "name": "WeGlide",
@@ -227,7 +269,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNWGL",
-    "publisherNote": "tocalls.txt lists OGNWGL for WeGlide."
+    "publisherNote": "tocalls.txt lists OGNWGL for WeGlide.",
+    "contactLabel": "info@weglide.org",
+    "contactHref": "mailto:info@weglide.org"
   },
   {
     "name": "PureTrack",
@@ -237,7 +281,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNPUR",
-    "publisherNote": "tocalls.txt lists OGNPUR for PureTrack."
+    "publisherNote": "tocalls.txt lists OGNPUR for PureTrack.",
+    "contactLabel": "puretrack@pear.co.nz",
+    "contactHref": "mailto:puretrack@pear.co.nz"
   },
   {
     "name": "XCSoar",
@@ -247,7 +293,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNXCS",
-    "publisherNote": "tocalls.txt lists OGNXCS for XCSoar Cloud."
+    "publisherNote": "tocalls.txt lists OGNXCS for XCSoar Cloud.",
+    "contactLabel": "XCSoar discussions",
+    "contactHref": "https://github.com/XCSoar/XCSoar/discussions"
   },
   {
     "name": "KTrax Logbook",
@@ -257,7 +305,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook."
+    "publisherNote": "Listed on the wiki as a logbook.",
+    "contactLabel": "gewesp@gmail.com",
+    "contactHref": "mailto:gewesp@gmail.com"
   },
   {
     "name": "Ibisek Logbook",
@@ -267,7 +317,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook."
+    "publisherNote": "Listed on the wiki as a logbook.",
+    "contactLabel": "Ibisek logbook issues",
+    "contactHref": "https://github.com/ibisek/ognLogbook/issues"
   },
   {
     "name": "SkyHop",
@@ -277,7 +329,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook."
+    "publisherNote": "Listed on the wiki as a logbook.",
+    "contactLabel": "support@skyhop.org",
+    "contactHref": "mailto:support@skyhop.org"
   },
   {
     "name": "FLARM Live Range Analyzer",
@@ -287,7 +341,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as an analysis tool."
+    "publisherNote": "Listed on the wiki as an analysis tool.",
+    "contactLabel": "gewesp@gmail.com",
+    "contactHref": "mailto:gewesp@gmail.com"
   },
   {
     "name": "OGN viewer",
@@ -297,7 +353,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app."
+    "publisherNote": "Listed on the wiki as a live app.",
+    "contactLabel": "OGN Viewer issues",
+    "contactHref": "https://github.com/Meisterschueler/ogn-viewer-android/issues"
   },
   {
     "name": "Radar2",
@@ -307,7 +365,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app."
+    "publisherNote": "Listed on the wiki as a live app.",
+    "contactLabel": "info@radar2.org",
+    "contactHref": "mailto:info@radar2.org"
   },
   {
     "name": "Aufwind",
@@ -317,7 +377,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app."
+    "publisherNote": "Listed on the wiki as a live app.",
+    "contactLabel": "hello@fifteenjugglers.com",
+    "contactHref": "mailto:hello@fifteenjugglers.com"
   },
   {
     "name": "XAstir",
@@ -327,7 +389,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as PC software."
+    "publisherNote": "Listed on the wiki as PC software.",
+    "contactLabel": "Xastir discussions",
+    "contactHref": "https://github.com/Xastir/Xastir/discussions"
   },
   {
     "name": "ognLogBook",
@@ -347,7 +411,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Setup guide for using APRSDroid with the OGN feed."
+    "publisherNote": "Setup guide for using APRSDroid with the OGN feed.",
+    "contactLabel": "APRSDroid issues",
+    "contactHref": "https://github.com/ge0rg/aprsdroid/issues"
   },
   {
     "name": "XCguide",
@@ -357,7 +423,9 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app."
+    "publisherNote": "Listed on the wiki as a live app.",
+    "contactLabel": "indyflyersoft@gmail.com",
+    "contactHref": "mailto:indyflyersoft@gmail.com"
   },
   {
     "name": "Capturs",
@@ -367,7 +435,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGCAPT",
-    "publisherNote": "tocalls.txt lists OGCAPT for Capture."
+    "publisherNote": "tocalls.txt lists OGCAPT for Capture.",
+    "contactLabel": "Capturs contact",
+    "contactHref": "https://www.capturs.com/fr/contact/"
   },
   {
     "name": "Naviter",
@@ -377,7 +447,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNAVI",
-    "publisherNote": "tocalls.txt lists OGNAVI for Naviter devices."
+    "publisherNote": "tocalls.txt lists OGNAVI for Naviter devices.",
+    "contactLabel": "Naviter contact",
+    "contactHref": "https://naviter.com/contact-us/"
   },
   {
     "name": "Volandoo",
@@ -387,7 +459,9 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNVOL",
-    "publisherNote": "tocalls.txt lists OGNVOL for Volandoo."
+    "publisherNote": "tocalls.txt lists OGNVOL for Volandoo.",
+    "contactLabel": "info@volandoo.com",
+    "contactHref": "mailto:info@volandoo.com"
   },
   {
     "name": "Wingman",
@@ -397,6 +471,8 @@
     "uses": true,
     "publishes": true,
     "tocall": "OGNWMN",
-    "publisherNote": "tocalls.txt lists OGNWMN for Wingman."
+    "publisherNote": "tocalls.txt lists OGNWMN for Wingman.",
+    "contactLabel": "info@isolid.be",
+    "contactHref": "mailto:info@isolid.be"
   }
 ]
