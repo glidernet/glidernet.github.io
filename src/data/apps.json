@@ -72,7 +72,7 @@
   },
   {
     "name": "KTrax",
-    "url": "http://www.kisstech.ch/ktrax/",
+    "url": "https://ktrax.kisstech.ch/ktrax",
     "kind": "Website",
     "summary": "Live tracking integrated with logbook and range analysis.",
     "uses": true,
@@ -271,7 +271,7 @@
   },
   {
     "name": "KTrax Logbook",
-    "url": "http://www.kisstech.ch/logbook/",
+    "url": "https://ktrax.kisstech.ch/logbook/",
     "kind": "Website",
     "summary": "Takeoffs and landings with launch method detection.",
     "uses": true,

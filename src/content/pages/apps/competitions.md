@@ -32,7 +32,7 @@ Following tools can be used for online tracking:
 2. [cloudracing.de](https://cloudracing.de)
 3. [glideandseek.com](https://glideandseek.com/)
 4. [glidertracker.org](http://glidertracker.org/)
-5. [KTrax](http://ktrax.kisstech.ch/ktrax/)
+5. [KTrax](https://ktrax.kisstech.ch/ktrax)
 6. [Onglide (All competitions scored live)](https://www.onglide.com)
 7. [PureTrack.io](https://puretrack.io)
 
@@ -164,7 +164,7 @@ KTrax supports display of the tasks for the different classes in JSON format.
 2. Use the CGI parameter task\_url in KTrax to point to the tasks.
 3. Participants can be filtered with the wlist CGI parameter in KTrax.
 
-Please see Options -> Help on [KTrax](http://ktrax.kisstech.ch/ktrax/) for more information!
+Please see Options -> Help on [KTrax](https://ktrax.kisstech.ch/ktrax) for more information!
 
 ---
 

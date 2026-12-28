@@ -62,6 +62,6 @@ Please move to the 'already implemented' section below if implemented with remar
 
 - Show glider trace (Also History) - See [<http://live.glidertracking.com>]
 - Possibility to download flight (IGC) - See [<http://www.zweefvliegenonline.nl/layout/igc/download_igc.php>]
-- Live detection of thermals: Currently with 5 minute updates in Western Alps - See [KTrax](http://www.kisstech.ch/ktrax/?c=46.8396,8.34346&z=7&airspace=none&units=metric&thermals=on&traffic=off)
+- Live detection of thermals: Currently with 5 minute updates in Western Alps - See [KTrax](https://ktrax.kisstech.ch/ktrax/?c=46.8396,8.34346&z=7&airspace=none&units=metric&thermals=on&traffic=off)
 - 'DAO' extensions to improve lat/lon precision: [<http://www.aprs.org/datum.txt>]: Implemented in v0.2.4
 - Thermalmap: [<http://www.thermalmap.info>]
