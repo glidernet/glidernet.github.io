@@ -56,6 +56,7 @@ const required = [
   "/about/",
   "/apps/",
   "/apps/APRSDroid/",
+  "/apps/OGNLive/",
   "/apps/competitions/",
   "/pilots/",
   "/ground-stations/",

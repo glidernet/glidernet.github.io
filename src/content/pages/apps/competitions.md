@@ -132,7 +132,7 @@ DDDDDD is the Flarm-ID/OGN Tracker Id of the contest participant, The prefix (e.
 
 ### live.glidernet.org
 
-*to be written ….*
+The official live map is [live.glidernet.org](https://live.glidernet.org/). URL options, including the task-file switch, are on the [OGN Live guide](/apps/OGNLive/).
 
 ---
 

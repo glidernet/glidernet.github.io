@@ -15,7 +15,7 @@ breadcrumb:
 
 - **As soon as you suspect an aircraft is missing: contact civilian or military search and rescue services (RCC) immediately**
 - Contact FLARM according to the [Flarm SAR protocol](https://www.flarm.com/wp-content/uploads/2024/04/SAR_Text.pdf)
-- Check on <http://live.glidernet.org/#o=1&w=0> if you can locate the missing glider. (Remember to uncheck the "Ignore offline" flag in options). If you find the glider you can right click on the label to load its trace of the day.
+- Check on <https://live.glidernet.org/#o=1&w=0> if you can locate the missing glider. Show offline aircraft, and see the [OGN Live guide](/apps/OGNLive/) for the map options. If you find the glider you can right click on the label to load its trace of the day.
 - KTrax SAR page for locating missing gliders (data kept for 24 hours): <http://ktrax.kisstech.ch/ktrax/?mode=sar>
 - Send an e-mail to [contact@glidernet.org](mailto:contact@glidernet.org) + [info@flarm.com](mailto:info@flarm.com) with max. information: glider registration, FLARM radio ID, takeoff airport, takeoff hour (please specify if local or UTC)
 - As soon as possible send to [info@flarm.com](mailto:info@flarm.com) as many IGC files as you can get, coming from FLARMs of gliders which have flown in the same area as the missing glider (the same day)

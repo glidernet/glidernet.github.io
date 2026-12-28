@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="OGN Live"
+  description="How to open the official OGN live map and use its URL options."
+  section="apps"
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "Apps", href: "/apps/" },
+    { label: "OGN Live", href: "/apps/OGNLive/" },
+  ]}
+  wide
+>
+  <h1>OGN Live</h1>
+  <p class="lede">
+    OGN Live is the official map of aircraft and receivers.
+    Open <a href="https://live.glidernet.org/">live.glidernet.org</a> to watch current traffic.
+  </p>
+  <p>
+    What the map shows depends on each pilot's privacy choice.
+    See <a href="/pilots/privacy/">privacy, opt-in and opt-out</a> and the
+    <a href="/ogn-data-usage/">OGN data usage rules</a>.
+  </p>
+
+  <section class="live-url-options" aria-labelledby="live-url-heading">
+    <h2 id="live-url-heading">Custom live map links</h2>
+    <p>
+      The official live map is <a href="https://live.glidernet.org/">live.glidernet.org</a>.
+      Add options after <code>#</code> to open a chosen view.
+    </p>
+    <details>
+      <summary>Live map URL options</summary>
+      <table>
+        <thead>
+          <tr><th>Option</th><th>Meaning</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>c=latitude,longitude</code></td><td>Map centre</td></tr>
+          <tr><td><code>w=0</code></td><td>Hide the warning window</td></tr>
+          <tr><td><code>z=</code></td><td>Zoom level</td></tr>
+          <tr><td><code>o=1</code></td><td>Show offline aircraft</td></tr>
+          <tr><td><code>m=</code></td><td>Map type: <code>s</code> satellite, <code>h</code> hybrid, <code>r</code> roadmap, <code>t</code> relief</td></tr>
+          <tr><td><code>b=lat_max,lat_min,lon_max,lon_min</code></td><td>Map bounds</td></tr>
+          <tr><td><code>s=1</code></td><td>Fit the map automatically</td></tr>
+          <tr><td><code>l=</code></td><td>Layers: <code>v</code> wind, <code>p</code> pressure, <code>z</code> airspaces, <code>a</code> airports, <code>r</code> receivers</td></tr>
+          <tr><td><code>u=i</code></td><td>Imperial units</td></tr>
+          <tr><td><code>p=</code></td><td>Path length. Default is 5 minutes. <code>p=2</code> is 10 minutes. <code>p=3</code> shows all points.</td></tr>
+          <tr><td><code>n=0</code></td><td>Hide the side panel</td></tr>
+          <tr><td><code>t=</code></td><td>URL of a JSON task file</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Example:
+        <a href="https://live.glidernet.org/#c=44.84593,5.83412&amp;z=6&amp;o=1&amp;b=46.3069,42.5792,11.0471,0.5003&amp;l=pr&amp;w=0&amp;p=2&amp;t=http://cunimb.fr/tasks_example.txt">open this live map view</a>.
+      </p>
+      <p>A task file looks like this:</p>
+      <pre><code>{`{"tasks": [
+{"name": "15m", "color": "0000FF", "legs": [ [47.3,1.55],["L",3000],[48.2,2.3],["C",30000],[47.5,-1.3],["C",50000],[47.3,1.5],["L",1000] ] },
+{"name": "standard","color": "00FF00","legs": [ [47.2,1.55],["Q180",3000],[46.5,2.3],["Q",10000],[46.5,-0.2],["Q",10000],[47,-0.2],["Q",10000],[47.2,1.5],["Q180",3000] ] },
+{"name": "open","color": "000000","legs": [ [47.25,1.6],["L",3000],[48,3],["C",500],[46,3],["C",500],[47.22,1.6],["L",1000] ],"wlist": ["DD1111", "DD2222", "DD3333", "DD4444"]}
+]}`}</code></pre>
+      <p>
+        <a href="http://www.spsys.demon.co.uk/software/cup2ogn.exe">cup2ogn.exe</a> can generate a task file from a SeeYou <code>.CUC</code> or <code>.CUP</code> file.
+      </p>
+    </details>
+  </section>
+
+  <h2>Finding a missing glider</h2>
+  <p>
+    To look for a missing glider, open
+    <a href="https://live.glidernet.org/#o=1&amp;w=0">live.glidernet.org with offline aircraft shown</a>.
+    Uncheck the Ignore offline flag in the map options if it is still set.
+    If you find the glider, right-click its label to load the trace of the day.
+    Search and rescue steps are on the <a href="/search-and-rescue/">Search and Rescue</a> page.
+  </p>
+</BaseLayout>

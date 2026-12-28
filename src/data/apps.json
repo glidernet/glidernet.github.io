@@ -2,6 +2,7 @@
   {
     "name": "OGN Live",
     "url": "https://live.glidernet.org",
+    "guideHref": "/apps/OGNLive/",
     "kind": "Website",
     "summary": "Official live map of aircraft and receivers.",
     "uses": true,

@@ -658,6 +658,15 @@
     ]
   },
   {
+    "path": "/apps/OGNLive/",
+    "title": "OGN Live",
+    "description": "How to open the official OGN live map and use its URL options.",
+    "section": "apps",
+    "sources": [
+      "live-tracking"
+    ]
+  },
+  {
     "path": "/apps/APRSDroid/",
     "title": "APRSDroid",
     "description": "Using APRSDroid on Android (2015).",
