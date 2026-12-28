@@ -35,9 +35,6 @@ const nav = [
 ];
 
 function isCurrent(match: string) {
-  if (match === "/about") {
-    return pathname === "/about/" || pathname.startsWith("/about/") || pathname === "/";
-  }
   return pathname === `${match}/` || pathname.startsWith(`${match}/`);
 }
 
