@@ -85,7 +85,7 @@
   {
     "path": "/contact/",
     "title": "Contact",
-    "description": "Discussion group, core team email, Matrix/IRC chat.",
+    "description": "Discussion group, core team email, and Google Group.",
     "section": "about",
     "sources": [
       "contact",

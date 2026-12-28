@@ -294,24 +294,32 @@ def strip_wiki_chrome(text: str) -> str:
 
 
 def remove_matrix(text: str) -> str:
-    # Drop Matrix-specific sections and sentences, keep IRC if present.
+    # Drop Matrix and IRC chat sections, links, and leftover mentions.
+    text = re.sub(r"# Chat room: \[Matrix\]\([^)]+\) and IRC\n+", "", text)
+    text = re.sub(r"# IRC chat\n+", "", text)
     text = re.sub(
-        r"# Chat room: \[Matrix\]\([^)]+\) and IRC\n+",
-        "# IRC chat\n\n",
+        r"You can access the glidernet chat room by Matrix or IRC[^\n]*\n+",
+        "",
         text,
     )
     text = re.sub(
-        r"You can access the glidernet chat room by Matrix or IRC[^\n]*\n+",
-        "You can access the glidernet IRC chat room. Replies can take several hours.\n\n",
+        r"You can access the glidernet IRC chat room[^\n]*\n+",
+        "",
         text,
     )
     text = re.sub(r"Matrix room:[^\n]*\n+", "", text)
-    text = re.sub(r"\[Matrix\]\([^)]+\)", "IRC", text)
+    text = re.sub(r"IRC:\s*\n+", "", text)
+    text = re.sub(r"Server: irc\.libera\.chat[^\n]*\n+", "", text)
+    text = re.sub(r"Channel: #glidernet[^\n]*\n+", "", text)
+    text = re.sub(r"Port: 6697[^\n]*\n+", "", text)
+    text = re.sub(r"Webchat:[^\n]*\n+", "", text)
+    text = re.sub(r"\[Matrix\]\([^)]+\)", "", text)
     text = re.sub(r"https?://matrix\.to/[^\s)]+", "", text)
     text = re.sub(r"https?://(?:www\.)?matrix\.org[^\s)]*", "", text)
+    text = re.sub(r"https?://(?:web\.)?libera\.chat[^\s)]*", "", text)
     text = re.sub(r"#glidernet:hacklab\.fi", "", text)
-    # leftover Matrix mentions
-    text = re.sub(r"\bMatrix\b", "IRC", text)
+    text = re.sub(r"\bMatrix\b", "", text)
+    text = re.sub(r"\bIRC\b", "", text)
     return text
 
 

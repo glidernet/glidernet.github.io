@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Discussion group, core team email, Google Group, email, and IRC."
+description: "Discussion group, core team email, and Google Group."
 path: "/contact/"
 section: "about"
 layout: "article"
@@ -28,16 +28,6 @@ To edit or add pages on glidernet.org, follow the [contribute guide](/contribute
 # FAQ
 
 Look into our [Frequently Asked Questions](/about/faq/) section. You might find answer to your question there.
-
-# IRC chat
-
-You can access the glidernet IRC chat room. Replies can take several hours.
-
-IRC:  
-Server: irc.libera.chat / [Website](http://libera.chat/)  
-Channel: #glidernet  
-Port: 6697 (SSL) or 6667 (plain)  
-Webchat: <https://web.libera.chat/?channels=#glidernet>
 
 ## Subscribing to OGN group
 
