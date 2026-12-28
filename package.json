@@ -1,0 +1,23 @@
+{
+  "name": "glidernet-org",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Official Open Glider Network website for glidernet.org",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check:site": "node scripts/check-site.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/plus-jakarta-sans": "^6.0.1",
+    "astro": "^7.5.2",
+    "pagefind": "^1.6.0"
+  }
+}

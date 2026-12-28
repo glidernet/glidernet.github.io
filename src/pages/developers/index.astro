@@ -1,0 +1,28 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Developers"
+  description="Use the OGN feed or publish positions to the network."
+  section="developers"
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "Developers", href: "/developers/" },
+  ]}
+>
+  <h1>Developers</h1>
+  <p class="lede">
+    Applications read the live APRS feed. Feeders publish aircraft positions.
+    The canonical protocol documents live in <a href="https://github.com/glidernet/ogn-aprs-protocol">glidernet/ogn-aprs-protocol</a>.
+  </p>
+  <ul class="card-list">
+    <li><a class="card" href="/developers/using-ogn-data/"><strong>Using OGN data</strong><span>Ports 14580 and 10152, !W..!, RELAY*, DDB privacy, ODbL, and the 24-hour rule.</span></a></li>
+    <li><a class="card" href="/developers/publishing-to-ogn/"><strong>Publishing to OGN</strong><span>qOR paths, measurement timestamps, and the test network on port +1000.</span></a></li>
+    <li><a class="card" href="/developers/aprs-protocol/"><strong>OGN-flavoured APRS</strong><span>Comment fields used on the OGN feed.</span></a></li>
+    <li><a class="card" href="/developers/clients/"><strong>Client libraries</strong><span>Community clients in several languages.</span></a></li>
+    <li><a class="card" href="/developers/ogn-tracking-protocol/"><strong>OGN Tracking Protocol</strong><span>OGNTP used by OGN trackers.</span></a></li>
+    <li><a class="card" href="/ogn-data-usage/"><strong>Data usage rules</strong><span>ODbL, DDB privacy, and 24-hour redistribution.</span></a></li>
+    <li><a class="card" href="/developers/overview/"><strong>Developers corner</strong><span>Migrated overview of repositories, APIs, and docker images.</span></a></li>
+  </ul>
+</BaseLayout>

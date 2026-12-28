@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Contribute"
+  description="How to edit or add pages on glidernet.org with a GitHub pull request."
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "Contribute", href: "/contribute/" },
+  ]}
+>
+  <h1>Edit this website</h1>
+  <p class="lede">
+    glidernet.org is maintained in the public GitHub repository <a href="https://github.com/glidernet/glidernet.github.io">glidernet/glidernet.github.io</a>.
+    Anyone can propose a correction or a new page by opening a pull request.
+  </p>
+
+  <h2>Edit an existing page</h2>
+  <ol>
+    <li>Open the repository and find the page under <code>src/content/pages/</code> or <code>src/pages/</code>.</li>
+    <li>Click the pencil icon, or fork the repository if you do not have write access.</li>
+    <li>Make your change in Markdown or Astro, then commit it on a new branch.</li>
+    <li>Open a pull request against <code>master</code> and describe what changed and why.</li>
+  </ol>
+
+  <h2>Add a new guide</h2>
+  <ol>
+    <li>Create a Markdown file in <code>src/content/pages/</code>, for example <code>src/content/pages/pilots/my-guide.md</code>.</li>
+    <li>Copy the front matter from a neighbouring page: title, description, path, section, layout, and breadcrumb.</li>
+    <li>Write the page in English. Use site paths such as <code>/pilots/</code> for internal links.</li>
+    <li>If the page needs images, put them in <code>public/images/</code> and link to those local files.</li>
+    <li>Open a pull request. After review and merge to <code>master</code>, GitHub Actions builds and publishes the site.</li>
+  </ol>
+
+  <h2>Preview locally</h2>
+  <pre><code>git clone https://github.com/glidernet/glidernet.github.io.git
+cd glidernet.github.io
+npm install
+npm run dev</code></pre>
+  <p>
+    Then open the local address printed by Astro. To check the production build, run <code>npm run build</code> and <code>npm run preview</code>.
+  </p>
+
+  <h2>What belongs here</h2>
+  <p>
+    Keep pages factual and useful to pilots, receiver hosts, and developers.
+    Follow the <a href="/ogn-data-usage/">OGN data usage rules</a>.
+    Questions about the network itself belong on the <a href="https://groups.google.com/forum/#!forum/openglidernetwork">OGN Google Group</a> or at <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>.
+  </p>
+</BaseLayout>

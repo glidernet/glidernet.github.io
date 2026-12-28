@@ -1,0 +1,28 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Ground Stations"
+  description="Install an OGN receiver and browse community receiver lists."
+  section="ground-stations"
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "Ground Stations", href: "/ground-stations/" },
+  ]}
+>
+  <h1>Ground Stations</h1>
+  <p class="lede">
+    An OGN receiver listens for aircraft beacons and forwards positions to the network.
+    A well-sited station is one of the most useful contributions a club or pilot can make.
+  </p>
+  <ul class="card-list">
+    <li><a class="card" href="/ground-stations/installation/"><strong>Install a receiver</strong><span>Start here if you want to add coverage.</span></a></li>
+    <li><a class="card" href="/ground-stations/hardware/"><strong>Hardware and software</strong><span>Boards, SDR sticks, antennas, and receiver software.</span></a></li>
+    <li><a class="card" href="/ground-stations/installation/raspberry-pi/"><strong>Raspberry Pi installation</strong><span>The most common community receiver platform.</span></a></li>
+    <li><a class="card" href="/ground-stations/configuration/"><strong>Configuration file</strong><span>Receiver settings, name, position, and gain.</span></a></li>
+    <li><a class="card" href="/ground-stations/receivers/"><strong>Receiver lists</strong><span>Country lists of community stations.</span></a></li>
+    <li><a class="card" href="/ground-stations/troubleshooting/"><strong>Troubleshooting</strong><span>Software checks when a station is not decoding.</span></a></li>
+    <li><a class="card" href="/about/faq/"><strong>FAQ</strong><span>Frequencies, antennas, and common receiver questions.</span></a></li>
+  </ul>
+</BaseLayout>

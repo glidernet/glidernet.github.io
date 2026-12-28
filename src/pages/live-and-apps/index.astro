@@ -1,0 +1,91 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import apps from "../../data/apps.json";
+
+const kinds = [...new Set(apps.map((app) => app.kind))].sort();
+---
+
+<BaseLayout
+  title="Live & Apps"
+  description="Live OGN map, logbooks, and apps that use or publish OGN data."
+  section="live-and-apps"
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "Live & Apps", href: "/live-and-apps/" },
+  ]}
+  wide
+>
+  <h1>Live &amp; Apps</h1>
+  <p class="lede">
+    Watch traffic on the official live map, then browse websites and apps that use OGN data.
+    Publisher status is taken from <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt">tocalls.txt</a> and <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md">Publishing_to_OGN.md</a>.
+  </p>
+  <p class="hero-actions">
+    <a class="btn btn-primary" href="https://live.glidernet.org">Open live.glidernet.org</a>
+    <a class="btn btn-secondary" href="/live-and-apps/using-live-data/">Phone and map notes</a>
+    <a class="btn btn-secondary" href="/live-and-apps/competitions/">Competition tracking</a>
+  </p>
+
+  <div class="filters">
+    <input id="app-search" type="search" placeholder="Search apps and websites" />
+    <select id="app-kind">
+      <option value="">All types</option>
+      {kinds.map((kind) => <option value={kind}>{kind}</option>)}
+    </select>
+    <select id="app-publish">
+      <option value="">Any publisher status</option>
+      <option value="yes">Publishes to OGN</option>
+      <option value="no">Uses OGN data only</option>
+    </select>
+  </div>
+
+  <div class="app-grid" id="app-grid">
+    {
+      apps.map((app) => (
+        <article
+          class="app-card"
+          data-name={`${app.name} ${app.summary}`.toLowerCase()}
+          data-kind={app.kind}
+          data-publish={app.publishes ? "yes" : "no"}
+        >
+          <h2>
+            <a href={app.url}>{app.name}</a>
+          </h2>
+          <p>{app.summary}</p>
+          <p>
+            <span class="badge">{app.kind}</span>
+            {app.publishes ? (
+              <span class="badge badge-publish">Publishes to OGN · {app.tocall}</span>
+            ) : (
+              <span class="badge">Uses OGN data</span>
+            )}
+          </p>
+          <p>{app.publisherNote}</p>
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<script>
+  const search = document.getElementById("app-search") as HTMLInputElement | null;
+  const kind = document.getElementById("app-kind") as HTMLSelectElement | null;
+  const publish = document.getElementById("app-publish") as HTMLSelectElement | null;
+  const cards = [...document.querySelectorAll<HTMLElement>("#app-grid .app-card")];
+
+  function apply() {
+    const q = (search?.value || "").trim().toLowerCase();
+    const k = kind?.value || "";
+    const p = publish?.value || "";
+    for (const card of cards) {
+      const okQ = !q || (card.dataset.name || "").includes(q);
+      const okK = !k || card.dataset.kind === k;
+      const okP = !p || card.dataset.publish === p;
+      card.hidden = !(okQ && okK && okP);
+    }
+  }
+
+  search?.addEventListener("input", apply);
+  kind?.addEventListener("change", apply);
+  publish?.addEventListener("change", apply);
+</script>

@@ -1,0 +1,203 @@
+---
+import "../styles/global.css";
+
+interface Crumb {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  title: string;
+  description?: string;
+  section?: string;
+  breadcrumb?: Crumb[];
+  wide?: boolean;
+}
+
+const {
+  title,
+  description = "Open Glider Network — community aircraft tracking on glidernet.org",
+  section = "",
+  breadcrumb = [],
+  wide = false,
+} = Astro.props;
+
+const pathname = Astro.url.pathname.endsWith("/")
+  ? Astro.url.pathname
+  : `${Astro.url.pathname}/`;
+
+const nav = [
+  { href: "/about/", label: "About", match: "/about" },
+  { href: "/live-and-apps/", label: "Live & Apps", match: "/live-and-apps" },
+  { href: "/pilots/", label: "Pilots", match: "/pilots" },
+  { href: "/ground-stations/", label: "Ground Stations", match: "/ground-stations" },
+  { href: "/developers/", label: "Developers", match: "/developers" },
+];
+
+function isCurrent(match: string) {
+  if (match === "/about") {
+    return pathname === "/about/" || pathname.startsWith("/about/") || pathname === "/";
+  }
+  return pathname === `${match}/` || pathname.startsWith(`${match}/`);
+}
+
+const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Glider Network`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light only" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" sizes="64x64" href="/ogn-favicon-64x64.png" />
+    <link rel="icon" type="image/png" sizes="128x128" href="/ogn-favicon-128x128.png" />
+    <link rel="apple-touch-icon" href="/ogn-logo-256x256.png" />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">
+          <img src="/ogn-logo-256x256.png" width="52" height="52" alt="Open Glider Network" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" id="nav-toggle">
+          Menu
+        </button>
+        <nav class="site-nav" id="site-menu" aria-label="Primary">
+          <ul>
+            {
+              nav.map((item) => (
+                <li>
+                  <a href={item.href} aria-current={isCurrent(item.match) ? "page" : undefined}>
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="search-toggle" type="button" id="search-open" aria-haspopup="dialog">
+            Search
+          </button>
+          <a class="btn btn-primary" href="https://live.glidernet.org">Live Map</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="content" class:list={["page", wide && "page-wide"]} data-pagefind-body>
+      {
+        breadcrumb.length > 0 && (
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            {breadcrumb.map((crumb, index) => (
+              <>
+                {index > 0 && <span aria-hidden="true">›</span>}
+                {index === breadcrumb.length - 1 ? (
+                  <span>{crumb.label}</span>
+                ) : (
+                  <a href={crumb.href}>{crumb.label}</a>
+                )}
+              </>
+            ))}
+          </nav>
+        )
+      }
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>Open Glider Network · <a href="https://glidernet.org">glidernet.org</a></div>
+        <div>
+          <a href="/ogn-data-usage/">Data usage rules</a>
+          {" · "}
+          <a href="/contribute/">Edit this website</a>
+          {" · "}
+          <a href="/contact/">Contact</a>
+          {" · "}
+          <a href="https://groups.google.com/forum/#!forum/openglidernetwork">Google Group</a>
+          {" · "}
+          <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+      <form method="dialog">
+        <h2 id="search-title">Search glidernet.org</h2>
+        <input id="search-input" type="search" placeholder="Search guides, receivers, developers…" autocomplete="off" />
+        <ul class="search-results" id="search-results"></ul>
+        <p><button class="btn btn-secondary" value="close">Close</button></p>
+      </form>
+    </dialog>
+
+    <script>
+      const toggle = document.getElementById("nav-toggle");
+      const menu = document.getElementById("site-menu");
+      toggle?.addEventListener("click", () => {
+        const open = menu?.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+
+      const dialog = document.getElementById("search-dialog") as HTMLDialogElement | null;
+      const openBtn = document.getElementById("search-open");
+      const input = document.getElementById("search-input") as HTMLInputElement | null;
+      const results = document.getElementById("search-results");
+      let pagefind: any = null;
+
+      async function loadPagefind() {
+        if (pagefind) return pagefind;
+        try {
+          pagefind = await import(/* @vite-ignore */ "/pagefind/pagefind.js");
+          await pagefind.init();
+        } catch {
+          pagefind = null;
+        }
+        return pagefind;
+      }
+
+      openBtn?.addEventListener("click", async () => {
+        dialog?.showModal();
+        input?.focus();
+        await loadPagefind();
+      });
+
+      document.querySelectorAll(".prose table").forEach((table) => {
+        const headers = [...table.querySelectorAll("th")].map((th) => th.textContent?.trim() || "");
+        table.querySelectorAll("tr").forEach((row) => {
+          const cells = [...row.children];
+          const filled = cells.filter((cell) => (cell.textContent || "").trim());
+          if (filled.length <= 1) return;
+          cells.forEach((cell, index) => {
+            if (cell.tagName === "TD" && headers[index]) {
+              cell.setAttribute("data-label", headers[index]);
+            }
+          });
+        });
+      });
+
+      input?.addEventListener("input", async () => {
+        if (!results) return;
+        const q = input.value.trim();
+        results.innerHTML = "";
+        if (!q) return;
+        const pf = await loadPagefind();
+        if (!pf) {
+          results.innerHTML = "<li>Search is available on the built site.</li>";
+          return;
+        }
+        const search = await pf.search(q);
+        const items = await Promise.all(search.results.slice(0, 8).map((r: any) => r.data()));
+        results.innerHTML = items
+          .map(
+            (item: any) =>
+              `<li><a href="${item.url}"><strong>${item.meta?.title || item.url}</strong><small>${item.excerpt || ""}</small></a></li>`,
+          )
+          .join("");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,312 @@
+[
+  {
+    "name": "OGN Live",
+    "url": "https://live.glidernet.org",
+    "kind": "Website",
+    "summary": "Official live map of aircraft and receivers.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Official display of the OGN feed. Not listed as a publishing TOCALL."
+  },
+  {
+    "name": "OGN Range",
+    "url": "https://ognrange.glidernet.org",
+    "kind": "Website",
+    "summary": "Reception-range diagrams for OGN receivers.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Uses OGN data for coverage analysis."
+  },
+  {
+    "name": "OGN Flight Logbook",
+    "url": "https://logbook.glidernet.org/",
+    "kind": "Website",
+    "summary": "Flight logs for airfields that host a receiver.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Uses OGN data."
+  },
+  {
+    "name": "Device Database",
+    "url": "https://ddb.glidernet.org/",
+    "kind": "Website",
+    "summary": "Register an aircraft and set tracking / identification privacy.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Registration service, not a position publisher."
+  },
+  {
+    "name": "Gliderradar",
+    "url": "https://www.gliderradar.com",
+    "kind": "Website",
+    "summary": "Live 2D map with filters and analytic tools.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "Glidertracker",
+    "url": "http://glidertracker.org/",
+    "kind": "Website",
+    "summary": "Live tracking with barometric altitude and receiver aircraft lists.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "KTrax",
+    "url": "http://www.kisstech.ch/ktrax/",
+    "kind": "Website",
+    "summary": "Live tracking integrated with logbook and range analysis.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "navplan.ch",
+    "url": "https://navplan.ch/#/traffic",
+    "kind": "Website",
+    "summary": "Live OGN traffic visualization in Switzerland.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "GlideAndSeek",
+    "url": "https://glideandseek.com",
+    "kind": "Website",
+    "summary": "Live map that can display Soaringspot tasks.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "Airgaze",
+    "url": "https://airgaze.eu/map/",
+    "kind": "Website",
+    "summary": "Gliding traffic and weather webcams.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live display. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "SafeSky",
+    "url": "https://www.safesky.app",
+    "kind": "App",
+    "summary": "Traffic app and live map that includes OGN and other feeds.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNSKY",
+    "publisherNote": "tocalls.txt lists OGNSKY for SafeSky devices/app."
+  },
+  {
+    "name": "PilotAware",
+    "url": "https://www.pilotaware.com/",
+    "kind": "Device",
+    "summary": "Electronic conspicuity system integrated with OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNPAW",
+    "publisherNote": "tocalls.txt lists OGNPAW and OGPAW for PilotAware."
+  },
+  {
+    "name": "SPOT",
+    "url": "https://www.findmespot.com",
+    "kind": "Device",
+    "summary": "Satellite tracker whose positions can appear on OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGSPOT",
+    "publisherNote": "tocalls.txt lists OGSPOT for SPOT."
+  },
+  {
+    "name": "Spidertracks",
+    "url": "https://www.spidertracks.com",
+    "kind": "Device",
+    "summary": "Aircraft tracking service integrated with OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGSPID",
+    "publisherNote": "tocalls.txt lists OGSPID for Spider."
+  },
+  {
+    "name": "LiveTrack24",
+    "url": "https://www.livetrack24.com/",
+    "kind": "Website",
+    "summary": "Live tracking service with an OGN feed.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGLT24",
+    "publisherNote": "tocalls.txt lists OGLT24 for LiveTrack24."
+  },
+  {
+    "name": "Skylines",
+    "url": "https://www.skylines.aero/",
+    "kind": "Website",
+    "summary": "Live tracking and flight analysis.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGSKYL",
+    "publisherNote": "tocalls.txt lists OGSKYL for Skyline."
+  },
+  {
+    "name": "Flymaster",
+    "url": "https://www.flymaster.net/",
+    "kind": "Device",
+    "summary": "Flight instruments whose live track can be published to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGFLYM",
+    "publisherNote": "tocalls.txt lists OGFLYM for Flymaster devices."
+  },
+  {
+    "name": "Garmin inReach",
+    "url": "https://discover.garmin.com/en-US/inreach/personal/",
+    "kind": "Device",
+    "summary": "Satellite communicator whose positions can be forwarded to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNINRE",
+    "publisherNote": "tocalls.txt lists OGNINRE for Garmin InReach devices."
+  },
+  {
+    "name": "Stratux",
+    "url": "https://stratux.me/",
+    "kind": "Device",
+    "summary": "Open ADS-B / traffic receiver that can participate in the OGN ecosystem.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGSTUX",
+    "publisherNote": "tocalls.txt lists OGSTUX for Stratux trackers."
+  },
+  {
+    "name": "AirMate",
+    "url": "https://www.airmate.aero",
+    "kind": "App",
+    "summary": "Navigation app with an OGN publishing TOCALL.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGAIRM",
+    "publisherNote": "tocalls.txt lists OGAIRM for AirMate."
+  },
+  {
+    "name": "flyxc",
+    "url": "https://flyxc.app/",
+    "kind": "App",
+    "summary": "Paragliding and hang-gliding tracking app.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "FXCAPP",
+    "publisherNote": "tocalls.txt lists FXCAPP for flyxc."
+  },
+  {
+    "name": "WeGlide",
+    "url": "https://www.weglide.org/",
+    "kind": "Website",
+    "summary": "Gliding community and scoring platform.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNWGL",
+    "publisherNote": "tocalls.txt lists OGNWGL for WeGlide."
+  },
+  {
+    "name": "PureTrack",
+    "url": "https://puretrack.io/",
+    "kind": "App",
+    "summary": "Live tracking app for free flight.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNPUR",
+    "publisherNote": "tocalls.txt lists OGNPUR for PureTrack."
+  },
+  {
+    "name": "XCSoar",
+    "url": "https://xcsoar.org/",
+    "kind": "App",
+    "summary": "Open-source glide computer; XCSoar Cloud publishes to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNXCS",
+    "publisherNote": "tocalls.txt lists OGNXCS for XCSoar Cloud."
+  },
+  {
+    "name": "ognLogBook",
+    "url": "https://ognlogbook.com/",
+    "kind": "Website",
+    "summary": "Logbook focused on eastern European countries.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a logbook. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "APRSDroid",
+    "url": "http://aprsdroid.org",
+    "kind": "App",
+    "summary": "Android APRS client that can display the OGN feed.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Wiki setup guide tells users to disable position reporting. No publishing TOCALL."
+  },
+  {
+    "name": "XCguide",
+    "url": "https://play.google.com/store/apps/details?id=indysoft.xc_guide",
+    "kind": "App",
+    "summary": "Live viewer used by paraglider pilots.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null,
+    "publisherNote": "Listed on the wiki as a live app. No publishing TOCALL in tocalls.txt."
+  },
+  {
+    "name": "Capturs",
+    "url": "https://www.capturs.com/",
+    "kind": "Device",
+    "summary": "GPS tracker with an OGN publishing TOCALL.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGCAPT",
+    "publisherNote": "tocalls.txt lists OGCAPT for Capture."
+  },
+  {
+    "name": "Naviter",
+    "url": "https://naviter.com",
+    "kind": "Device",
+    "summary": "SeeYou / Oudie devices that can publish to OGN.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNAVI",
+    "publisherNote": "tocalls.txt lists OGNAVI for Naviter devices."
+  },
+  {
+    "name": "Volandoo",
+    "url": "https://www.volandoo.com/",
+    "kind": "App",
+    "summary": "Free-flight tracking platform.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNVOL",
+    "publisherNote": "tocalls.txt lists OGNVOL for Volandoo."
+  },
+  {
+    "name": "Wingman",
+    "url": "https://www.wingmanfly.app/",
+    "kind": "App",
+    "summary": "Free-flight companion app.",
+    "uses": true,
+    "publishes": true,
+    "tocall": "OGNWMN",
+    "publisherNote": "tocalls.txt lists OGNWMN for Wingman."
+  }
+]

@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Open Glider Network" description="Community tracking network for gliders, drones and other aircraft.">
+  <section class="hero">
+    <img class="hero-logo" src="/ogn-logo-256x256.png" width="88" height="88" alt="" />
+    <h1>Open Glider Network</h1>
+    <p class="lede">
+      OGN is a community-run tracking network for gliders, drones and other aircraft.
+      Receivers, open protocols and shared live data help pilots, clubs and search-and-rescue teams see traffic that radar often misses.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://live.glidernet.org">Open the live map</a>
+      <a class="btn btn-secondary" href="/about/">About OGN</a>
+    </div>
+  </section>
+
+  <h2>Start here</h2>
+  <ul class="card-list">
+    <li><a class="card" href="/live-and-apps/"><strong>Live &amp; Apps</strong><span>Live map, logbooks, and apps that use or publish OGN data.</span></a></li>
+    <li><a class="card" href="/pilots/"><strong>Pilots</strong><span>Device database, privacy, IGC logs, and OGN trackers.</span></a></li>
+    <li><a class="card" href="/ground-stations/"><strong>Ground Stations</strong><span>Install a receiver and browse country receiver lists.</span></a></li>
+    <li><a class="card" href="/developers/"><strong>Developers</strong><span>Read the APRS feed or publish positions to OGN.</span></a></li>
+  </ul>
+
+  <h2>How the network fits together</h2>
+  <p>
+    Ground receivers decode radio beacons and send reports to the OGN APRS servers.
+    The device database records how each aircraft wants to be shown.
+    Websites and apps then display the live feed under the <a href="/ogn-data-usage/">OGN data usage rules</a>.
+  </p>
+  <p>
+    <img src="/images/OGN_Arch.png" alt="OGN architecture diagram" />
+  </p>
+
+  <h2>Join the community</h2>
+  <p>
+    OGN is built by volunteers. Subscribe to the <a href="https://groups.google.com/forum/#!forum/openglidernetwork">Open Glider Network Google Group</a> to ask questions and follow announcements. For core-team mail, write to <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>.
+  </p>
+  <p>
+    Anyone can improve this website. See <a href="/contribute/">how to edit glidernet.org</a>.
+  </p>
+</BaseLayout>

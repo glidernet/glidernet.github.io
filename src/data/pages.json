@@ -1,0 +1,791 @@
+[
+  {
+    "path": "/about/",
+    "title": "About OGN",
+    "description": "Motivation and system architecture: receivers, servers, DDB, clients, SAR.",
+    "section": "about",
+    "sources": [
+      "about"
+    ]
+  },
+  {
+    "path": "/about/faq/",
+    "title": "Frequently Asked Questions",
+    "description": "Main FAQ, updated Aug 2026; mostly receiver operation, hardware and configuration.",
+    "section": "about",
+    "sources": [
+      "faq",
+      "ogn-receiver-faq"
+    ]
+  },
+  {
+    "path": "/about/history/",
+    "title": "History",
+    "description": "Timeline of OGN, FLARM and tracker milestones.",
+    "section": "about",
+    "sources": [
+      "history",
+      "ogn-tracker-history"
+    ]
+  },
+  {
+    "path": "/about/ideas/",
+    "title": "Nice-to-have Ideas",
+    "description": "Community wish list (2021).",
+    "section": "about",
+    "sources": [
+      "nice-to-have-ideas"
+    ]
+  },
+  {
+    "path": "/about/infrastructure/",
+    "title": "OGN Infrastructure",
+    "description": "Table of OGN servers, locations, services and owners.",
+    "section": "about",
+    "sources": [
+      "ogn-infrastructure"
+    ]
+  },
+  {
+    "path": "/about/logos/",
+    "title": "OGN Project Logos",
+    "description": "OGN project logos in PNG and EPS.",
+    "section": "about",
+    "sources": [
+      "logos"
+    ]
+  },
+  {
+    "path": "/about/news/",
+    "title": "Announcements",
+    "description": "Announcements from 2014 to 2018.",
+    "section": "about",
+    "sources": [
+      "news"
+    ]
+  },
+  {
+    "path": "/about/press/",
+    "title": "Marketing Materials",
+    "description": "Presentations, articles and material about OGN.",
+    "section": "about",
+    "sources": [
+      "marketing-materials"
+    ]
+  },
+  {
+    "path": "/about/search-and-rescue/",
+    "title": "SAR - Search And Rescue",
+    "description": "What to do when an aircraft is missing, and how OGN helps SAR.",
+    "section": "about",
+    "sources": [
+      "sar"
+    ]
+  },
+  {
+    "path": "/contact/",
+    "title": "Contact",
+    "description": "Discussion group, core team email, Matrix/IRC chat.",
+    "section": "about",
+    "sources": [
+      "contact",
+      "subscribing"
+    ]
+  },
+  {
+    "path": "/developers/",
+    "title": "Aprs Server",
+    "description": "Role of the OGN APRS servers and links to connected receivers.",
+    "section": "developers",
+    "sources": [
+      "aprs-server",
+      "aprs-server-list",
+      "ttn-interface",
+      "ogn-p"
+    ]
+  },
+  {
+    "path": "/developers/aprs-examples/",
+    "title": "Aprs Interaction Examples",
+    "description": "Example dialogs with the APRS servers: login, positions, keepalive.",
+    "section": "developers",
+    "sources": [
+      "aprs-interaction-examples"
+    ]
+  },
+  {
+    "path": "/developers/aprs-protocol/",
+    "title": "OGN APRS Protocol",
+    "description": "OGN APRS protocol overview: receiver beacons, aircraft packets, status.",
+    "section": "developers",
+    "sources": [
+      "wiki:ogn-flavoured-aprs",
+      "wiki:decoding-the-data"
+    ]
+  },
+  {
+    "path": "/developers/clients/",
+    "title": "Client libraries",
+    "description": "Java client, commons, gateway and gateway-web documentation.",
+    "section": "developers",
+    "sources": [
+      "wiki:ogn-gateway-java-howto-build",
+      "dev-perl",
+      "dev-python",
+      "dev-ruby",
+      "dev-java:ogn-client",
+      "dev-cpp",
+      "dev-java",
+      "ogndemoreceiverbeaconsclient-output",
+      "dev-java:ogn-gateway-java",
+      "dev-java:ogn-gateway-web",
+      "dev-php",
+      "ogn-gateway-java-for-atc",
+      "dev-java:ogn-commons",
+      "ogndemoaircraftbeaconsclient-output",
+      "ogndemoaircraftbeaconsclient2-output"
+    ]
+  },
+  {
+    "path": "/developers/ogn-tracking-protocol/",
+    "title": "OGN Tracking Protocol (OGNTP)",
+    "description": "OGNTP radio protocol: physical layer, packet and header formats.",
+    "section": "developers",
+    "sources": [
+      "ogn-tracking-protocol"
+    ]
+  },
+  {
+    "path": "/developers/overview/",
+    "title": "OGN developers corner",
+    "description": "Developers corner: repositories, data subscription, APIs, Docker images.",
+    "section": "developers",
+    "sources": [
+      "dev"
+    ]
+  },
+  {
+    "path": "/developers/using-ogn-data/",
+    "title": "Subscribing to OGN Data",
+    "description": "Subscribing to OGN APRS servers and gateways.",
+    "section": "developers",
+    "sources": [
+      "wiki:subscribe-to-ogn-data"
+    ]
+  },
+  {
+    "path": "/ground-stations/chinese-antenna-collective-order/",
+    "title": "Chinese Antennas Collective Order",
+    "description": "2014 collective antenna order.",
+    "section": "ground-stations",
+    "sources": [
+      "chinese-antenna-collective-order"
+    ]
+  },
+  {
+    "path": "/ground-stations/configuration/",
+    "title": "Receiver Configuration File",
+    "description": "Receiver configuration file format and parameter reference (Aug 2026).",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:receiver-config-file"
+    ]
+  },
+  {
+    "path": "/ground-stations/downloads/",
+    "title": "Downloads",
+    "description": "Receiver images, binaries and software downloads.",
+    "section": "ground-stations",
+    "sources": [
+      "downloads"
+    ]
+  },
+  {
+    "path": "/ground-stations/firewall/",
+    "title": "Firewall Rules",
+    "description": "Network flows used by a receiver.",
+    "section": "ground-stations",
+    "sources": [
+      "firewall-rules"
+    ]
+  },
+  {
+    "path": "/ground-stations/hardware/",
+    "title": "Hardware & Software",
+    "description": "Receiver hardware and software: antenna, SDR, parts (Aug 2026).",
+    "section": "ground-stations",
+    "sources": [
+      "ogn-receiver-hardware-and-software",
+      "cpu-boards",
+      "dvbt-dongles",
+      "receiver-finding-good-location",
+      "radio-stuff"
+    ]
+  },
+  {
+    "path": "/ground-stations/installation/",
+    "title": "Receiver Installation",
+    "description": "Starting point for installing a new OGN station.",
+    "section": "ground-stations",
+    "sources": [
+      "ogn-receiver-installation",
+      "wiki:pi-3g-mobile-data",
+      "ogn-receiver-installation-member-tutorials"
+    ]
+  },
+  {
+    "path": "/ground-stations/installation/manual/",
+    "title": "Manual Installation Guide (all platforms)",
+    "description": "Manual rtlsdr-ogn installation for all platforms (Aug 2026).",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:manual-installation-guide"
+    ]
+  },
+  {
+    "path": "/ground-stations/installation/other-boards/",
+    "title": "Other board installation",
+    "description": "rtlsdr-ogn installation on Banana Pi (2018).",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:banana-pi-installation",
+      "wiki:gentoo",
+      "wiki:odroid-c1-installation",
+      "wiki:odroid-u3-installation",
+      "wiki:rk3188-installation"
+    ]
+  },
+  {
+    "path": "/ground-stations/installation/raspberry-pi/",
+    "title": "Raspberry Pi Installation",
+    "description": "Raspberry Pi installation of rtlsdr-ogn.",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:raspberry-pi-installation",
+      "wiki:headless-raspberry-pi-zero"
+    ]
+  },
+  {
+    "path": "/ground-stations/multiple-receivers/",
+    "title": "Multiple Receivers Configuration on a Quad-Core Raspberry Pi",
+    "description": "Running several receivers with sector antennas on one Raspberry Pi.",
+    "section": "ground-stations",
+    "sources": [
+      "multiple-receivers-configuration-on-raspi"
+    ]
+  },
+  {
+    "path": "/ground-stations/naming/",
+    "title": "Receiver Naming Convention",
+    "description": "Rules for choosing a receiver name.",
+    "section": "ground-stations",
+    "sources": [
+      "receiver-naming-convention"
+    ]
+  },
+  {
+    "path": "/ground-stations/pilotaware-uplink/",
+    "title": "Add a PilotAware Uplink",
+    "description": "Broadcasting OGN traffic to PilotAware-equipped aircraft.",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:add-pilotaware-uplink"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/",
+    "title": "Open Glider Network Project",
+    "description": "Index of receiver lists by country, with status colour legend and editing instructions.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/argentina/",
+    "title": "Argentina receivers",
+    "description": "Community-maintained receiver list for Argentina: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-argentina"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/australia/",
+    "title": "Australia receivers",
+    "description": "Community-maintained receiver list for Australia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-australia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/austria/",
+    "title": "Austria receivers",
+    "description": "Community-maintained receiver list for Austria: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-austrian",
+      "test"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/belgium/",
+    "title": "Belgium receivers",
+    "description": "Community-maintained receiver list for Belgium: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-belgium"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/canada/",
+    "title": "Canada receivers",
+    "description": "Community-maintained receiver list for Canada: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-canada"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/chile/",
+    "title": "Chile receivers",
+    "description": "Community-maintained receiver list for Chile: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-chile"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/czech-republic/",
+    "title": "Czech Republic receivers",
+    "description": "Community-maintained receiver list for Czech Republic: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-czech"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/denmark/",
+    "title": "Denmark receivers",
+    "description": "Community-maintained receiver list for Denmark: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-denmark"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/estonia/",
+    "title": "Estonia receivers",
+    "description": "Community-maintained receiver list for Estonia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-estonia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/finland/",
+    "title": "Finland receivers",
+    "description": "Community-maintained receiver list for Finland: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-finland"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/france/",
+    "title": "France receivers",
+    "description": "Community-maintained receiver list for France: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-french"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/germany/",
+    "title": "Germany receivers",
+    "description": "Community-maintained receiver list for Germany: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-german"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/hungary/",
+    "title": "Hungary receivers",
+    "description": "Community-maintained receiver list for Hungary: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-hungary"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/iceland/",
+    "title": "Iceland receivers",
+    "description": "Community-maintained receiver list for Iceland: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-iceland"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/india/",
+    "title": "India receivers",
+    "description": "Community-maintained receiver list for India: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-india"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/indonesia/",
+    "title": "Indonesia receivers",
+    "description": "Community-maintained receiver list for Indonesia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-indonesia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/israel/",
+    "title": "Israel receivers",
+    "description": "Community-maintained receiver list for Israel: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-israel"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/italy/",
+    "title": "Italy receivers",
+    "description": "Community-maintained receiver list for Italy: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-italy"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/lithuania/",
+    "title": "Lithuania receivers",
+    "description": "Community-maintained receiver list for Lithuania: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-lithuania"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/namibia/",
+    "title": "Namibia receivers",
+    "description": "Community-maintained receiver list for Namibia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-namibia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/new-zealand/",
+    "title": "New Zealand receivers",
+    "description": "Community-maintained receiver list for New Zealand: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-nz"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/norway/",
+    "title": "Norway receivers",
+    "description": "Community-maintained receiver list for Norway: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-norway"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/poland/",
+    "title": "Poland receivers",
+    "description": "Community-maintained receiver list for Poland: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-poland"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/portugal/",
+    "title": "Portugal receivers",
+    "description": "Community-maintained receiver list for Portugal: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-portugal"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/romania/",
+    "title": "Romania receivers",
+    "description": "Community-maintained receiver list for Romania: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-romania"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/russia/",
+    "title": "Russia receivers",
+    "description": "Community-maintained receiver list for Russia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-russia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/serbia/",
+    "title": "Serbia receivers",
+    "description": "Community-maintained receiver list for Serbia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-serbia",
+      "list-of-receivers-rs"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/slovakia/",
+    "title": "Slovakia receivers",
+    "description": "Community-maintained receiver list for Slovakia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-slovakia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/slovenia/",
+    "title": "Slovenia receivers",
+    "description": "Community-maintained receiver list for Slovenia: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-slovenia"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/south-africa/",
+    "title": "South Africa receivers",
+    "description": "Community-maintained receiver list for South Africa: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-south-africa"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/spain/",
+    "title": "Spain receivers",
+    "description": "Community-maintained receiver list for Spain: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-spain"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/sweden/",
+    "title": "Sweden receivers",
+    "description": "Community-maintained receiver list for Sweden: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-swedish"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/switzerland/",
+    "title": "Switzerland receivers",
+    "description": "Community-maintained receiver list for Switzerland: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-swiss"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/the-netherlands/",
+    "title": "The Netherlands receivers",
+    "description": "Community-maintained receiver list for The Netherlands: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-dutch"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/uk/",
+    "title": "United Kingdom receivers",
+    "description": "Community-maintained receiver list for UK: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-uk",
+      "wiki:list-of-receivers-managed-by-paul-ruskin"
+    ]
+  },
+  {
+    "path": "/ground-stations/receivers/united-states/",
+    "title": "United States receivers",
+    "description": "Community-maintained receiver list for United States: station names, locations, status notes, photos, contacts.",
+    "section": "ground-stations",
+    "sources": [
+      "list-of-receivers-united-states"
+    ]
+  },
+  {
+    "path": "/ground-stations/reliability/",
+    "title": "Receiver reliability",
+    "description": "Sending email notifications from a receiver.",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:email-out",
+      "wiki:prevent-sd-card-corruption",
+      "raspberry-pi-increase-stability"
+    ]
+  },
+  {
+    "path": "/ground-stations/troubleshooting/",
+    "title": "Software Troubleshooting Guide",
+    "description": "Checks when receiver software does not work.",
+    "section": "ground-stations",
+    "sources": [
+      "wiki:software-troubleshooting-guide"
+    ]
+  },
+  {
+    "path": "/live-and-apps/",
+    "title": "Live tracking",
+    "description": "Using APRSDroid on Android (2015).",
+    "section": "live-and-apps",
+    "sources": [
+      "for-android-users",
+      "stats"
+    ]
+  },
+  {
+    "path": "/live-and-apps/competitions/",
+    "title": "Competition tracking",
+    "description": "Live competition tracking tools and task setup (updated Aug 2026).",
+    "section": "live-and-apps",
+    "sources": [
+      "wiki:competition-tracking"
+    ]
+  },
+  {
+    "path": "/pilots/",
+    "title": "Pilots",
+    "description": "Short pointer to ddb.glidernet.org.",
+    "section": "pilots",
+    "sources": [
+      "ddb",
+      "ddb-list"
+    ]
+  },
+  {
+    "path": "/pilots/find-your-id/",
+    "title": "Find out your Flarm-ID",
+    "description": "How to find a FLARM ID or ICAO 24-bit address.",
+    "section": "pilots",
+    "sources": [
+      "wiki:lookupflarmid"
+    ]
+  },
+  {
+    "path": "/pilots/igc-logs/",
+    "title": "IGC logs",
+    "description": "IGC flight logs, 24-hour availability and privacy limits.",
+    "section": "pilots",
+    "sources": [
+      "igc"
+    ]
+  },
+  {
+    "path": "/pilots/privacy/",
+    "title": "Opt In / Opt Out",
+    "description": "How pilots opt in or out of tracking and identification.",
+    "section": "pilots",
+    "sources": [
+      "opt-in-opt-out"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/",
+    "title": "OGN Tracker",
+    "description": "OGN Tracker overview, hardware choices and interoperability (Aug 2026).",
+    "section": "pilots",
+    "sources": [
+      "ogn-tracker",
+      "ogn-uav",
+      "ogn-tracker-faq"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/ads-l/",
+    "title": "ADS-L",
+    "description": "ADS-L protocol: bands, physical layer, packet format (Aug 2026).",
+    "section": "pilots",
+    "sources": [
+      "ads-l"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/diy/",
+    "title": "Cheap Do-It-Yourself OGN tracker",
+    "description": "Index of cheap DIY OGN trackers (ESP32, STM32, community builds).",
+    "section": "pilots",
+    "sources": [
+      "ogn-tracker-diy",
+      "ogn-tracker-diy-other-examples"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/diy/esp32-ubuntu-vagrant/",
+    "title": "Esp32 Ogn Tracker Ubuntu Vagrant",
+    "description": "Vagrant file for an old ESP32 build environment.",
+    "section": "pilots",
+    "sources": [
+      "esp32-ogn-tracker-ubuntu-vagrant"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/diy/esp32/",
+    "title": "ESP32 OGN DIY-Tracker",
+    "description": "ESP32 DIY tracker: hardware, pinout, displays, MAVLink.",
+    "section": "pilots",
+    "sources": [
+      "esp32-ogn-tracker"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/diy/stm32/",
+    "title": "STM32 OGN Tracker",
+    "description": "STM32 DIY tracker: parts, assembly, firmware, configuration.",
+    "section": "pilots",
+    "sources": [
+      "stm32-ogn-tracker"
+    ]
+  },
+  {
+    "path": "/pilots/trackers/modules/",
+    "title": "Ogn Tracker Modules",
+    "description": "Flashable modules for OGN tracker firmware and buying checklist (Aug 2026).",
+    "section": "pilots",
+    "sources": [
+      "ogn-tracker-modules"
+    ]
+  },
+  {
+    "path": "/privacy/",
+    "title": "Privacy policy",
+    "description": "Wikidot default privacy policy template.",
+    "section": "about",
+    "sources": [
+      "legal:privacy-policy"
+    ]
+  },
+  {
+    "path": "/terms/",
+    "title": "Terms of use",
+    "description": "Wikidot default terms of use template.",
+    "section": "about",
+    "sources": [
+      "legal:terms-of-use"
+    ]
+  }
+]
