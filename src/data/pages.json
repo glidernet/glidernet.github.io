@@ -90,9 +90,7 @@
     "section": "developers",
     "sources": [
       "aprs-server",
-      "aprs-server-list",
-      "ttn-interface",
-      "ogn-p"
+      "ttn-interface"
     ]
   },
   {

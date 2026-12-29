@@ -29,16 +29,6 @@ For more information about the APRS server software please visit following [link
 
 Also see [OGN infrastructure](/about/infrastructure/) details.
 
-
-## aprs-server-list
-
-- [glidern1.glidernet.org](http://glidern1.glidernet.org:14501)
-- [glidern2.glidernet.org](http://glidern2.glidernet.org:14501)
-- [glidern3.glidernet.org](http://glidern3.glidernet.org:14501)
-- [glidern4.glidernet.org](http://glidern4.glidernet.org:14501)
-- [glidern5.glidernet.org](http://glidern5.glidernet.org:14501)
-
-
 ## TTN interface
 
 Successful experiments have been conducted to transmit position data through LoRaWAN and [The Things Network](https://www.thethingsnetwork.org/).  
@@ -50,19 +40,3 @@ Currently the ESP32 OGN-Tracker supports TTN method at a beta-test level. If you
 In principle any LoRaWAN device can send its position/status/information data if it only uses the right format and application and device keys.
 
 The application ID on the TTN is [ogn](https://console.thethingsnetwork.org/applications/ogn/) and it is integrated with the [TTN Mapper](https://ttnmapper.org/) under the experiment name [ogn](https://ttnmapper.org/experiments/?experiment=ogn) and so the range data is viewable there.
-
-
-## OGN packets pre-processing
-
-![under_construction.png](/images/wiki/ogn-p/under_construction.png)
-
-# What kind of issues does OGN-P addresses
-
-## position ambiguity issue
-
-Concerns FLARM packets received by OGN stations.
-
-ex1)  
-![pos-issue1.png](/images/wiki/ogn-p/pos-issue1.png)  
-ex2)  
-![pos-issue2.png](/images/wiki/ogn-p/pos-issue2.png)

@@ -57,8 +57,8 @@ Unless you see such an output, Apache Maven is not correctly configured. Please 
 
 OK, so JDK and Maven are there, time to build the gateway. Since ogn-gatway-java depends on ogn-commons-java and ogn-client-java you need to build all three modules in the following order:
 
-1. [ogn-commons-java](/developers/clients/#ogn-commons-java)
-2. [ogn-client-java](/developers/clients/#ogn-client-java)
+1. [ogn-commons-java](/developers/clients/#ogn-commons)
+2. [ogn-client-java](/developers/clients/#ogn-client-1)
 3. [ogn-gateway-java](/developers/clients/#ogn-gateway-java)
 
 All you need to do is:  
@@ -904,7 +904,7 @@ Follow this [simple procedure](http://examples.javacodegeeks.com/enterprise-java
 OGN gateway is a java application which subscribes to OGN data (AircraftBeacons and ReceiverBeacons) and:
 
 - decodes received OGN APRS messages and logs aircraft beacons into IGC files ( unless IGC logging is disabled )
-- relays received and decoded beacons to ogn-gateway plugins for further processing. (See [list of available plugins](#available_ogn_gateway_plugins) below)
+- relays received and decoded beacons to ogn-gateway plugins for further processing. (See [list of available plugins](#available-plugins) below)
 
 ![ogn-gateway-pure-aprs-standalone.png](/images/wiki/dev-java-ogn-gateway-java/ogn-gateway-pure-aprs-standalone.png)
 
@@ -944,7 +944,7 @@ Implementing a new ogn plugin is generally quite easy (well..it depends of cours
 org.ogn.gateway.fr24.FR24Forwarder
 ```
 
-For a reference have a look into the code of any existing plugins from the [list](#available_ogn_gateway_plugins)
+For a reference have a look into the code of any existing plugins from the [list](#available-plugins)
 
 ## Deploying a new plugin
 
@@ -1169,7 +1169,7 @@ For more information on jconsole's features please refer to this [manual](http:/
 There is a set of configuration parameters which can be set in order to tune OGN gateway. These parameters can be specified in the ogn.properties, passed to the java process directly as JVM env variables (-Dvariabe=value) or set through system environment variables. In either case the result is the same.  
 Unless overwritten, the gateway will use default values for all its parameters. To see the parameters names as well as their default values, please refer to the gateway's [Configuration](https://github.com/wbuczak/ogn-gateway-java/blob/master/src/main/java/org/ogn/gateway/Configuration.java) class definition (parameter names and their default values can be seen annotated with @Value).
 
-Please also note that the whole Configuration class is a JMX bean and all its attributes can be [introspected through JMX](#jmx)
+Please also note that the whole Configuration class is a JMX bean and all its attributes can be [introspected through JMX](#introspecting-the-gateway-process-jmx)
 
 # [OGN gateway for the ATC](/developers/clients/)
 

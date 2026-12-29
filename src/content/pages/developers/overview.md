@@ -19,10 +19,10 @@ This section is dedicated to developers who either work on improvements of the O
 
 # OGN Tracker development (software)
 
-[ESP32 DIY OGN Tracker](/pilots/trackers/diy/esp32/#software)  
+[ESP32 DIY OGN Tracker](/pilots/trackers/diy/esp32/#esp32-toolchain)  
 [STM32 DIY OGN Tracker](/pilots/trackers/diy/stm32/)
 
-[OGN Tracker based on Spirit1 RF module](/about/history/#software)
+[OGN Tracker based on Spirit1 RF module](/about/history/#the-design)
 
 # Subscribing to OGN data
 

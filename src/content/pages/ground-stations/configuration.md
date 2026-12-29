@@ -181,7 +181,7 @@ RF:
 
 See also:
 
-- [manual installation guide, bias-T section](/ground-stations/installation/manual/#toc10)
+- [manual installation guide, bias-T section](/ground-stations/installation/manual/#optional-rtl-sdrcom-v3-bias-t-support)
 
 ## SDR device selection
 

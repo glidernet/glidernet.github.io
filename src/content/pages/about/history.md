@@ -85,7 +85,7 @@ breadcrumb:
 | 12.03.2025 |  |  |  | X | OGN release version 0.3.3 to support Flarm, OGNTP, FANET, ADS-B and ADS-L |
 | 12.04.2025 |  |  |  | X | OGN becomes part of the EASA ADS-L coalition |
 
-See also [News on OGN Tracker](/pilots/trackers/#toc5).
+See also [News on OGN Tracker](/pilots/trackers/#a-bit-of-history).
 
 Sources: OGN forum, Flarm, Google, FAI
 

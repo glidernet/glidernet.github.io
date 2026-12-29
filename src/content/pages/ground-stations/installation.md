@@ -20,8 +20,8 @@ Great! So you think about installing new OGN station at your location. Before yo
 - [Finding a good location for my new OGN receiver](/ground-stations/hardware/)
 - [Some basics about the radio stuff](/ground-stations/hardware/)
 - [Choosing the right name for my receiver: OGN receiver naming convention](/ground-stations/naming/)
-- [What hardware do I need ?](/ground-stations/hardware/#hardware)
-- [Software installation instructions](/ground-stations/hardware/#receiver-software-installation)
+- [What hardware do I need ?](/ground-stations/hardware/#minimal-receiver-build)
+- [Software installation instructions](/ground-stations/hardware/#software)
 - [FAQ](/about/faq/)
 
 ## Additionally, some tutorials prepared by our community members

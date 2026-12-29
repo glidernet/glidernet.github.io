@@ -59,4 +59,4 @@ Ben built his tracker based on this design, with his permission, here are the ph
 
 ## Sylwester's SPIRIT1 OGN tracker
 
-One of the first OGN trackers. Sylwester tested SPIRIT1 RF module. More info [here](/about/history/#toc3)
+One of the first OGN trackers. Sylwester tested SPIRIT1 RF module. More info [here](/about/history/#the-design)
