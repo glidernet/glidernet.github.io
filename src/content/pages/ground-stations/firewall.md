@@ -16,7 +16,7 @@ breadcrumb:
 If you want to protect your receiver by a firewall, please find below a list of flows used by the receiver:
 
 *Warning: this flow list may change in the future, please keep in sync your firewall configuration.  
-You can subscribe to this page notification changes to be kept informed.*
+You can subscribe to the [OGN Google Group](https://groups.google.com/forum/#!forum/openglidernetwork) to be kept updated.*
 
 # Main flows
 

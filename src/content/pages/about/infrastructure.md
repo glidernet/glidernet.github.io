@@ -19,7 +19,6 @@ breadcrumb:
 | ogn2 | Europe/Germany/Frankfurt (ovh.com) | [APRS](http://glidern2.glidernet.org:14501/), [Ddb](https://ddb.glidernet.org/), [Grafana interface](http://grafana.glidernet.org/) | Seb |
 | ogn3 | Europe/France/Gravelines (ovh.com) | [Live](https://live.glidernet.org/) | Angel |
 | ogn4 | Europe/Finland/Espoo | [APRS](http://glidern3.glidernet.org:14501/) | Javier/Heikki |
-| ogn5 | South America/Brasil (aws) | [APRS](http://glidern4.glidernet.org:14501/) | Felipe/Angel |
 | ogn6 | Europe/Germany/Hetzner | [APRS](http://glidern5.glidernet.org:14501/) | Heikki |
 | ogn7 | USA | [OGNRANGE](https://range.glidernet.org/) | USA via Angel |
 | OVH | World wide/Anycast (ovh.com) | glidernet.org DNS servers (dns200.anycast.me & ns200.anycast.me) | Seb |
