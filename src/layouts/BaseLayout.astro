@@ -1,6 +1,5 @@
 ---
 import "../styles/global.css";
-import { externalLinkAttrs } from "../lib/external-link.mjs";
 
 interface Crumb {
   label: string;
@@ -117,10 +116,6 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
           <a href="/contribute/">Edit this website</a>
           {" · "}
           <a href="/contact/">Contact</a>
-          {" · "}
-          <a href="https://groups.google.com/forum/#!forum/openglidernetwork" {...externalLinkAttrs("https://groups.google.com/forum/#!forum/openglidernetwork")}>Google Group</a>
-          {" · "}
-          <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>
         </div>
       </div>
     </footer>
