@@ -15,6 +15,8 @@ breadcrumb:
     href: "/ground-stations/installation/raspberry-pi/"
 ---
 
+<p class="note">This guide covers the manual (“hard way”) installation. If you prefer the easy way, go to the <a href="/ground-stations/downloads/">Downloads</a> page to grab a ready-to-use Raspberry Pi SD card image.</p>
+
 # Install Operating System
 
 1. Download the latest Lite version of [Raspian](https://www.raspberrypi.org/downloads/raspbian/) (the full desktop is not needed).
