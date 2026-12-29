@@ -62,7 +62,8 @@ An up-to-date map with all OGN receivers can be seen in the [OGN range tool](htt
 
 Red means no recent traffic or beacons from the site  
 Yellow means the site has intermittent connectivity or has been up and down a lot  
-Green means it is working normally
+Green means it is working normally  
+Black means the receiver has not been received for a very long time, or has never been received
 
 Statistics are for the 5 minute period preceding the time displayed.
 

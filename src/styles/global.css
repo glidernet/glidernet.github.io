@@ -552,6 +552,7 @@ code {
 .status-green { background: #2e9d4f; }
 .status-yellow { background: #e0b000; }
 .status-red { background: #d23b3b; }
+.status-black { background: #030405; border-color: #030405; }
 
 .page-toc {
   margin: 1rem 0 1.4rem;
