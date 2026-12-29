@@ -776,6 +776,10 @@ code {
   background: var(--surface);
 }
 
+.country-grid a:hover {
+  border-color: #cfd4dc;
+}
+
 @media (max-width: 760px) {
   .prose table,
   .prose thead,

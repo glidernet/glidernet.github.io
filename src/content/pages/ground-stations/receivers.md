@@ -13,50 +13,52 @@ breadcrumb:
     href: "/ground-stations/receivers/"
 ---
 
-# The map of OGN receivers
+## The map of OGN receivers
 
 An up-to-date map with all OGN receivers can be seen in the [OGN range tool](https://range.glidernet.org/).
 
-# List of receivers by countries
+## List of receivers by countries
 
-- [Argentina](/ground-stations/receivers/argentina/)
-- [Australia](/ground-stations/receivers/australia/)
-- [Austria](/ground-stations/receivers/austria/)
-- [Belgium](/ground-stations/receivers/belgium/)
-- [Canada](/ground-stations/receivers/canada/)
-- [Chile](/ground-stations/receivers/chile/)
-- [Czech Republic](/ground-stations/receivers/czech-republic/)
-- [Denmark](/ground-stations/receivers/denmark/)
-- [Estonia](/ground-stations/receivers/estonia/)
-- [Finland](/ground-stations/receivers/finland/)
-- [France](/ground-stations/receivers/france/)
-- [Germany](/ground-stations/receivers/germany/)
-- [Hungary](/ground-stations/receivers/hungary/)
-- [Iceland](/ground-stations/receivers/iceland/)
-- [India](/ground-stations/receivers/india/)
-- [Indonesia](/ground-stations/receivers/indonesia/)
-- [Israel](/ground-stations/receivers/israel/)
-- [Italy](/ground-stations/receivers/italy/)
-- [Lithuania](/ground-stations/receivers/lithuania/)
-- [Namibia](/ground-stations/receivers/namibia/)
-- [New Zealand](/ground-stations/receivers/new-zealand/)
-- [Norway](/ground-stations/receivers/norway/)
-- [Poland](/ground-stations/receivers/poland/)
-- [Portugal](/ground-stations/receivers/portugal/)
-- [Romania](/ground-stations/receivers/romania/)
-- [Russia](/ground-stations/receivers/russia/)
-- [Serbia](/ground-stations/receivers/serbia/)
-- [Slovakia](/ground-stations/receivers/slovakia/)
-- [Slovenia](/ground-stations/receivers/slovenia/)
-- [South Africa](/ground-stations/receivers/south-africa/)
-- [Spain](/ground-stations/receivers/spain/)
-- [Sweden](/ground-stations/receivers/sweden/)
-- [Switzerland](/ground-stations/receivers/switzerland/)
-- [The Netherlands](/ground-stations/receivers/the-netherlands/)
-- [United Kingdom](/ground-stations/receivers/uk/)
-- [United States](/ground-stations/receivers/united-states/)
+<ul class="country-grid">
+  <li><a href="/ground-stations/receivers/argentina/">Argentina</a></li>
+  <li><a href="/ground-stations/receivers/australia/">Australia</a></li>
+  <li><a href="/ground-stations/receivers/austria/">Austria</a></li>
+  <li><a href="/ground-stations/receivers/belgium/">Belgium</a></li>
+  <li><a href="/ground-stations/receivers/canada/">Canada</a></li>
+  <li><a href="/ground-stations/receivers/chile/">Chile</a></li>
+  <li><a href="/ground-stations/receivers/czech-republic/">Czech Republic</a></li>
+  <li><a href="/ground-stations/receivers/denmark/">Denmark</a></li>
+  <li><a href="/ground-stations/receivers/estonia/">Estonia</a></li>
+  <li><a href="/ground-stations/receivers/finland/">Finland</a></li>
+  <li><a href="/ground-stations/receivers/france/">France</a></li>
+  <li><a href="/ground-stations/receivers/germany/">Germany</a></li>
+  <li><a href="/ground-stations/receivers/hungary/">Hungary</a></li>
+  <li><a href="/ground-stations/receivers/iceland/">Iceland</a></li>
+  <li><a href="/ground-stations/receivers/india/">India</a></li>
+  <li><a href="/ground-stations/receivers/indonesia/">Indonesia</a></li>
+  <li><a href="/ground-stations/receivers/israel/">Israel</a></li>
+  <li><a href="/ground-stations/receivers/italy/">Italy</a></li>
+  <li><a href="/ground-stations/receivers/lithuania/">Lithuania</a></li>
+  <li><a href="/ground-stations/receivers/namibia/">Namibia</a></li>
+  <li><a href="/ground-stations/receivers/new-zealand/">New Zealand</a></li>
+  <li><a href="/ground-stations/receivers/norway/">Norway</a></li>
+  <li><a href="/ground-stations/receivers/poland/">Poland</a></li>
+  <li><a href="/ground-stations/receivers/portugal/">Portugal</a></li>
+  <li><a href="/ground-stations/receivers/romania/">Romania</a></li>
+  <li><a href="/ground-stations/receivers/russia/">Russia</a></li>
+  <li><a href="/ground-stations/receivers/serbia/">Serbia</a></li>
+  <li><a href="/ground-stations/receivers/slovakia/">Slovakia</a></li>
+  <li><a href="/ground-stations/receivers/slovenia/">Slovenia</a></li>
+  <li><a href="/ground-stations/receivers/south-africa/">South Africa</a></li>
+  <li><a href="/ground-stations/receivers/spain/">Spain</a></li>
+  <li><a href="/ground-stations/receivers/sweden/">Sweden</a></li>
+  <li><a href="/ground-stations/receivers/switzerland/">Switzerland</a></li>
+  <li><a href="/ground-stations/receivers/the-netherlands/">The Netherlands</a></li>
+  <li><a href="/ground-stations/receivers/uk/">United Kingdom</a></li>
+  <li><a href="/ground-stations/receivers/united-states/">United States</a></li>
+</ul>
 
-# Status colours
+## Status colours
 
 Red means no recent traffic or beacons from the site  
 Yellow means the site has intermittent connectivity or has been up and down a lot  
@@ -64,6 +66,6 @@ Green means it is working normally
 
 Statistics are for the 5 minute period preceding the time displayed.
 
-# How to edit
+## How to edit
 
 To add or correct a receiver, edit the country list in the website repository and open a pull request. See [how to edit this website](/contribute/).
