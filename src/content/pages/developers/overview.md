@@ -49,4 +49,4 @@ If you are building your own app and want to use OGN data - simply use one of th
 
 A set of ready to use ogn docker images can be found at [docker hub](https://hub.docker.com/u/ogndocker)
 
-# Transmiting data through LoRaWAN and The Things Network ([TTN](/developers/))
+# Transmiting data through LoRaWAN and The Things Network ([TTN](/about/infrastructure/#ttn-interface))

@@ -40,10 +40,12 @@
   {
     "path": "/about/infrastructure/",
     "title": "OGN Infrastructure",
-    "description": "Table of OGN servers, locations, services and owners.",
+    "description": "OGN servers, APRS server notes, and the TTN interface.",
     "section": "about",
     "sources": [
-      "ogn-infrastructure"
+      "ogn-infrastructure",
+      "aprs-server",
+      "ttn-interface"
     ]
   },
   {
@@ -81,16 +83,6 @@
     "sources": [
       "contact",
       "subscribing"
-    ]
-  },
-  {
-    "path": "/developers/",
-    "title": "Aprs Server",
-    "description": "Role of the OGN APRS servers and links to connected receivers.",
-    "section": "developers",
-    "sources": [
-      "aprs-server",
-      "ttn-interface"
     ]
   },
   {

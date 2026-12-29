@@ -24,7 +24,7 @@ OGN data can also help in [search and rescue](/search-and-rescue/).
 OGN has three tiers.
 
 - **Receivers** listen for FLARM and OGN tracker beacons and send reports to the network. Hardware and setup are covered under [Ground Stations](/ground-stations/).
-- **Infrastructure** is the set of APRS servers that collect those reports. See [APRS servers](/developers/aprs-servers/) and the [infrastructure table](/about/infrastructure/).
+- **Infrastructure** is the set of APRS servers that collect those reports. See the [infrastructure page](/about/infrastructure/#aprs-servers).
 - **Clients** are the websites and apps that display the live feed. Browse them under [Apps](/apps/), or read [Using OGN data](/developers/using-ogn-data/) if you are building one.
 
 Pilots can choose how an aircraft appears by registering it in the [Device Database](https://ddb.glidernet.org). Applications that show OGN traffic must follow the [data usage rules](/ogn-data-usage/).
