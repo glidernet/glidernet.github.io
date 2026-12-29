@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { externalLinkAttrs } from "../../lib/external-link.mjs";
 ---
 
 <BaseLayout
@@ -16,7 +17,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   <h1>OGN Live</h1>
   <p class="lede">
     OGN Live is the official map of aircraft and receivers.
-    Open <a href="https://live.glidernet.org/">live.glidernet.org</a> to watch current traffic.
+    Open <a href="https://live.glidernet.org/" {...externalLinkAttrs("https://live.glidernet.org/")}>live.glidernet.org</a> to watch current traffic.
   </p>
   <p>
     What the map shows depends on each pilot's privacy choice.
@@ -27,7 +28,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   <section class="live-url-options" aria-labelledby="live-url-heading">
     <h2 id="live-url-heading">Custom live map links</h2>
     <p>
-      The official live map is <a href="https://live.glidernet.org/">live.glidernet.org</a>.
+      The official live map is <a href="https://live.glidernet.org/" {...externalLinkAttrs("https://live.glidernet.org/")}>live.glidernet.org</a>.
       Add options after <code>#</code> to open a chosen view.
     </p>
     <details>
@@ -53,7 +54,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       </table>
       <p>
         Example:
-        <a href="https://live.glidernet.org/#c=44.84593,5.83412&amp;z=6&amp;o=1&amp;b=46.3069,42.5792,11.0471,0.5003&amp;l=pr&amp;w=0&amp;p=2&amp;t=http://cunimb.fr/tasks_example.txt">open this live map view</a>.
+        <a href="https://live.glidernet.org/#c=44.84593,5.83412&amp;z=6&amp;o=1&amp;b=46.3069,42.5792,11.0471,0.5003&amp;l=pr&amp;w=0&amp;p=2&amp;t=http://cunimb.fr/tasks_example.txt" {...externalLinkAttrs("https://live.glidernet.org/")}>open this live map view</a>.
       </p>
       <p>A task file looks like this:</p>
       <pre><code>{`{"tasks": [
@@ -66,14 +67,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
   <h2>CUP to OGN converter</h2>
   <p>
-    <a href="http://www.spsys.demon.co.uk/software/cup2ogn.exe">cup2ogn.exe</a> can generate a task file from a SeeYou <code>.CUC</code> or <code>.CUP</code> file.{" "}
-    <a href="https://github.com/ubx/cupToOGN-Task">cupToOGN-Task</a> is a Java converter from CUP to an OGN JSON task file.
+    <a href="http://www.spsys.demon.co.uk/software/cup2ogn.exe" {...externalLinkAttrs("http://www.spsys.demon.co.uk/software/cup2ogn.exe")}>cup2ogn.exe</a> can generate a task file from a SeeYou <code>.CUC</code> or <code>.CUP</code> file.{" "}
+    <a href="https://github.com/ubx/cupToOGN-Task" {...externalLinkAttrs("https://github.com/ubx/cupToOGN-Task")}>cupToOGN-Task</a> is a Java converter from CUP to an OGN JSON task file.
   </p>
 
   <h2>Finding a missing glider</h2>
   <p>
     To look for a missing glider, open{" "}
-    <a href="https://live.glidernet.org/#o=1&amp;w=0">live.glidernet.org with offline aircraft shown</a>.
+    <a href="https://live.glidernet.org/#o=1&amp;w=0" {...externalLinkAttrs("https://live.glidernet.org/#o=1&w=0")}>live.glidernet.org with offline aircraft shown</a>.
     Uncheck the Ignore offline flag in the map options if it is still set.
     If you find the glider, right-click its label to load the trace of the day.
     Search and rescue steps are on the <a href="/search-and-rescue/">Search and Rescue</a> page.

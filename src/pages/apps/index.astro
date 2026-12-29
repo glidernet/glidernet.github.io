@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import apps from "../../data/apps.json";
+import { externalLinkAttrs } from "../../lib/external-link.mjs";
 
 const kinds = [...new Set(apps.map((app) => app.kind))].sort();
 ---
@@ -18,7 +19,7 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
   <h1>Apps</h1>
   <p class="lede">
     Watch traffic on the official live map, then browse websites and apps that use OGN data.
-    Publisher status is taken from <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt">tocalls.txt</a> and <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md">Publishing_to_OGN.md</a>.
+    Publisher status is taken from <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt")}>tocalls.txt</a> and <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md")}>Publishing_to_OGN.md</a>.
   </p>
   <p class="hero-actions">
     <a class="btn btn-secondary" href="/apps/competitions/">Competition tracking</a>
@@ -47,7 +48,7 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
           data-publish={app.publishes ? "yes" : "no"}
         >
           <h2>
-            <a href={app.guideHref || app.url}>{app.name}</a>
+            <a href={app.guideHref || app.url} {...externalLinkAttrs(app.guideHref || app.url)}>{app.name}</a>
           </h2>
           <p>{app.summary}</p>
           <p>
@@ -62,7 +63,7 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
           {app.guideHref && (
             <p class="app-contact">
               Live map:{" "}
-              <a href={app.url}>live.glidernet.org</a>
+              <a href={app.url} {...externalLinkAttrs(app.url)}>live.glidernet.org</a>
             </p>
           )}
           {app.guideHref && (
@@ -74,13 +75,13 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
           {app.liveHref && app.liveLabel && (
             <p class="app-contact">
               Live map:{" "}
-              <a href={app.liveHref}>{app.liveLabel}</a>
+              <a href={app.liveHref} {...externalLinkAttrs(app.liveHref)}>{app.liveLabel}</a>
             </p>
           )}
           {app.contactHref && app.contactLabel && (
             <p class="app-contact">
               Contact:{" "}
-              <a href={app.contactHref} aria-label={`Contact ${app.name}: ${app.contactLabel}`}>
+              <a href={app.contactHref} aria-label={`Contact ${app.name}: ${app.contactLabel}`} {...externalLinkAttrs(app.contactHref)}>
                 {app.contactLabel}
               </a>
             </p>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { externalLinkAttrs } from "../lib/external-link.mjs";
 ---
 
 <BaseLayout title="Open Glider Network" description="Community tracking network for gliders, drones and other aircraft.">
@@ -32,7 +33,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
   <h2>Join the community</h2>
   <p>
-    OGN is built by volunteers. Subscribe to the <a href="https://groups.google.com/forum/#!forum/openglidernetwork">Open Glider Network Google Group</a> to ask questions and follow announcements. For core-team mail, write to <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>.
+    OGN is built by volunteers. Subscribe to the <a href="https://groups.google.com/forum/#!forum/openglidernetwork" {...externalLinkAttrs("https://groups.google.com/forum/#!forum/openglidernetwork")}>Open Glider Network Google Group</a> to ask questions and follow announcements. For core-team mail, write to <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>.
   </p>
   <p>
     Anyone can improve this website. See <a href="/contribute/">how to edit glidernet.org</a>.

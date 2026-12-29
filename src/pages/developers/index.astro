@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { externalLinkAttrs } from "../../lib/external-link.mjs";
 ---
 
 <BaseLayout
@@ -14,7 +15,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   <h1>Developers</h1>
   <p class="lede">
     Applications read the live APRS feed. Feeders publish aircraft positions.
-    The canonical protocol documents live in <a href="https://github.com/glidernet/ogn-aprs-protocol">glidernet/ogn-aprs-protocol</a>.
+    The canonical protocol documents live in <a href="https://github.com/glidernet/ogn-aprs-protocol" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol")}>glidernet/ogn-aprs-protocol</a>.
   </p>
   <ul class="card-list">
     <li><a class="card" href="/developers/using-ogn-data/"><strong>Using OGN data</strong><span>Ports 14580 and 10152, !W..!, RELAY*, DDB privacy, ODbL, and the 24-hour rule.</span></a></li>

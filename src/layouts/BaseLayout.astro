@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { externalLinkAttrs } from "../lib/external-link.mjs";
 
 interface Crumb {
   label: string;
@@ -117,7 +118,7 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
           {" · "}
           <a href="/contact/">Contact</a>
           {" · "}
-          <a href="https://groups.google.com/forum/#!forum/openglidernetwork">Google Group</a>
+          <a href="https://groups.google.com/forum/#!forum/openglidernetwork" {...externalLinkAttrs("https://groups.google.com/forum/#!forum/openglidernetwork")}>Google Group</a>
           {" · "}
           <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>
         </div>
@@ -193,7 +194,7 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
         results.innerHTML = items
           .map(
             (item: any) =>
-              `<li><a href="${item.url}"><strong>${item.meta?.title || item.url}</strong><small>${item.excerpt || ""}</small></a></li>`,
+              `<li><a href="${item.url}"${/^https?:\/\//i.test(item.url) && !/^https?:\/\/glidernet\.org(?:[/:?#]|$)/i.test(item.url) ? ' target="_blank" rel="noopener noreferrer"' : ""}><strong>${item.meta?.title || item.url}</strong><small>${item.excerpt || ""}</small></a></li>`,
           )
           .join("");
       });

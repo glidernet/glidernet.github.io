@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { externalLinkAttrs } from "../lib/external-link.mjs";
 ---
 
 <BaseLayout
@@ -12,7 +13,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
   <h1>Edit this website</h1>
   <p class="lede">
-    glidernet.org is maintained in the public GitHub repository <a href="https://github.com/glidernet/glidernet.github.io">glidernet/glidernet.github.io</a>.
+    glidernet.org is maintained in the public GitHub repository <a href="https://github.com/glidernet/glidernet.github.io" {...externalLinkAttrs("https://github.com/glidernet/glidernet.github.io")}>glidernet/glidernet.github.io</a>.
     Anyone can propose a correction or a new page by opening a pull request.
   </p>
 
@@ -46,6 +47,6 @@ npm run dev</code></pre>
   <p>
     Keep pages factual and useful to pilots, receiver hosts, and developers.
     Follow the <a href="/ogn-data-usage/">OGN data usage rules</a>.
-    Questions about the network itself belong on the <a href="https://groups.google.com/forum/#!forum/openglidernetwork">OGN Google Group</a> or at <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>.
+    Questions about the network itself belong on the <a href="https://groups.google.com/forum/#!forum/openglidernetwork" {...externalLinkAttrs("https://groups.google.com/forum/#!forum/openglidernetwork")}>OGN Google Group</a> or at <a href="mailto:contact@glidernet.org">contact@glidernet.org</a>.
   </p>
 </BaseLayout>

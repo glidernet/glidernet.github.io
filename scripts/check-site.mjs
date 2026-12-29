@@ -35,9 +35,24 @@ const banned = [/www\.glidernet\.org/i, /\bMatrix\b/, /matrix\.org/i, /matrix\.t
 
 for (const file of htmlFiles) {
   const html = await readFile(file, "utf8");
+  const markup = html.replace(/<script\b[\s\S]*?<\/script>/gi, "");
   const route = routeFromFile(file);
   for (const re of banned) {
     if (re.test(html)) problems.push(`${route} contains ${re}`);
+  }
+  for (const match of markup.matchAll(/<a\b([^>]*)>/gi)) {
+    const attrs = match[1];
+    const href = attrs.match(/\bhref="([^"]*)"/)?.[1];
+    if (!href) continue;
+    const external = /^https?:\/\//i.test(href) && !/^https?:\/\/glidernet\.org(?:[/:?#]|$)/i.test(href);
+    const blank = /\btarget="_blank"/.test(attrs);
+    const rel = /\brel="noopener noreferrer"/.test(attrs);
+    if (external && (!blank || !rel)) {
+      problems.push(`${route} external link missing new-tab attributes ${href}`);
+    }
+    if (!external && blank) {
+      problems.push(`${route} internal or mailto link opens a new tab ${href}`);
+    }
   }
   const hrefs = [...html.matchAll(/\b(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
   for (const href of hrefs) {
