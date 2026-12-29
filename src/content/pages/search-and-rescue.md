@@ -11,7 +11,7 @@ breadcrumb:
     href: "/search-and-rescue/"
 ---
 
-# What to do in case of missing aircraft?
+## What to do in case of missing aircraft?
 
 - **As soon as you suspect an aircraft is missing: contact civilian or military search and rescue services (RCC) immediately**
 - Contact FLARM according to the [Flarm SAR protocol](https://www.flarm.com/wp-content/uploads/2024/04/SAR_Text.pdf)
@@ -24,7 +24,7 @@ breadcrumb:
 - Check if the missing glider was tracked on [Skylines](https://skylines.aero/tracking/), [Livetrack24](http://www.livetrack24.com/), …
 - If possible, try to send a working FLARM device with a rescue helicopter. If by any chance, the missing plane's FLARM is still operating it can be detected in that way.
 
-# Using OGN FlightBook to find a possibly missing flight
+## Using OGN FlightBook to find a possibly missing flight
 
 OGN FlightBook can be useful when you do not know the tracker ID or when the aircraft is not registered in the OGN device database.
 
@@ -49,7 +49,7 @@ This is a "peek and poke" process: inspect the flights which match the approxima
 
 If you find a possible match, record the exact time zone, last known position, last reception time, aircraft/device label shown by FlightBook, and a link or screenshot of the track. Pass this information to the official SAR coordinator. Be clear about the level of certainty: OGN/FlightBook data can be ambiguous, especially for unregistered devices, weak reception, duplicated IDs or aircraft flying close together.
 
-# What to do before facing a situation like this
+## What to do before facing a situation like this
 
 - Register your FLARM or OGN tracker in <https://ddb.glidernet.org/> and keep it up-to-date.
 - If you don't want to be tracked, prefer setting the OGN's "I don't want this device to be tracked" rather than FLARM's (hardware) "No track" option
@@ -59,7 +59,7 @@ If you find a possible match, record the exact time zone, last known position, l
 - When flying, announce regularly your position as well as your intentions
 - Fly safe
 
-# Known from previous SAR operations
+## Known from previous SAR operations
 
 - You need to be as fast as possible to collect/send information to maximize the chance to save your friend(s)
 - It is still possible to find someone alive after a night following a glider crash. Keep hoping. Persuade rescue teams to continue searching during the night.
