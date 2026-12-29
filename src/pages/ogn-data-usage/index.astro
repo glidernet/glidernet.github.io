@@ -1,0 +1,29 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { externalLinkAttrs } from "../../lib/external-link.mjs";
+---
+
+<BaseLayout
+  title="OGN data usage rules"
+  description="ODbL licence, DDB privacy choices, and the 24-hour redistribution rule for OGN data."
+  breadcrumb={[
+    { label: "Home", href: "/" },
+    { label: "OGN data usage rules", href: "/ogn-data-usage/" },
+  ]}
+>
+  <h1>OGN data usage rules</h1>
+  <p>Anyone is free to use OGN data by following some basic rules:</p>
+  <ul>
+    <li>
+      Data provided by OGN are under the licence <a href="https://opendatacommons.org/licenses/odbl/summary/" {...externalLinkAttrs("https://opendatacommons.org/licenses/odbl/summary/")}>ODbL</a>.
+    </li>
+  </ul>
+  <p>But you must also apply the following rules:</p>
+  <ul>
+    <li>When you re-distribute OGN data, you must follow DDB tracking privacy choices</li>
+    <li>You do not re-distribute OGN data older than 24 hours</li>
+  </ul>
+  <p>
+    Developers should also read <a href="/developers/using-ogn-data/">Using OGN data</a> for Device Database flags, stealth, and no-track bits.
+  </p>
+</BaseLayout>

@@ -1,0 +1,221 @@
+---
+interface Props {
+  mode: "country" | "index";
+  receiversJson?: string;
+}
+
+const { mode, receiversJson = "[]" } = Astro.props;
+const placeholder =
+  mode === "country"
+    ? "Name, airfield, location, or contact"
+    : "Name, airfield, location, or country";
+---
+
+<div class="receiver-filter" data-receiver-filter={mode}>
+  <label class="receiver-filter-label" for={`receiver-filter-${mode}`}>
+    {mode === "country" ? "Filter receivers" : "Search every receiver in all 36 countries"}
+  </label>
+  <div class="receiver-filter-row">
+    <input
+      id={`receiver-filter-${mode}`}
+      type="search"
+      placeholder={placeholder}
+      autocomplete="off"
+      enterkeyhint="search"
+    />
+    <button class="btn btn-secondary" type="button" data-clear>Clear</button>
+  </div>
+  <p class="receiver-filter-count" data-count aria-live="polite"></p>
+  <p class="receiver-filter-empty" data-empty hidden></p>
+  {
+    mode === "index" && (
+      <ul class="receiver-hit-list" data-hits hidden></ul>
+    )
+  }
+</div>
+
+{mode === "index" && <script type="application/json" id="receiver-index" set:html={receiversJson} />}
+
+<script>
+  function fold(value: string) {
+    return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  }
+
+  function rowText(row: HTMLTableRowElement) {
+    return fold(row.textContent || "");
+  }
+
+  function isHeaderRow(row: HTMLTableRowElement) {
+    return !row.classList.contains("receiver-section") && row.querySelectorAll("th").length > 0;
+  }
+
+  function aprsName(row: HTMLTableRowElement) {
+    const cells = [...row.children];
+    const nameCell = cells[1] || cells[0];
+    const link = nameCell?.querySelector("a");
+    return (link?.textContent || nameCell?.textContent || "").trim();
+  }
+
+  function isSectionRow(row: HTMLTableRowElement) {
+    if (row.classList.contains("receiver-section")) return true;
+    if (isHeaderRow(row)) return false;
+    if (aprsName(row) && row.querySelector("a")) return false;
+    const filled = [...row.children].filter((cell) => (cell.textContent || "").trim());
+    return filled.length > 0 && filled.length <= 2;
+  }
+
+  function setupCountryFilter(root: HTMLElement) {
+    const input = root.querySelector("input");
+    const clear = root.querySelector("[data-clear]");
+    const count = root.querySelector("[data-count]");
+    const empty = root.querySelector("[data-empty]") as HTMLElement | null;
+    const tables = [...document.querySelectorAll<HTMLTableElement>(".prose table")];
+    if (!input || !count || !empty || tables.length === 0) return;
+
+    const rows = tables.flatMap((table) =>
+      [...table.querySelectorAll("tr")].map((row) => {
+        const name = aprsName(row);
+        if (name && row.querySelector("a") && !row.id) row.id = name;
+        return {
+          row,
+          section: isSectionRow(row),
+          receiver: Boolean(name && row.querySelector("a")),
+          text: rowText(row),
+        };
+      }),
+    );
+    const total = rows.filter((item) => item.receiver).length;
+
+    function apply() {
+      const query = fold(input!.value.trim());
+      let shown = 0;
+      for (const item of rows) {
+        if (isHeaderRow(item.row)) {
+          item.row.hidden = false;
+          continue;
+        }
+        if (item.section) continue;
+        const match = !query || item.text.includes(query);
+        item.row.hidden = item.receiver ? !match : Boolean(query);
+        if (item.receiver && match) shown += 1;
+      }
+
+      for (let i = 0; i < rows.length; i += 1) {
+        if (!rows[i].section) continue;
+        let hasMatch = false;
+        for (let j = i + 1; j < rows.length; j += 1) {
+          if (rows[j].section) break;
+          if (rows[j].receiver && !rows[j].row.hidden) {
+            hasMatch = true;
+            break;
+          }
+        }
+        rows[i].row.hidden = Boolean(query) && !hasMatch;
+      }
+
+      count!.textContent = query
+        ? `Showing ${shown} of ${total} receivers`
+        : `${total} receivers`;
+      if (query && shown === 0) {
+        empty!.hidden = false;
+        empty!.textContent = `No receivers match '${input!.value.trim()}'`;
+      } else {
+        empty!.hidden = true;
+        empty!.textContent = "";
+      }
+    }
+
+    input.addEventListener("input", apply);
+    clear?.addEventListener("click", () => {
+      input.value = "";
+      input.focus();
+      apply();
+    });
+    apply();
+    const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+    if (hash) document.getElementById(hash)?.scrollIntoView({ block: "center" });
+  }
+
+  function setupIndexFilter(root: HTMLElement) {
+    const input = root.querySelector("input");
+    const clear = root.querySelector("[data-clear]");
+    const count = root.querySelector("[data-count]");
+    const empty = root.querySelector("[data-empty]") as HTMLElement | null;
+    const hitsEl = root.querySelector("[data-hits]") as HTMLElement | null;
+    const dataEl = document.getElementById("receiver-index");
+    if (!input || !count || !empty || !hitsEl || !dataEl) return;
+
+    const receivers = JSON.parse(dataEl.textContent || "[]") as Array<{
+      country: string;
+      countryPath: string;
+      name: string;
+      location: string;
+      contact: string;
+      statusSrc: string;
+      rangeStation: string;
+    }>;
+    const countryItems = [...document.querySelectorAll<HTMLElement>(".country-grid li, .prose h2")];
+
+    function apply() {
+      const raw = input!.value.trim();
+      const query = fold(raw);
+      let countryShown = 0;
+      for (const item of countryItems) {
+        const match = !query || fold(item.textContent || "").includes(query);
+        item.hidden = Boolean(query) && !match && item.tagName === "LI";
+        if (item.tagName === "LI" && (!query || match)) countryShown += 1;
+        if (item.tagName === "H2") item.hidden = Boolean(query);
+      }
+      // Keep a country heading only when useful; hide the long wiki notes while searching.
+      document.querySelectorAll<HTMLElement>(".prose h1, .prose p, .prose h3, .prose pre").forEach((el) => {
+        el.hidden = Boolean(query);
+      });
+
+      const hits = query
+        ? receivers.filter((item) =>
+            fold(`${item.name} ${item.location} ${item.contact} ${item.country}`).includes(query),
+          )
+        : [];
+
+      hitsEl!.hidden = hits.length === 0;
+      hitsEl!.innerHTML = hits
+        .map((item) => {
+          const href = `${item.countryPath}#${encodeURIComponent(item.name)}`;
+          const rangeHref = `https://range.onglide.com/?station=${encodeURIComponent(item.rangeStation || item.name)}`;
+          const status = item.statusSrc
+            ? `<a href="${rangeHref}" target="_blank" rel="noopener noreferrer"><img class="receiver-status" src="${item.statusSrc}" alt="Status for ${item.name}" loading="lazy" /></a>`
+            : "";
+          const detail = [item.country, item.location].filter(Boolean).join(" · ");
+          return `<li><a href="${href}"><strong>${item.name}</strong><span>${detail}</span></a>${status}</li>`;
+        })
+        .join("");
+
+      const countryLabel = countryShown === 1 ? "country" : "countries";
+      const receiverLabel = hits.length === 1 ? "receiver" : "receivers";
+      count!.textContent = query
+        ? `Showing ${countryShown} ${countryLabel} and ${hits.length} ${receiverLabel}`
+        : `${receivers.length} receivers in 36 countries`;
+
+      if (query && countryShown === 0 && hits.length === 0) {
+        empty!.hidden = false;
+        empty!.textContent = `No receivers match '${raw}'`;
+      } else {
+        empty!.hidden = true;
+        empty!.textContent = "";
+      }
+    }
+
+    input.addEventListener("input", apply);
+    clear?.addEventListener("click", () => {
+      input.value = "";
+      input.focus();
+      apply();
+    });
+    apply();
+  }
+
+  document.querySelectorAll<HTMLElement>("[data-receiver-filter]").forEach((root) => {
+    if (root.dataset.receiverFilter === "country") setupCountryFilter(root);
+    if (root.dataset.receiverFilter === "index") setupIndexFilter(root);
+  });
+</script>
