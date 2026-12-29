@@ -617,21 +617,63 @@ code {
   color: var(--muted);
 }
 
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 1rem 0;
+.app-filters {
+  display: block;
+  margin: 1rem 0 0.8rem;
 }
 
-.filters input,
-.filters select {
+.app-filters form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 0.6rem;
+  align-items: end;
+}
+
+.app-filter-field {
+  display: grid;
+  gap: 0.35rem;
+  flex: 1 1 12rem;
+}
+
+.app-filter-field label {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.app-filters input,
+.app-filters select {
+  width: 100%;
   min-height: 44px;
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 0.4rem 0.7rem;
   font: inherit;
+  color: var(--ink);
   background: #fff;
+}
+
+.app-filters input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.app-filters .btn {
+  min-height: 44px;
+}
+
+.app-filter-count,
+.app-filter-empty,
+.app-source {
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+}
+
+.app-filter-empty {
+  color: var(--ink);
+}
+
+.app-source {
+  margin-top: 1.2rem;
 }
 
 .live-url-options {

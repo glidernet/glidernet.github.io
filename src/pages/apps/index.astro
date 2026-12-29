@@ -19,24 +19,37 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
   <h1>Apps</h1>
   <p class="lede">
     Watch traffic on the official live map, then browse websites and apps that use OGN data.
-    Publisher status is taken from <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt")}>tocalls.txt</a> and <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md")}>Publishing_to_OGN.md</a>.
   </p>
   <p class="hero-actions">
     <a class="btn btn-secondary" href="/apps/competitions/">Competition tracking</a>
   </p>
 
-  <div class="filters">
-    <input id="app-search" type="search" placeholder="Search apps and websites" />
-    <select id="app-kind">
-      <option value="">All types</option>
-      {kinds.map((kind) => <option value={kind}>{kind}</option>)}
-    </select>
-    <select id="app-publish">
-      <option value="">Any publisher status</option>
-      <option value="yes">Publishes to OGN</option>
-      <option value="no">Uses OGN data only</option>
-    </select>
-  </div>
+  <search class="app-filters">
+    <form id="app-filter-form">
+      <div class="app-filter-field">
+        <label for="app-search">Search apps</label>
+        <input id="app-search" name="q" type="search" placeholder="Name or description" autocomplete="off" enterkeyhint="search" />
+      </div>
+      <div class="app-filter-field">
+        <label for="app-kind">Type</label>
+        <select id="app-kind" name="kind">
+          <option value="">All types</option>
+          {kinds.map((kind) => <option value={kind}>{kind}</option>)}
+        </select>
+      </div>
+      <div class="app-filter-field">
+        <label for="app-publish">Publisher status</label>
+        <select id="app-publish" name="publish">
+          <option value="">Any publisher status</option>
+          <option value="yes">Publishes to OGN</option>
+          <option value="no">Uses OGN data only</option>
+        </select>
+      </div>
+      <button class="btn btn-secondary" id="app-clear" type="button">Clear filters</button>
+    </form>
+    <p class="app-filter-count" id="app-filter-count" aria-live="polite">Showing {apps.length} apps</p>
+    <p class="app-filter-empty" id="app-filter-empty" hidden>No apps match these filters.</p>
+  </search>
 
   <div class="app-grid" id="app-grid">
     {
@@ -98,27 +111,58 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
       ))
     }
   </div>
+
+  <p class="app-source">
+    Publisher status is taken from <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol/blob/master/tocalls.txt")}>tocalls.txt</a> and <a href="https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md" {...externalLinkAttrs("https://github.com/glidernet/ogn-aprs-protocol/blob/master/Publishing_to_OGN.md")}>Publishing_to_OGN.md</a>.
+  </p>
 </BaseLayout>
 
 <script>
+  const form = document.getElementById("app-filter-form") as HTMLFormElement | null;
   const search = document.getElementById("app-search") as HTMLInputElement | null;
   const kind = document.getElementById("app-kind") as HTMLSelectElement | null;
   const publish = document.getElementById("app-publish") as HTMLSelectElement | null;
+  const clear = document.getElementById("app-clear") as HTMLButtonElement | null;
+  const count = document.getElementById("app-filter-count");
+  const empty = document.getElementById("app-filter-empty") as HTMLElement | null;
   const cards = [...document.querySelectorAll<HTMLElement>("#app-grid .app-card")];
 
   function apply() {
     const q = (search?.value || "").trim().toLowerCase();
     const k = kind?.value || "";
     const p = publish?.value || "";
+    let shown = 0;
     for (const card of cards) {
       const okQ = !q || (card.dataset.name || "").includes(q);
       const okK = !k || card.dataset.kind === k;
       const okP = !p || card.dataset.publish === p;
-      card.hidden = !(okQ && okK && okP);
+      const visible = okQ && okK && okP;
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    }
+    const filtered = Boolean(q || k || p);
+    if (count) {
+      count.textContent = filtered
+        ? `Showing ${shown} of ${cards.length} apps`
+        : `Showing ${cards.length} apps`;
+    }
+    if (empty) {
+      empty.hidden = shown !== 0;
+      empty.textContent = q
+        ? `No apps match “${search?.value.trim()}”.`
+        : "No apps match these filters.";
     }
   }
 
+  form?.addEventListener("submit", (event) => event.preventDefault());
   search?.addEventListener("input", apply);
   kind?.addEventListener("change", apply);
   publish?.addEventListener("change", apply);
+  clear?.addEventListener("click", () => {
+    if (search) search.value = "";
+    if (kind) kind.value = "";
+    if (publish) publish.value = "";
+    apply();
+    search?.focus();
+  });
 </script>
