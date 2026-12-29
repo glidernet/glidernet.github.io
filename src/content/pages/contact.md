@@ -13,7 +13,7 @@ breadcrumb:
 
 ## Subscribing to the OGN discussion group
 
-If you wish to join us, please request subscription to our [Open Glider Network Google Group](https://groups.google.com/forum/#!forum/openglidernetwork).
+If you wish to join us, please request subscription to our [Open Glider Network Google Group](https://groups.google.com/forum/#!forum/openglidernetwork). Step-by-step instructions are in the FAQ: [Subscribing to OGN group](/about/faq/#subscribing-to-ogn-group).
 
 ## Generic contact
 
@@ -28,21 +28,3 @@ To edit or add pages on glidernet.org, follow the [contribute guide](/contribute
 ## FAQ
 
 Look into our [Frequently Asked Questions](/about/faq/) section. You might find answer to your question there.
-
-### Subscribing to OGN group
-
-## Subscribing to the OGN project discussion group
-
-If you wish to join us, please request subscription to our google discussion group
-
-1. Find our [Open Glider Network](https://groups.google.com/forum/#!forum/openglidernetwork) group
-
-![ogn_sub1.png](/images/wiki/subscribing/ogn_sub1.png)
-
-2. You need an account, register yourself unless you already have one
-
-![ogn_sub2.png](/images/wiki/subscribing/ogn_sub2.png)
-
-3. Apply for membership
-
-![ogn_sub3.png](/images/wiki/subscribing/ogn_sub3.png)
