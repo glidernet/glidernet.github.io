@@ -17,7 +17,7 @@ breadcrumb:
     href: "/pilots/trackers/diy/esp32/"
 ---
 
-# Introduction
+## Introduction
 
 A new series of modules appeared on the market, which are very suitable to make an OGN-Tracker.  
 The module contains ESP32 chipset and the sx1276 RF chip which is same chip as in the RFM95 RF modules.  
@@ -38,7 +38,7 @@ The first tests has been done and the tracker transmits the position of the dron
 ![ogn-tracker-esp32-in-drone.jpg](/images/wiki/esp32-ogn-tracker/ogn-tracker-esp32-in-drone.jpg)  
   
 
-# Hardware
+## Hardware
 
 There are already few variants of the ESP32 modules suitable for our purpose.  
 Some of them are under label "HELTEC LoRa 32", some under label "TTGO".  
@@ -58,7 +58,7 @@ From my experience: I was surprised to find the reception range of the HELTEC mo
 
 The conclusion from all this could be the following: we need to check the range and in particular watch the antennas.
 
-## Pinout
+### Pinout
 
 The pinout of TTGO and HELTEC is almost identical: the only difference is the LED on the board: on HELTEC modules it is connected to GPIO25 and on the TTGO to GPIO2.
 
@@ -68,7 +68,7 @@ Several pins are already assigned like the SPI for the RF chip or the I2C for th
   
   
 
-## Hardware particularities
+### Hardware particularities
 
 All the modules I have seen (or know about) the RF crystal offset by 20 to 40ppm, thus about 20 or 40kHz frequency offset at 868MHz.  
 This needs correction, which needs to be performed once, and then it is stored in the NVS (Non-Volatile Storage) of the ESP32.  
@@ -84,7 +84,7 @@ or ask OGN support.
 
 There is one hardware difference I have noticed between HELTEC and TTGO: the LED on the PCB is on GPIO25 (HELTEC) or on GPIO2 (TTGO). The GPIO25 is otherwise DAC2 output, thus on the TTGO it is easier to use the DAC output for sound generation. Nevertheless it is still possible on HELTEC.
 
-## GPS module
+### GPS module
 
 GPS module should be with TTL UART data interface. There are some (rare) with UART RS232 and I2C, these are not directly supported.  
 Almost any NMEA GPS should work with the tracker. GPS which understands UBX or MTK commands to switch the serial port baudrate is preferred, as baud rate higher than 9600bps speeds up the position transmission effectively by one second.  
@@ -93,11 +93,11 @@ When an UBX GPS is being used it is additionally switched to "airborne" navigati
 "Enable" control line to the GPS can be useful, although the software does not make yet any use of it.  
 Features like software power off can then be easily implemented.
 
-### GPS module: VK2828U
+#### GPS module: VK2828U
 
 used in original DIY-Tracker, works fine, only the "enable" control line not clear to work yet.
 
-### GPS module: GN-801
+#### GPS module: GN-801
 
 this appears to be a good and cheap GNSS receiver, but beware of two particularities:
 
@@ -109,13 +109,13 @@ this appears to be a good and cheap GNSS receiver, but beware of two particulari
 Here is a TTGO module (this one without OLED display) with GN-801 GPS and a BMP280 pressure sensor.  
 The enable (white) wire is not connected yet, as the resistor on the GPS module needs to be undone first.
 
-## MAVlink
+### MAVlink
 
 Option for using MAVlink telemetry port instead of a GPS is being tested. This way the tracker can be connected to a drone autopilot which sends telemetry using MAVlink protocol. This feature is now being tested with ArduPilot APM 2.6
 
-## External Screens
+### External Screens
 
-##### Model ili9341 320x240
+###### Model ili9341 320x240
 
 Pinout with Heltec WiFi LoRa 32 (V2)  
 Touch option and SD Card reader not used
@@ -132,7 +132,7 @@ VCC +3,3
 
 —
 
-##### Model ST7789 240x240
+###### Model ST7789 240x240
 
 Pinout with TTGO T-Beam v1.0
 
@@ -148,7 +148,7 @@ BLK 32
 
 ---
 
-# ESP32 toolchain
+## ESP32 toolchain
 
 To program the ESP32 chipset you need a software toolchain, which can be installed either on Windows or Linux, including the Raspberry PI.  
 Official instructions are [here](https://esp-idf.readthedocs.io/en/v3.0-rc1/get-started/index.html).
@@ -157,7 +157,7 @@ Official instructions are [here](https://esp-idf.readthedocs.io/en/v3.0-rc1/get-
 
 ---
 
-## Linux 2020 Procedure with Heltec WiFi LoRa 32 (V2)
+### Linux 2020 Procedure with Heltec WiFi LoRa 32 (V2)
 
 This procedure works with…
 
@@ -356,7 +356,7 @@ make flash
 
 ---
 
-## Configuring some options on the Tracker
+### Configuring some options on the Tracker
 
 Open a serial terminal, with program minicom and configure it for 115200bps, 8bit, no parity, no flow control; to enter on setup ( -s parameter )
 
@@ -613,7 +613,7 @@ ICE          =  #  [char]
 $GPGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99*30
 ```
 
-### Aircraft Type
+#### Aircraft Type
 
 The default is "glider" (1), but you can change it. In particular for flight log to see the towing aircrafts correctly it is recommended to set trackers in the towing planes to "tow-plane" (2)
 
@@ -628,19 +628,19 @@ To set as Airship …
 $POGNS,AcftType=0xc,
 ```
 
-### Address type
+#### Address type
 
 The default is OGN (3) but you can change to be ICAO address type (1)
 
-### ICAO address
+#### ICAO address
 
 If you want your tracker transmit the ICAO address of your aircraft
 
-### RF frequency correction
+#### RF frequency correction
 
 The ESP32 modules appear to have cheap crystals which need correcting. This far all the modules I have seen required -20kHz and one -40kHz correction.
 
-# References
+## References
 
 |  |  |
 | --- | --- |

@@ -16,7 +16,7 @@ breadcrumb:
 If you want your FLARM to be tracked and identified in OGN you can do it by fully registering your device (Opt-In).  
 Note that you can prevent the OGN network from tracking your FLARM WITHOUT breaking the Anti-Collision functions of FLARM.
 
-# What does [live.glidernet.org](http://live.glidernet.org) show
+## What does [live.glidernet.org](http://live.glidernet.org) show
 
 **When you just plugin your device?**
 
@@ -50,9 +50,9 @@ OGN ground receivers fully respect the new FLARM's no-tracking flag and such pac
 
 **Important note:** Please remember that if you set the "no-tracking" flag on your device OGN will by no means be able to assist in case of emergency (SAR). Therefore if you do not wish to be "seen" in the OGN display application ([live.glidernet.org](http://live.glidernet.org)) we strongly recommend not to use this flag, but to register your device in the [OGN Devices Database](https://ddb.glidernet.org) where you can check the "I do not want to be tracked" option - in such case your position will not be displayed on [live.glidernet.org](http://live.glidernet.org), however it will be logged on the OGN servers and in case of emergency OGN will be able to help!
 
-# OGN-Platform and FLARM Device Options
+## OGN-Platform and FLARM Device Options
 
-# Statements of the FLARM company concerning data use
+## Statements of the FLARM company concerning data use
 
 Please note that FLARM informs their customers about possible secondary use cases of Flarms in the corresponding Operating manuals.  
 The official [Flarm Operating Manual v5.00](http://flarm.com/wp-content/uploads/2015/02/FLARM_OperatingManual_Legacy_v5.00_EN.pdf) (and [here](https://www.dropbox.com/s/fnkxw4342mv6plc/FLARM_OperatingManual_v5.00E.pdf?dl=0)) states on page 12:

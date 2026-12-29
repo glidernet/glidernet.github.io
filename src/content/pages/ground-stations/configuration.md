@@ -13,7 +13,7 @@ breadcrumb:
     href: "/ground-stations/configuration/"
 ---
 
-# Receiver configuration file
+## Receiver configuration file
 
 The OGN receiver station configuration is kept in a libconfig-style text file, normally one file per receiver site. This file describes the SDR, RF settings, antenna position, APRS receiver name and optional network/debug settings.
 
@@ -29,7 +29,7 @@ myPlace.conf
 
 The receiver configuration file is passed as an argument when starting ogn-rf / ogn-decode, or is referenced from the service configuration.
 
-# File format
+## File format
 
 The file uses the libconfig configuration format. Important rules:
 
@@ -57,7 +57,7 @@ For the general syntax, see:
 
 - [libconfig manual](https://hyperrealm.github.io/libconfig/libconfig_manual.html)
 
-# Minimum settings
+## Minimum settings
 
 A basic receiver configuration normally needs:
 
@@ -98,7 +98,7 @@ APRS:
 };
 ```
 
-# Parameter reference
+## Parameter reference
 
 This table lists the most commonly used receiver configuration parameters. Defaults can depend on the receiver software version and command-line options, so treat them as practical starting values rather than a guarantee for every installation.
 
@@ -123,11 +123,11 @@ This table lists the most commonly used receiver configuration parameters. Defau
 | DDB | UseAsWhitelist | boolean/integer | 0 | Strict opt-in mode for the OGN device database. Use only when the privacy/visibility effect is understood. |
 | HTTP | Port | TCP port | 8080 | Diagnostic HTTP page port; useful when multiple receivers run on one computer. |
 
-# RF section
+## RF section
 
 The RF section describes the SDR receiver and radio parameters.
 
-## Frequency correction
+### Frequency correction
 
 FreqCorr is the SDR oscillator correction in parts per million:
 
@@ -148,7 +148,7 @@ and skip GSM calibration unless reception results suggest a frequency problem.
 
 Older or cheaper dongles can have errors of tens of ppm. A 100 ppm error at 868 MHz is about 86.8 kHz, which is large enough to prevent reliable reception. For those dongles, measure the correction with gsm\_scan as described in the [manual installation guide](/ground-stations/installation/manual/).
 
-## GSM calibration
+### GSM calibration
 
 The GSM subsection is only needed when using GSM signals to measure dongle frequency correction.
 
@@ -168,7 +168,7 @@ RF:
 
 GSM signals are strong, so excessive gain can make the calibration worse. If you use a modern TCXO dongle and FreqCorr = 0 works, this section can usually be omitted.
 
-## Bias-T power
+### Bias-T power
 
 Some RTL-SDR dongles, such as the RTL-SDR Blog V3, can power a mast-head LNA through the coaxial cable. Enable this only when the hardware and driver support it and when the connected RF chain is safe to power this way.
 
@@ -183,7 +183,7 @@ See also:
 
 - [manual installation guide, bias-T section](/ground-stations/installation/manual/#optional-rtl-sdrcom-v3-bias-t-support)
 
-## SDR device selection
+### SDR device selection
 
 If several RTL-SDR dongles are connected, select the dongle by index or serial number:
 
@@ -199,11 +199,11 @@ For multiple receiver setups, see:
 
 - [multiple receiver configuration on Raspberry Pi](/ground-stations/multiple-receivers/)
 
-# OGN RF subsection
+## OGN RF subsection
 
 The RF.OGN subsection controls the receiver gain used for OGN/FLARM/ADS-L-band reception.
 
-## Fixed gain
+### Fixed gain
 
 A fixed gain is configured with RF.OGN.Gain:
 
@@ -227,7 +227,7 @@ Valid RTL-SDR tuner gain values are hardware-dependent. Common values include:
 
 Use enough gain for good sensitivity, but not so much that the RTL-SDR frontend overloads. Strong nearby transmitters can make a high gain setting worse rather than better.
 
-## Automatic gain control
+### Automatic gain control
 
 Starting from RTLSDR-OGN version 0.3.2, automatic gain control is available. It adjusts the tuner gain to keep the measured input noise inside configured limits:
 
@@ -245,7 +245,7 @@ RF:
 
 Use automatic gain control when the local RF environment changes or when you want the receiver to adapt within defined noise limits. Use fixed gain when you want a simple known setting.
 
-# Regional frequency plan
+## Regional frequency plan
 
 The receiver software can select regional ISM and GSM band plans from the configured receiver position. This is why correct coordinates are important.
 
@@ -260,7 +260,7 @@ RF:
 
 Check the current regional instructions before deploying a receiver outside Europe.
 
-# Position section
+## Position section
 
 The Position section must describe the receiver antenna position, not the building entrance, clubhouse or approximate airfield center.
 
@@ -288,7 +288,7 @@ Useful tools:
 - [elevation finder](https://www.freemaptools.com/elevation-finder.htm)
 - [OGN lat/lon and geoid calculator](http://schellenberg.nl/ogn/index-latlon.html)
 
-# APRS section
+## APRS section
 
 The APRS section gives the public receiver name and optional server settings.
 
@@ -308,7 +308,7 @@ See:
 - [receiver naming convention](/ground-stations/naming/)
 - [list of receivers](/ground-stations/receivers/)
 
-## Custom APRS server
+### Custom APRS server
 
 Most stations should use the default OGN server configuration. If you operate a local APRS server or proxy, configure it explicitly:
 
@@ -321,7 +321,7 @@ APRS:
 
 If you do this, you are responsible for forwarding packets to the OGN network where appropriate.
 
-# DDB section
+## DDB section
 
 The optional DDB section controls use of the OGN device database.
 
@@ -336,7 +336,7 @@ DDB:
 
 Use this only when you understand the privacy and operational effect. A whitelist configuration can prevent reports from devices that are not accepted by the database policy.
 
-# HTTP section
+## HTTP section
 
 The optional HTTP section changes the receiver diagnostic web page port.
 
@@ -349,7 +349,7 @@ HTTP:
 
 This is mainly useful when several receivers run on the same computer.
 
-# Template
+## Template
 
 The following template shows common fields. Keep only the options you need.
 

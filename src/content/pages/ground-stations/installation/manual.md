@@ -17,7 +17,7 @@ breadcrumb:
 
 *'Manual'* installation of RTLSDR-OGN, based on original work done by Pawel Jalocha.
 
-# Manual installation of RTLSDR-OGN
+## Manual installation of RTLSDR-OGN
 
 This page describes a manual installation of an OGN receiver using an RTL-SDR compatible USB receiver. Some Linux knowledge is assumed: you should be comfortable using the command line, editing configuration files and running commands with sudo.
 
@@ -29,7 +29,7 @@ The usual installation flow is:
 - set or verify the SDR frequency correction,
 - run the receiver manually or install it as a service.
 
-## Before you start
+### Before you start
 
 You need:
 
@@ -39,7 +39,7 @@ You need:
 - internet access during installation,
 - the receiver location and [APRS receiver name](/ground-stations/naming/) you intend to use.
 
-## Install rtl-sdr
+### Install rtl-sdr
 
 On Debian, Ubuntu, Raspberry Pi OS and similar distributions:
 
@@ -56,7 +56,7 @@ lsusb
 dmesg
 ```
 
-## Prevent kernel modules from claiming the USB dongle
+### Prevent kernel modules from claiming the USB dongle
 
 Skip this section if rtl-sdr was installed from the package manager and the dongle works correctly.
 
@@ -75,7 +75,7 @@ EOF
 
 Reboot after changing the blacklist.
 
-## Install required packages
+### Install required packages
 
 ```
 sudo apt-get -y install libconfig9 libjpeg8 libfftw3-dev lynx ntpdate ntp
@@ -83,7 +83,7 @@ sudo apt-get -y install libconfig9 libjpeg8 libfftw3-dev lynx ntpdate ntp
 
 On newer Debian or Raspberry Pi OS releases, libjpeg8 may no longer be available from the package repository. If the command above fails because of libjpeg8, use the workaround in the next section.
 
-## Workaround for newer Debian or Raspberry Pi OS releases
+### Workaround for newer Debian or Raspberry Pi OS releases
 
 As described in <https://github.com/glidernet/ogn-rf/issues/20>, some newer Raspberry Pi OS and Debian installations cannot install libjpeg8 directly.
 
@@ -103,7 +103,7 @@ wget -qO- http://clubhouse.sosaglidingclub.com/ogn/rtlsdr-ogn-bin-arm64-0.2.9_Bu
 
 If you used this workaround, skip the next section and continue with "Create the named pipe".
 
-## Download and unpack RTLSDR-OGN
+### Download and unpack RTLSDR-OGN
 
 For Raspberry Pi:
 
@@ -121,7 +121,7 @@ tar xvzf rtlsdr-ogn-bin-ARM-latest.tgz
 
 Binaries for x86 and x86\_64 targets are also available at <http://download.glidernet.org/>.
 
-## Create the named pipe
+### Create the named pipe
 
 Since version 0.2.2, RF reception and decoding are separate processes. They communicate through this FIFO:
 
@@ -130,7 +130,7 @@ cd rtlsdr-ogn
 mkfifo ogn-rf.fifo
 ```
 
-## Set file permissions for Raspberry Pi GPU usage
+### Set file permissions for Raspberry Pi GPU usage
 
 Run these commands only when using the Raspberry Pi GPU version. If you run without GPU support, or on another platform, skip this section.
 
@@ -141,7 +141,7 @@ sudo chown root ogn-rf
 sudo chmod a+s ogn-rf
 ```
 
-## Configure and tune the receiver
+### Configure and tune the receiver
 
 Connect the antenna. If the USB dongle was not connected during installation, power the system down, insert the dongle and power it on again.
 
@@ -170,7 +170,7 @@ GSM signals are strong, so too much gain can make the result worse. The silver d
 
 NOTE: In Australia, the 900 MHz mobile network has been decommissioned or reduced in many areas. It may be difficult to run gsm\_scan and get a useful result. A V3 dongle is recommended because it usually needs little or no frequency offset.
 
-## Create the receiver configuration
+### Create the receiver configuration
 
 Rename or copy the example configuration so that the file name matches your receiver location or receiver name, for example LFLE.conf, EPZR.conf or myPlace.conf.
 
@@ -205,7 +205,7 @@ NOTE: The FLARM frequency in North America, South America and Israel is differen
 FreqPlan = 2;
 ```
 
-## Install RTLSDR-OGN as a service
+### Install RTLSDR-OGN as a service
 
 If you do not want to start the receiver manually after each boot, install it as a service:
 
@@ -245,7 +245,7 @@ cd rtlsdr-ogn
 ./gsm_scan --ppm 50 --gain 20
 ```
 
-## Check receiver output
+### Check receiver output
 
 Receiver decoding output is available with:
 
@@ -259,13 +259,13 @@ APRS data output is available with:
 telnet localhost 50001
 ```
 
-## Final steps
+### Final steps
 
 Please add your new receiver to the [receiver list](/ground-stations/receivers/).
 
 See also: [increase Raspberry Pi stability](/ground-stations/reliability/).
 
-## Optional: RTL-SDR.com V3 bias-T support
+### Optional: RTL-SDR.com V3 bias-T support
 
 The RTL-SDR.com V3 dongle has a built-in bias-T circuit that can supply power to a preamplifier. This is optional. Use this section only if you need software-controlled bias-T power.
 

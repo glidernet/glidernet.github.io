@@ -19,7 +19,7 @@ This is a list of ideas we could implement or would love to have.
 Please move to the 'already implemented' section below if implemented with remark on which site
 ```
 
-## Tracking, geofencing
+### Tracking, geofencing
 
 - Project for geofencing (<https://github.com/Domoticsbrain/OGN-Geo-fencing>), receive notifications via bot telegram bot when an aircraft connected to the platform OGN enters a pre-established area. If you update the code remeber to share :)
 - Geo-fencing with SMS - When a glider flies into a set perimeter, a sms will be sent
@@ -27,11 +27,11 @@ Please move to the 'already implemented' section below if implemented with remar
 - But many more applications can be thought off. Many car tracking black-boxes have this option.
 - Could also be handy for ground instructors to get a warning when a club glider flies outside a distance from the airport.
 
-## APRS core
+### APRS core
 
-## Visualization
+### Visualization
 
-## SAR
+### SAR
 
 - An additional DVB dongle and antenna could be used to receive ELT beacons on 406 MHz. Benefits would be quick  
   detection of false alarms, verification of ELT installations and possibly rescue support. The ELT specification is  
@@ -39,26 +39,26 @@ Please move to the 'already implemented' section below if implemented with remar
   SPECIFICATION FOR COSPAS-SARSAT 406 MHz DISTRESS BEACONS: <http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/cs_t.001_oct_2013.pdf> ,  
   COSPAS-SARSAT 406 MHz FREQUENCY MANAGEMENT PLAN: <http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/cs_t012_oct_2013.pdf>
 
-## Competitions
+### Competitions
 
 - Competition management
 - Tasks
 - Mark participating gliders
 
-## Operational
+### Operational
 
 - Something to help some to help other in the receivers configuration/tunning (ssh keys, revers sssh tunnel, …)
 
-## Interfaces to other systems
+### Interfaces to other systems
 
 - Export function for <http://live.glidernet.org/flightlog> to transfer flights to aviation management software like ameavia [<http://www.ameavia.de/>].
 
-## WIKI - future content awaiting contributions
+### WIKI - future content awaiting contributions
 
 - Receiver software command reference. (A short guide covering: how to start, how to monitor, what options are available, what is expected to be in the config file etc..)
 - Anything more ?? (Please post on the group your ideas of the subjects which should be covered on this WIKI - or - even better - update the WIKI directly!)
 
-# Ideas already implemented
+## Ideas already implemented
 
 - Show glider trace (Also History) - See [<http://live.glidertracking.com>]
 - Possibility to download flight (IGC) - See [<http://www.zweefvliegenonline.nl/layout/igc/download_igc.php>]

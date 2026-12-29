@@ -18,7 +18,7 @@ If you want to protect your receiver by a firewall, please find below a list of 
 *Warning: this flow list may change in the future, please keep in sync your firewall configuration.  
 You can subscribe to the [OGN Google Group](https://groups.google.com/forum/#!forum/openglidernetwork) to be kept updated.*
 
-# Main flows
+## Main flows
 
 | Description | Source | Destination | Protocol |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ You can subscribe to the [OGN Google Group](https://groups.google.com/forum/#!fo
 
 You may also need to add flows to be able to keep your system updated.
 
-# Seb's read only image
+## Seb's read only image
 
 If you are using [Seb's read only image](https://github.com/snip/OGN-receiver-RPI-image) you need to add the following flows:
 

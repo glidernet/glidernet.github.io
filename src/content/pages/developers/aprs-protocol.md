@@ -13,7 +13,7 @@ breadcrumb:
     href: "/developers/aprs-protocol/"
 ---
 
-## A Text Overview
+### A Text Overview
 
 The actual APRS protocol is text based, though using a compact representation. For example over the APRS connection you could receive messages like the following:
 
@@ -74,9 +74,9 @@ And the last line is a keep alive from the APRS server. The leading hash symbol 
 # aprsc 2.0.14-g28c5a6a 29 Jun 2014 07:46:15 GMT GLIDERN1 37.187.40.234:14580
 ```
 
-## OGN-specific beacons
+### OGN-specific beacons
 
-### Aircraft Beacons
+#### Aircraft Beacons
 
 After the standard APRS information is some information that is OGN specific:
 
@@ -201,7 +201,7 @@ ICA4B4E68>APRS,qAS,Letzi:/152339h4726.50N/00814.20E'260/059/A=002253 !W65! id054
 
 *description will follow shortly..*
 
-### Receiver beacons
+#### Receiver beacons
 
 **TODO** *To be updated. There are changes since v.0.2.7 - Receivers transport now two types of beacons (status & metrics)*
 
@@ -233,20 +233,20 @@ v00 = software version (not being filled yet)
 14/-110.5dBm = receiver noise level  
 1/min = number of packets received per minute (gives an idea of (radio) traffic intensity)
 
-## External Links
+### External Links
 
 - [Original APRS specification](http://www.aprs.org/doc/APRS101.PDF)
 - [APRS Spec Addendum 1.2 Proposals](http://www.aprs.org/aprs12.html) (includes high precision !DAO! datum extension)
 - [OGN flavoured APRS-protocol documentation by svoop](https://github.com/svoop/ogn_client-ruby/wiki/OGN-flavoured-APRS)
 
-## Decoding telnet and aprsc-status data
+### Decoding telnet and aprsc-status data
 
 **NOTE: This page describes the debug output via telnet.  
 For the APRS stream, see [subscribe-to-ogn-data](/developers/using-ogn-data/)!**
 
 Hopefully this page will explain to some degree what we see on telnet and the servers.
 
-# Telnet
+## Telnet
 
 This section shows some example output via telnet.
 
@@ -268,7 +268,7 @@ Bad CRC
 ProcessTimeSlot(badCRC/4.8dB/-3.0kHz) => no track => badCRC  
 =>A debug message, to trace how the logic of linking signals with tracks works. This particular message means: there was a signal (SNR/freq.offset), no track could be assigned to it, could not be made for correct CRC by error correction.
 
-# Data from [APRS servers](/developers/)
+## Data from [APRS servers](/developers/)
 
 **Clients**
 

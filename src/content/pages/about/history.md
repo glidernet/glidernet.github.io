@@ -89,7 +89,7 @@ See also [News on OGN Tracker](/pilots/trackers/#a-bit-of-history).
 
 Sources: OGN forum, Flarm, Google, FAI
 
-## References
+### References
 
 [1]. Flarm Firmware v4.0 release notes
 
@@ -109,13 +109,13 @@ Sources: OGN forum, Flarm, Google, FAI
 
 [9]. <http://wgc2017.hu/sites/default/files/135m_bull_v1.1.pdf>
 
-## Ogn Tracker History
+### Ogn Tracker History
 
-# Introduction
+## Introduction
 
 This page contains some information about origins and history of OGN trackers.
 
-# The Design
+## The Design
 
 Please refer to the following documents for more details:
 
@@ -137,7 +137,7 @@ In addition:
 - Tests with CC1101 RF chip were done and successful!
 - Tests with RFM69 RF chip are underway.
 
-# Origins
+## Origins
 
 The core developers involved in the "OGN tracker" project are not newbies in the subject of glider tracking systems. They have got experience working on a similar solutions over past years. In 2008, at ZAR (Poland), a small group of friends and glider pilots started a tracking project with the aim of creating a low-cost and working solution for the upcoming Sailplane GP event.
 
@@ -147,7 +147,7 @@ Thee is also a version in English, based on the original one and presenting the 
 ZarBrick tracker prototype  
 Although today's OGN trackers use different technology, it is important to note that several interesting concepts where already discussed, proposed and implemented in 2009, such as e.g. message relaying between trackers increasing coverage. These ideas are now being implemented and extended by OGN tracker.
 
-# News!
+## News!
 
 - **30/03/2015**:
 

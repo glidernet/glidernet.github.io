@@ -62,15 +62,15 @@ reboot
 
 ## OGN Receiver Installation, Member Tutorials
 
-# ENG: Installation and configuration of the OGN receiver on the Raspberry Pi 5
+## ENG: Installation and configuration of the OGN receiver on the Raspberry Pi 5
 
 - [Detailed and up-to-date instruction](https://chochol.io/en/smart-home/ogn-receiver-installation-and-configuration-on-raspberry-pi/) for installing and configuring the receiver on the Raspberry Pi 5. Author: Filip Chochol, 2024-05
 
-# PL: Instalacja i konfiguracja odbiornika OGN na Raspberry Pi 5
+## PL: Instalacja i konfiguracja odbiornika OGN na Raspberry Pi 5
 
 - [Szczegółowa i aktualna instrukcja](https://chochol.io/hardware/ogn-instalacja-i-konfiguracja-odbiornika-na-raspberry-pi/) instalacji i konfiguracji odbiornika na Raspberry Pi 5. Autor: Filip Chochół, 2024-05
 
-# FR: Tutoriels en français pour l'installation d'un recepteur
+## FR: Tutoriels en français pour l'installation d'un recepteur
 
 - *part%201.pdf (image from the retired wiki is not in the local backup)* Achat du matériel (*buying the hardware*, caution: deprecated!)
 - *part%202.pdf (image from the retired wiki is not in the local backup)* Préparation logiciel (*preparing the software*, caution: deprecated!)

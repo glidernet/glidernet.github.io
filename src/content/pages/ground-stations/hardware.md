@@ -13,7 +13,7 @@ breadcrumb:
     href: "/ground-stations/hardware/"
 ---
 
-# OGN receiver hardware and software
+## OGN receiver hardware and software
 
 An OGN receiver is a ground station which listens for aircraft electronic-conspicuity and tracking signals, decodes them in software and forwards valid position reports to the OGN network.
 
@@ -27,7 +27,7 @@ The usual low-cost receiver is built from:
 
 The most important design goal is not the computer. It is the RF installation: antenna position, antenna quality, cable loss, filtering and receiver overload margin.
 
-# Why the RF installation matters
+## Why the RF installation matters
 
 Aircraft tracking signals in the 868/915 MHz ISM bands are weak. Transmit powers can be low, and aircraft antennas are often small quarter-wave antennas installed in non-ideal locations. Gliders, paragliders and light aircraft also fly much lower than airliners, so antenna height and a clear horizon matter more than for ADS-B reception.
 
@@ -41,7 +41,7 @@ A practical target is:
 - filtering when strong nearby transmitters are present,
 - reliable power and network connection.
 
-# Minimal receiver build
+## Minimal receiver build
 
 A simple and effective receiver normally consists of:
 
@@ -56,7 +56,7 @@ A simple and effective receiver normally consists of:
 
 In principle, other SDR hardware can be used when supported by the software stack, but RTL-SDR remains the common low-cost path.
 
-# Proven parts
+## Proven parts
 
 The following parts have been proven in real OGN receiver installations and are good starting points when building a station. This is not a complete shopping list; it is a short list of known-good choices.
 
@@ -69,7 +69,7 @@ The following parts have been proven in real OGN receiver installations and are 
 
 NOTE: The RTL-SDR Blog V4 is not the recommended default for OGN receiver stations at this time. Although it is a valid SDR product, OGN experience has shown it can perform clearly worse in this application and it may require different driver support. Use the V3 unless the V4 has been specifically tested with the intended OGN receiver software and RF setup.
 
-# Antenna
+## Antenna
 
 Use a vertical omnidirectional antenna for the local ISM band. In Europe this is normally 868 MHz. In North America the antenna should cover 902-928 MHz.
 
@@ -77,11 +77,11 @@ A collinear antenna with a realistic gain around 5-9 dBi is a good target for mo
 
 Be careful with advertised gain. Many cheap antennas overstate it. Judge an antenna partly by its physical size and construction. For example, a very short antenna advertised with high gain around 868 MHz is suspicious.
 
-## Build or buy?
+### Build or buy?
 
 Buying a ready outdoor antenna is usually the easiest route. Building an antenna can work well if you can measure or carefully reproduce a proven design.
 
-### OGN 165 cm / Chinese 9 dBi antenna
+#### OGN 165 cm / Chinese 9 dBi antenna
 
 The well-known 165 cm fiberglass "Chinese antenna" was made specifically for OGN ground stations and has performed very well in many installations. It is a practical reference antenna for serious 868 MHz OGN receivers: long enough to have real 9 dBi-class gain, vertically polarized, omnidirectional and suitable for outdoor mast mounting.
 
@@ -99,7 +99,7 @@ Useful references:
 
 Directional antennas such as Yagis can be useful for experiments or targeted coverage, but a normal OGN ground receiver usually uses an omnidirectional antenna.
 
-# Coaxial cable and placement
+## Coaxial cable and placement
 
 At 868/915 MHz, coaxial cable loss is significant. Thin cable such as RG174 is unsuitable for long runs. H155, RF-5, Aircell-5 or similar cable is acceptable for moderate lengths; lower-loss cable is better for long outdoor runs.
 
@@ -113,7 +113,7 @@ When a Uputronics filtered LNA, or a similar good mast-head LNA, is powered by b
 
 If the SDR is placed near the antenna, use a good screened USB cable and test the cable length before final installation. Some long USB extension cables work well and some do not. A stable power supply is important because voltage drop on USB cables can make the SDR unreliable.
 
-# SDR receiver
+## SDR receiver
 
 The common receiver is an RTL-SDR compatible USB dongle based on the RTL2832U chipset and an R820T/R820T2 tuner.
 
@@ -131,7 +131,7 @@ Useful links:
 - [rtl-sdr project](https://osmocom.org/projects/rtl-sdr/wiki)
 - [manual installation guide](/ground-stations/installation/manual/)
 
-# LNA and filtering
+## LNA and filtering
 
 An LNA can improve sensitivity, especially when installed close to the antenna. The best practical arrangement is often:
 
@@ -149,7 +149,7 @@ As a rule of thumb, every 6 dB increase in effective noise floor roughly halves
 
 Near cellular base stations, radio towers or TV transmitters, a good cavity filter can be a crucial element. It reduces out-of-band signals before they reach the LNA or SDR and can prevent cross-modulation and frontend overload.
 
-## Proven 868 MHz cavity filter
+### Proven 868 MHz cavity filter
 
 The sysmocom 868 MHz cavity filter has proven to work well for OGN receiver sites affected by strong nearby transmitters. It covers the 863-870 MHz ISM band, has low insertion loss and is reasonably priced with delivery from Germany.
 
@@ -169,7 +169,7 @@ Because it is not an outdoor-rated part, mount it inside a protected box if it i
 
 Examples of other useful hardware families include filtered LNAs for 868/869 MHz, 915 MHz filtered LNAs for North America, SAW filters and cavity filters. Check current availability, band, connectors, bias voltage and weatherproofing before buying.
 
-# Computer / CPU board
+## Computer / CPU board
 
 The receiver software runs on Linux. A Raspberry Pi 3 or Raspberry Pi 4 is a common choice and is powerful enough for a normal receiver configuration. A Raspberry Pi 1 or Zero can still work for simpler reception, but may not have enough CPU for all supported protocols or wider bandwidth.
 
@@ -183,7 +183,7 @@ Other Linux computers can work as long as they have:
 
 Small Intel/AMD mini-PCs, thin clients and other SBCs can be useful where more CPU margin is desired.
 
-# Outdoor enclosure
+## Outdoor enclosure
 
 If equipment is installed near the antenna, protect it from water, condensation, heat, UV and debris. Provide strain relief for cables and avoid putting connectors where water can run into them.
 
@@ -193,7 +193,7 @@ Example reference:
 
 - [Outdoor PipePi enclosure](https://github.com/csindle/ogn-hardware/blob/master/README.md)
 
-# Receiver sensitivity
+## Receiver sensitivity
 
 Measured RTL-SDR based OGN receiver sensitivity is discussed in the FAQ. In laboratory measurements, the receiver reached approximately:
 
@@ -213,7 +213,7 @@ See:
 - [Frequently Asked Questions](/about/faq/)
 - Bit error correction and receiver sensitivity measurements (PDF)
 
-# Software
+## Software
 
 The OGN receiver software is normally installed on Linux. The receiver consists of two main processes:
 
@@ -224,7 +224,7 @@ The OGN receiver software is normally installed on Linux. The receiver consists 
 
 The receiver may acquire 1 MHz or 2 MHz of RF bandwidth depending on configuration and CPU capacity. Within that bandwidth it can decode several systems in parallel, depending on regional frequency plan and enabled protocol support.
 
-## Installation options
+### Installation options
 
 The usual options are:
 
@@ -239,7 +239,7 @@ Start here:
 - [receiver configuration file](/ground-stations/configuration/)
 - [software troubleshooting guide](/ground-stations/troubleshooting/)
 
-## Configuration topics
+### Configuration topics
 
 Important receiver configuration topics include:
 
@@ -268,7 +268,7 @@ The configuration file uses libconfig syntax. For syntax rules, see:
 
 - [libconfig manual](https://hyperrealm.github.io/libconfig/libconfig_manual.html)
 
-# Useful related pages
+## Useful related pages
 
 - [Frequently Asked Questions](/about/faq/)
 - [manual installation guide](/ground-stations/installation/manual/)
@@ -282,14 +282,14 @@ The configuration file uses libconfig syntax. For syntax rules, see:
 - [ODROID-C1/C1+ installation guide](/ground-stations/installation/other-boards/)
 - [RK3188 installation guide](/ground-stations/installation/other-boards/)
 
-## CPU Boards - performance comparison
+### CPU Boards - performance comparison
 
 Please find below some performance comparison we've done for a set of most popular mini cpu-boards evaluated for OGN receivers.  
 In our tests we used **sysbench** in different configurations.
 
 Please note the results are ordered from most-performant (left) to least performant (right).
 
-# Benchmarks
+## Benchmarks
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -304,7 +304,7 @@ Please note the results are ordered from most-performant (left) to least perform
 | 256M | **5109.55 MB/sec** | **3567.99 MB/sec** | **1531.52 MB/sec** | **1908.11 MB/sec** | **1448.41 MB/sec** | **1075.59 MB/sec** | **1045.95 MB/sec** | **1253.92 MB/sec** | **1147.46 MB/sec** | **1131.00 MB/sec** | **1027.03 MB/sec** | **560.11 MB/sec** | **405.59 MB/sec** | **564.73 MB/sec** | **352.03 MB/sec** |
 | 512M | **5132.19 MB/sec** | **4192.24 MB/sec** | **1928.87 MB/sec** | **2022.42 MB/sec** | **1445.04 MB/sec** | **1363.81 MB/sec** | **2140.72 MB/sec** | **1255.08 MB/sec** | **1175.29 MB/sec** | **1084.75 MB/sec** | **1044.92 MB/sec** | **883.35 MB/sec** | **406.97 MB/sec** | **760.91 MB/sec** | **352.66 MB/sec** |
 
-# Notes
+## Notes
 
 Following commands were used to test the board:
 
@@ -316,7 +316,7 @@ Following commands were used to test the board:
 512M: sysbench --test=memory --memory-block-size=1M --memory-total-size=512M run
 ```
 
-# Conclusions
+## Conclusions
 
 For new installations it is **strongly recommend** investing in multi-core (at least 2 cores) hardware, as single-core mini boards may have problems dealing with intensive traffic. If in addition to OGN receiver software you plan to run other software on the same hardware (e.g. you are active feeder of ADS-B data to FR24), then definitely do not consider any single-core solution.
 
@@ -326,9 +326,9 @@ If, however, you already have one or you can get one really cheap - for now we r
 2. The Raspberry community is by far the biggest community. If you have a question or a special problem, then the probability is very high you get a solution if you use a Raspberry Pi
 
 
-## DVB-T Dongles
+### DVB-T Dongles
 
-# Comparison
+## Comparison
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -345,7 +345,7 @@ If, however, you already have one or you can get one really cheap - for now we r
 | Notes | The integrated Bias-T makes the stick excellent for usage with amplifier because you do not need additional power supply |  | Integrated filter for 1090MHz which make it useless for OGN.  Expert only\*\*: you can replace the filter with a filter for 868MHz which makes this stick excellent for OGN | ??? | External 5V DC input | Caution: some of these sticks are sold mentioning the tuner R820T or R820T2 but they have the tuner FC0012 inside. The FC0012 is bad for OGN. Regarding R820T vs R820T2: There is no obvious difference in reception. | they tend to get hot and crystals drift very much off. If you absolutely need to use them - give them good cooling (remove the casing, etc.): |
 
 
-## Receiver: finding a good location
+### Receiver: finding a good location
 
 One of the most important points is the view. The best view is a free horizontally in all directions. In most cases you have buildings or mountains blocking the horizon. You can simulate the receiver coverage with several Tools.  
 One good tool is [radio mobile](http://www.ve2dbe.com/rmonline.html). You can also use <http://www.heywhatsthat.com/> (and select "up in the air")  
@@ -371,13 +371,13 @@ The comparison of the [OGN coverage tool](https://range.glidernet.org/) show tha
 You can quickly check how much coverage there is in an area using either of the coverage maps [OGN coverage map (beta)](https://range.onglide.com/) or [OGN coverage tool](https://range.glidernet.org/) . These tools allow you to choose different parameters to display but 'lowest altitude AGL' and 'expected gap' give a good indication of how good the existing local coverage is. Signal strengths are less predictive due to variable quality of aircraft installations and transmit power differences. Having many receivers in an area improves reliability and coverage closer to the ground.
 
 
-## Radio Stuff
+### Radio Stuff
 
-# Antenna
+## Antenna
 
 To receive radio signals you need an efficient antenna placed at a good location ideally with an unobstructed view of the horizon. So once again, [finding a good location for your antenna](/ground-stations/hardware/) is a key element.
 
-# Noise
+## Noise
 
 Our environment is full of E-M (electro-magnetic) noise. One very obvious source is the CPU and other digital electronics.  
 As signals we seek to receive are very weak, to maximize our chances we must not let the noise enter the receiver input.
@@ -389,7 +389,7 @@ It will thus as well receive whatever signal or noise, for example the noise rad
 Good ground for the 1/4 wave, ferrite cores on the coax can help to minimize this type of noise.  
 [This article](http://www.hard-core-dx.com/nordicdx/antenna/ground/ground2.html) may give you an idea
 
-# Receiver
+## Receiver
 
 To receive glider signals we use cheap SDR (Software Defined Radio) receivers - actually these are hacked DVB-T USB dongles.  
 You tell them frequency (24-1700MHz) and bandwidth (1-3MHz) you wish to listen to and they send you back raw digitized RF data in a form of 8-bit I/Q samples.  
@@ -399,7 +399,7 @@ The other aspect is the dynamic range: we only have 8-bit data, thus our receive
 These can be GSM on 900MHz band and TV on the UHF band. The best way to avoid such problems is to filter them out right at the antenna.  
 Here the coax collinear design has the great advantage of being narrow-band: about 5-10MHz.
 
-# Frequency
+## Frequency
 
 The frequency stability of the SDR radio is determined by its crystal. As we use cheap USB dongles the crystals are standard ones thus we should expect precision within 50-100ppm. For the most frequently used big black dongles with the R820T receiver we have seen the crystals to be 40-90ppm off.  
 This is quite an important factor: at 868MHz 50ppm is 43kHz and the nRF905 signals have +/-50kHz FSK deviation.

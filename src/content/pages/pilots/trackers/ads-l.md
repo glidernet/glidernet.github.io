@@ -15,7 +15,7 @@ breadcrumb:
     href: "/pilots/trackers/ads-l/"
 ---
 
-# ADS-L
+## ADS-L
 
 ADS-L means Automatic Dependent Surveillance - Light. It is an electronic conspicuity protocol intended for low-cost, low-power devices, especially for aircraft that are not equipped with certified ADS-B Out installations.
 
@@ -23,7 +23,7 @@ ADS-L is not the same as ADS-B. It uses ADS-B-like parameter definitions where p
 
 EASA recognises ADS-L as a means of electronic conspicuity for U-space access under SERA.6005(c), but ADS-L does not give IFR surveillance credit and is not a replacement for certified ADS-B, Mode S or other required avionics.
 
-# Why ADS-L exists
+## Why ADS-L exists
 
 General aviation, gliders, microlights, paragliders, drones and vintage aircraft often cannot practically install certified ADS-B Out. ADS-L is intended to provide a common, affordable way for such aircraft to transmit their position and basic aircraft data.
 
@@ -31,7 +31,7 @@ The goal is interoperability: many different devices should be able to understan
 
 For OGN, ADS-L is important because modern OGN-compatible trackers can transmit ADS-L in addition to OGNTP or other protocols. OGN receivers and trackers can then participate in a broader electronic conspicuity ecosystem.
 
-# Frequency bands
+## Frequency bands
 
 ADS-L over SRD860 uses two parts of the 860 MHz short-range-device spectrum:
 
@@ -44,7 +44,7 @@ EASA describes the ADS-L SRD860 frequencies as two M-band channels, 868.2 MHz a
 
 Actual legal operation depends on the country, aircraft category, installation and applicable radio rules. Device firmware must select the correct regional frequency plan.
 
-# Why there are different bands and modulations
+## Why there are different bands and modulations
 
 The bands have different regulatory and practical constraints:
 
@@ -54,7 +54,7 @@ The bands have different regulatory and practical constraints:
 
 This is why ADS-L can appear in several forms. In OGN tracker firmware, the relevant practical forms are M-band MDR, O-band LDR and O-band HDR.
 
-# Physical layer summary
+## Physical layer summary
 
 The following table describes the practical radio settings used by current OGN tracker firmware. It is a working implementation view, not a replacement for the official ADS-L technical specification.
 
@@ -66,7 +66,7 @@ The following table describes the practical radio settings used by current OGN t
 
 In the current OGN tracker receiver code, M-band MDR is Manchester decoded. LDR and HDR are treated as non-Manchester packet modes.
 
-# Channel choice and altitude-based hopping
+## Channel choice and altitude-based hopping
 
 In Europe, current OGN tracker firmware can choose between:
 
@@ -89,7 +89,7 @@ See also:
 
 - Altitude-based hopping for ADS-L (PDF presentation)
 
-# Packet overview
+## Packet overview
 
 The current OGN tracker firmware represents an ADS-L packet as:
 
@@ -105,7 +105,7 @@ For normal MDR and HDR transmission, the radio layer transmits the 24 bytes star
 
 For O-band LDR, the current firmware adds additional pre-data bytes used by the PilotAware-style LDR framing, then appends an extra CRC8 around the transmitted ADS-L packet.
 
-# Message type
+## Message type
 
 The first byte of the 20-byte payload is the ADS-L message type:
 
@@ -116,7 +116,7 @@ The first byte of the 20-byte payload is the ADS-L message type:
 
 Bit 7 can indicate unicast use in the firmware structure. This page only describes the normal broadcast-style basic position packet.
 
-# Basic position packet
+## Basic position packet
 
 For message type 0x02, the current firmware uses the following 20-byte payload structure:
 
@@ -144,7 +144,7 @@ For message type 0x02, the current firmware uses the following 20-byte payload s
 
 The position payload is compact and not byte-aligned after the address field. Implementers should use the reference structures and helper functions rather than manually assembling bytes unless they are writing a formal encoder/decoder.
 
-# Address coding
+## Address coding
 
 The firmware stores an address table/type and a 24-bit address in the 4-byte address field.
 
@@ -159,7 +159,7 @@ The helper mapping to OGN address types is:
 
 Other address tables should be documented from the official ADS-L specification before being used in a public interoperability claim.
 
-# Scrambling and CRC
+## Scrambling and CRC
 
 The 20-byte payload is scrambled by the current firmware using an XXTEA key-zero function:
 
@@ -172,20 +172,20 @@ The CRC24 is calculated over the version/header byte and the 20-byte scrambled p
 
 For LDR mode, the firmware also appends an extra CRC8 used by the LDR framing.
 
-# Relation to OGNTP
+## Relation to OGNTP
 
 OGNTP and ADS-L are different packet formats. A tracker may transmit both, depending on firmware configuration, regional rules and available transmit slots.
 
 On the OGN network side, both can be decoded into aircraft position reports. This is where interoperability becomes useful: the radio packets may be different, but the resulting traffic information can be merged, displayed and forwarded in a common way.
 
-# References
+## References
 
 - [EASA ADS-L FAQ](https://www.easa.europa.eu/en/the-agency/faqs/automatic-dependent-surveillance-light-ads-l)
 - [EASA publication of ADS-L 4 SRD860 Issue 2](https://www.easa.europa.eu/en/newsroom-and-events/news/be-seen-and-be-aware-publication-new-technical-specification-ads-l-4)
 - [github.com/pjalocha/ogn-tracker](https://github.com/pjalocha/ogn-tracker)
 - [github.com/pjalocha/cubecell-ogn-tracker](https://github.com/pjalocha/cubecell-ogn-tracker)
 
-# Open items
+## Open items
 
 This page still needs:
 

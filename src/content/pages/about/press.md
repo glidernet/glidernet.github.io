@@ -15,7 +15,7 @@ breadcrumb:
 
 This page is a place to put links to marketing material for OGN. Do not hesitate to update this page if you gave some interesting presentation, know a page or an article written about OGN. Please try to keep it in order (most recent events/articles on top)
 
-# Presentations
+## Presentations
 
 | File(s) | Description | Author(s) | Place & Date | Language |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ This page is a place to put links to marketing material for OGN. Do not hesitate
 | [pdf](https://www.dropbox.com/s/a4s032eohqxaf1d/Open%20Glider%20Network%20for%20BGA%20Conference%20-%20Paul%20Ruskin%20-%202014-11-22.pdf?dl=0) , [pptx](https://www.dropbox.com/s/uvtpa8baprf7zsv/Open%20Glider%20Network%20for%20BGA%20Conference%20-%20Paul%20Ruskin%20-%202014-11-22.pptx?dl=0) | A presentation made to the UK BGA Management Conference. Feel free to reuse | Paul Ruskin | UK, November 2014 | English |
 | [pdf](https://www.dropbox.com/s/083062up85kjvoe/ogn.pdf?dl=0) , [pptx](https://www.dropbox.com/s/pgsu9qitmiif52a/ogn.pptx) | A presentation explaining the basic idea behind OGN, given to the members of the Centre Genève Vol Libre | Pawel Jalocha and Wojtek Buczak | Geneva, 2012 | English |
 
-# Articles and publicity
+## Articles and publicity
 
 | Web Link | Description | Date of publication | Country | Language |
 | --- | --- | --- | --- | --- |
@@ -48,11 +48,11 @@ This page is a place to put links to marketing material for OGN. Do not hesitate
 | [Track our Aircraft Live!](http://www.raf.mod.uk/bbmf/news/index.cfm?storyid=122DB3D3-5056-A318-A8946DB778012B50) | British RAF | September 2014 | UK | English |
 | [Receiving decoding Flarm tracking](http://www.rtl-sdr.com/receiving-decoding-flarm-tracking-gliders-helicopters-etc-using-rtl-sdr/) | rtl-sdr.com news about OGN | 1st July 2014 | n/a | English |
 
-# Logo OGN
+## Logo OGN
 
 [LOGO's in different formats by Frank Schellenberg](/about/logos/)
 
-# Drawings and Schematics
+## Drawings and Schematics
 
 | File(s) | Description | Author(s) | Place & Date | Language |
 | --- | --- | --- | --- | --- |

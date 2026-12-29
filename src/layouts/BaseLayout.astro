@@ -134,9 +134,22 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
     <script>
       const toggle = document.getElementById("nav-toggle");
       const menu = document.getElementById("site-menu");
+
+      function setMenu(open: boolean) {
+        menu?.classList.toggle("is-open", open);
+        toggle?.setAttribute("aria-expanded", open ? "true" : "false");
+        if (toggle) toggle.textContent = open ? "Close" : "Menu";
+      }
+
       toggle?.addEventListener("click", () => {
-        const open = menu?.classList.toggle("is-open");
-        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        setMenu(!menu?.classList.contains("is-open"));
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menu?.classList.contains("is-open")) {
+          setMenu(false);
+          toggle?.focus();
+        }
       });
 
       const dialog = document.getElementById("search-dialog") as HTMLDialogElement | null;
@@ -220,6 +233,7 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
       }
 
       openBtn?.addEventListener("click", async () => {
+        setMenu(false);
         dialog?.showModal();
         input?.focus();
         await loadPagefind();

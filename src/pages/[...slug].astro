@@ -16,9 +16,12 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
 const wide = entry.data.layout === "receivers";
 const isReceiverIndex = entry.data.path === "/ground-stations/receivers/";
+const isReceiverCountry = entry.data.layout === "receivers";
+const showToc = entry.data.path === "/ground-stations/installation/raspberry-pi/";
+const toc = showToc ? headings.filter((heading) => heading.depth === 2) : [];
 const receiversJson = isReceiverIndex
   ? JSON.stringify(await loadReceiverIndex()).replace(/</g, "\\u003c")
   : "[]";
@@ -35,6 +38,23 @@ const receiversJson = isReceiverIndex
     <h1>{entry.data.title}</h1>
     {wide && <ReceiverFilter mode="country" />}
     {isReceiverIndex && <ReceiverFilter mode="index" receiversJson={receiversJson} />}
+    {(isReceiverCountry || isReceiverIndex) && (
+      <ul class="status-legend">
+        <li><span class="status-swatch status-green" aria-hidden="true"></span> Green means the receiver is working normally.</li>
+        <li><span class="status-swatch status-yellow" aria-hidden="true"></span> Yellow means the receiver has intermittent connectivity.</li>
+        <li><span class="status-swatch status-red" aria-hidden="true"></span> Red means no recent traffic or beacons from the site.</li>
+      </ul>
+    )}
+    {toc.length > 0 && (
+      <nav class="page-toc" aria-label="On this page">
+        <p class="page-toc-title">On this page</p>
+        <ol>
+          {toc.map((heading) => (
+            <li><a href={`#${heading.slug}`}>{heading.text}</a></li>
+          ))}
+        </ol>
+      </nav>
+    )}
     <div class="prose">
       <Content />
     </div>

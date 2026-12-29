@@ -13,15 +13,15 @@ breadcrumb:
     href: "/ground-stations/downloads/"
 ---
 
-# Software for OGN receivers
+## Software for OGN receivers
 
 Today the easiest and fastest way of setting-up your new OGN receiver is to purchase a Raspberry PI, download a ready-to-use image and write it on a SD card. If you have a PI, we suggest to proceed like that. If, however, you intend to use different hardware (other type of mini board or a PC) you can download the binaries for your platform and proceed with manual installation.
 
-## Ready to use Images
+### Ready to use Images
 
 To write follwoing images on SD card you can use <https://etcher.io/>
 
-### Raspberry Pi image by Konstantin Gründger
+#### Raspberry Pi image by Konstantin Gründger
 
 Download the image (443MB) here: [general.img.gz](http://ogn-team-bayern.de/general.img.gz) or from Google Drive mirror here: [general.img.gz](https://drive.google.com/open?id=1mOj7JyJ2Fahv4iHKGnW2tfnu_JpP-Y8p)  
 **Note**: this Image is provided by Konstantin Gründger. It is **not** an official OGN image. You must login and update the receiver position, altitude, name, etc. in the config file (/home/ogn/rtlsdr-ogn.conf).
@@ -34,7 +34,7 @@ Download the image (443MB) here: [general.img.gz](http://ogn-team-bayern.de/gene
 - Works also with DVB-T-Sticks from rtl-sdr.com v3 with bias tee (set the option "BiasTee=1;" in the config file)
 - Optional: Do a [headless installation](/ground-stations/installation/raspberry-pi/).
 
-### Raspberry Pi image by Sébastien Chaumontet
+#### Raspberry Pi image by Sébastien Chaumontet
 
 [Ready to use image for Raspberry Pi (Seb v0.3)](http://download.glidernet.org/seb-ogn-rpi-image)  
 **Note**: this Image is provided by Sébastien Chaumontet. It is **not** an official OGN image. Before installing the SD card in the Pi you should update the receiver position, altitude, name, etc. in the single config file from a Windows PC in readable FAT partition ([OGN-receiver.conf](https://github.com/snip/OGN-receiver-RPI-image/blob/master/dist/OGN-receiver.conf)).
@@ -52,7 +52,7 @@ Download the image (443MB) here: [general.img.gz](http://ogn-team-bayern.de/gene
 All information regarding creation of this image and details are available here: <https://github.com/snip/OGN-receiver-RPI-image>  
 Installation and configuration instructions: [In French](https://bit.ly/2R3CtQe) and [in English](https://bit.ly/2R1cfh9)
 
-### Raspberry Pi image by Peter Creyghton
+#### Raspberry Pi image by Peter Creyghton
 
 Download the image here (v0.50, 529MB, 2021-03-29): [2021-01-11-raspios-buster-armhf-lite-ogn-0.50.zip](https://drive.google.com/file/d/1P4IT78_i_FIv2Rtl5RsL8F1aWtVRKXJF/view?usp=sharing)
 
@@ -75,7 +75,7 @@ Before installing the SD card in the Pi you should update the configuration file
 
 The script used to create this image is available here: [github.com/petercreyghton/ogn-install](https://github.com/petercreyghton/ogn-install)
 
-## Binaries: The latest binary decoder software for different architectures and hardware
+### Binaries: The latest binary decoder software for different architectures and hardware
 
 [Binaries for different platforms](http://download.glidernet.org)
 

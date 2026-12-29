@@ -13,7 +13,7 @@ breadcrumb:
     href: "/pilots/trackers/"
 ---
 
-# Introduction
+## Introduction
 
 An OGN tracker is an aircraft tracking device designed to make an aircraft visible through the Open Glider Network. It transmits position and status information that can be received by OGN ground receivers and forwarded to the OGN servers.
 
@@ -21,7 +21,7 @@ OGN trackers are used for live tracking, club fleet monitoring, competitions, au
 
 An OGN tracker should be understood primarily as a tracking and electronic conspicuity device. It is not automatically a replacement for certified avionics or collision-avoidance equipment. The exact capabilities depend on the hardware, firmware and manufacturer or project documentation.
 
-# The idea in a nutshell
+## The idea in a nutshell
 
 The original goal behind OGN trackers was to create a device that is:
 
@@ -34,7 +34,7 @@ The original goal behind OGN trackers was to create a device that is:
 
 Some tracker designs can also receive or forward traffic from nearby aircraft, support local display output, record flights or interoperate with other electronic conspicuity systems. These features are implementation-specific and should be checked in the documentation for the particular device or firmware.
 
-# Current hardware choices
+## Current hardware choices
 
 OGN trackers can be amateur-built, community-developed or commercially manufactured. This is intentional: the OGN ecosystem includes open hardware and software work, but also ready-made devices for pilots and clubs that do not want to build their own equipment.
 
@@ -42,7 +42,7 @@ For someone who wants to get a functional tracker today, the recommended startin
 
 Older DIY tracker designs are still useful as historical documentation and for people who want to study or experiment with the hardware. They should no longer be presented as the normal path for a new practical tracker.
 
-# Flashable tracker modules
+## Flashable tracker modules
 
 Some low-cost off-the-shelf LoRa/GNSS modules can be flashed with suitable firmware and used as a basis for OGN-compatible trackers. This is now the preferred practical route for new builds.
 
@@ -52,7 +52,7 @@ Firmware support, radio band, GNSS performance, antenna connection, battery hard
 
 See [flashable tracker modules](/pilots/trackers/modules/).
 
-# Typical technical requirements
+## Typical technical requirements
 
 A practical tracker should normally:
 
@@ -75,7 +75,7 @@ Depending on the design, an OGN tracker may also include:
 - accelerometer,
 - external switch input, for example transmit-off or mode selection.
 
-# Multi-protocol operation and interoperability
+## Multi-protocol operation and interoperability
 
 The OGN tracker concept has evolved from devices transmitting only OGNTP packets into a wider electronic conspicuity platform. Depending on the hardware and firmware, modern OGN-compatible trackers may transmit or receive several protocols and may provide traffic data to other cockpit devices or applications.
 
@@ -99,13 +99,13 @@ Relevant technical documents:
 - [ADS-L, including altitude-based hopping](/pilots/trackers/ads-l/)
 - OGN-Tracker interoperability document (PDF)
 
-# Historical DIY OGN Tracker
+## Historical DIY OGN Tracker
 
 The original [Build yourself a DIY OGN Tracker](/pilots/trackers/diy/) project belongs to an earlier phase of OGN tracker development, when ready LoRa/GNSS modules such as T-Beam-style boards, Wio Tracker, T-Echo or ThinkNode-M5 were not available or not mature enough.
 
 That construction is now obsolete for most users who simply want a functional OGN-compatible tracker. It should be kept as a historical record and as useful background for developers, but new users should normally start with [flashable tracker modules](/pilots/trackers/modules/) instead.
 
-# I do not want to build one myself. Can I buy one?
+## I do not want to build one myself. Can I buy one?
 
 Yes. Some community members and companies have offered ready-made OGN trackers. Availability, supported protocols, firmware features and certification status can change, so contact the supplier directly before buying or installing a device.
 
@@ -116,24 +116,24 @@ Yes. Some community members and companies have offered ready-made OGN trackers. 
 | [Avionix Engineering OGN/IGC Tracker](https://www.avionix-shop.eu/product/14989635/ogn-igc-tracker) | Commercial tracker; check current product page and stock status. |
 | *Please add your site/contact here if you are offering ready-to-buy OGN Trackers* |  |
 
-# A bit of history
+## A bit of history
 
 Information collected during previous years of OGN tracker development has been moved [here](/about/history/).
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
 See [OGN tracker FAQ](/pilots/trackers/).
 
-## OGN & Unmanned Aircraft Systems
+### OGN & Unmanned Aircraft Systems
 
-# Introduction
+## Introduction
 
 - what's the need  
 - what are the problems today with drones:  
 - they may easily penetrate controlled airspace (TMA/CTR) - ILS slope of a runway!  
 - ATCOs can't see them !
 
-# Proposal
+## Proposal
 
 - Extend DYI Tracker (e.g. based on)
 
@@ -142,18 +142,18 @@ See [OGN tracker FAQ](/pilots/trackers/).
 - There are FLARM modules (emitters) which can be used by [FLARM Pulse](http://flarm.com/solutions/for-organizations/uav-drone-operators)
 
 
-## OGN-Tracker Frequently Asked Questions
+### OGN-Tracker Frequently Asked Questions
 
-# Principle of operation
+## Principle of operation
 
 OGN-Tracker provides visibility on the OGN network: it transmits signal containing time, position, altitude, ground speed, ground track, vertical speed, ground turning rate and GPS DOP.  
 It can as well transmit device status like battery level, temperature, pressure, and basic information about the aircraft like the registration, aircraft type, pilot name, base airfield, etc.
 
 The OGN-Tracker transmits its signal on the 868MHz ISM band. The exact transmittion frequencies are 868.2 and 868.4MHz. The modulation used is GFSK 50kbps, Manchester encoding, +/-50kHz deviation, the occupied bandwidth is about 250kHz and the packets are 5ms long.
 
-## What signal the OGN-Tracker transmits ?
+### What signal the OGN-Tracker transmits ?
 
-# Hardware
+## Hardware
 
 The essential parts are:
 
@@ -161,21 +161,21 @@ The essential parts are:
 - GPS reciever
 - RF transmitter/receiver
 
-## CPU
+### CPU
 
 The first implemention used STM32 CPU, it has been ported to ESP32. In principle any CPU of this or similar type can be used as long as it provides access to SPI port to control the RF chip, serial port to read the GPS and I2C to read the pressure sensor
 
-## RF chip
+### RF chip
 
 The first implementation of the OGN-Tracker used SPIRIT1 RF, later implementations used RFM69 modules as these became easily available and then RFM95 which provided LoRa functionality.  
 In principle most generic FSK capable RF chips can be used to produce the OGN-Tracker signal.
 
-## GPS receiver
+### GPS receiver
 
 Any NMEA capable GPS receiver can be used.
 
-## MAVlink port of a drone
+### MAVlink port of a drone
 
 In place of the GPS reciever MAVlink port of an drone can be used to provide position and other information to the OGN-Tracker to transmit.
 
-# Software
+## Software

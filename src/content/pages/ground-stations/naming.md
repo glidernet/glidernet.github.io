@@ -13,13 +13,13 @@ breadcrumb:
     href: "/ground-stations/naming/"
 ---
 
-# Constraints
+## Constraints
 
 - **Minimum** length for name is **3 characters**
 - **Maximum** length for name is **9 characters**
 - Use chars and numbers only (A-Z, a-z and 0-9)
 
-# Naming convention for Airports
+## Naming convention for Airports
 
 - if your receiver is not foreseen to monitor takeoffs and landings, please do not use ICAO code, but chose a name for other locations.
 - if your receiver is to be located at the airport/airfield give it a 4 character ICAO code identifier. It is important to keep the identifier in **upper-case**, e.g.:
@@ -35,7 +35,7 @@ breadcrumb:
 **Klippneck** (Klippeneck, Germany, first flights in 1928)  
 **BadWrshfn** (Bad Wörishofen, Germany)
 
-# Naming convention for other locations
+## Naming convention for other locations
 
 - for other locations than airports (cities, towns, private houses, etc..) please follow a **CamelCase** naming convention. It is also recommended to choose a name corresponding to the closest "known" place (town, institute, mountain, etc..) e.g:
 
@@ -45,7 +45,7 @@ breadcrumb:
 **LeNoiray**  
 **Marmolada** (Highest mountain of the dolomites, Italy)
 
-# Optional postfix
+## Optional postfix
 
 - if there is more than one receiver at a given location you can use numbers OR cardinal direction (N,W,S,E).
 
@@ -54,7 +54,7 @@ breadcrumb:
 **MyTownN**  
 **MyTownS**
 
-# Common mistakes
+## Common mistakes
 
 - it is not so unusual a receiver is located at the airport/airfield, so there is no need to mention this (bad: HoyaFlpl, EDLGTurm; good: Hoya, EDLG)
 - don't use country codes in the name (bad: DEboetzow; good: Boetzow)
@@ -62,6 +62,6 @@ breadcrumb:
 - choose a name you can google for (bad: something cryptic like hgrtl, HGC, KCCM, SFVWUG, flevonet2)
 - don't write out cardinal directions (bad: LSZKWest, UrySud, good: LSZKW, UryS, even better: LSZK, Ury)
 
-# Exceptions for UK
+## Exceptions for UK
 
 - In the UK, if a receiver is near to a BGA turn point, it can be named UKXXX where XXX is the BGA turn point, e.g. UKFOX. (**Note** this DOES NOT have a DASH in it!)

@@ -15,12 +15,12 @@ breadcrumb:
     href: "/ground-stations/installation/other-boards/"
 ---
 
-## Banana Pi Installation
+### Banana Pi Installation
 
 *'Easy'* installation of RTLSDR-OGN (latest) on Banana Pi,  
 based on original work done by Paweł Jałocha.
 
-# Install operating system
+## Install operating system
 
 To start with, download the Image from: [<https://www.bananian.org/download>] There are other distributions available but this is very lightweight and doesn't include a lot of unneeded software.
 
@@ -48,7 +48,7 @@ apt-get upgrade
 
 Once this has been done reboot and you are ready to install.
 
-# Manual installation of RTLSDR-OGN
+## Manual installation of RTLSDR-OGN
 
 This page describes a manual installation of an OGN receiver using an RTL-SDR compatible USB receiver. Some Linux knowledge is assumed: you should be comfortable using the command line, editing configuration files and running commands with sudo.
 
@@ -60,7 +60,7 @@ The usual installation flow is:
 - set or verify the SDR frequency correction,
 - run the receiver manually or install it as a service.
 
-## Before you start
+### Before you start
 
 You need:
 
@@ -70,7 +70,7 @@ You need:
 - internet access during installation,
 - the receiver location and [APRS receiver name](/ground-stations/naming/) you intend to use.
 
-## Install rtl-sdr
+### Install rtl-sdr
 
 On Debian, Ubuntu, Raspberry Pi OS and similar distributions:
 
@@ -87,7 +87,7 @@ lsusb
 dmesg
 ```
 
-## Prevent kernel modules from claiming the USB dongle
+### Prevent kernel modules from claiming the USB dongle
 
 Skip this section if rtl-sdr was installed from the package manager and the dongle works correctly.
 
@@ -106,7 +106,7 @@ EOF
 
 Reboot after changing the blacklist.
 
-## Install required packages
+### Install required packages
 
 ```
 sudo apt-get -y install libconfig9 libjpeg8 libfftw3-dev lynx ntpdate ntp
@@ -114,7 +114,7 @@ sudo apt-get -y install libconfig9 libjpeg8 libfftw3-dev lynx ntpdate ntp
 
 On newer Debian or Raspberry Pi OS releases, libjpeg8 may no longer be available from the package repository. If the command above fails because of libjpeg8, use the workaround in the next section.
 
-## Workaround for newer Debian or Raspberry Pi OS releases
+### Workaround for newer Debian or Raspberry Pi OS releases
 
 As described in <https://github.com/glidernet/ogn-rf/issues/20>, some newer Raspberry Pi OS and Debian installations cannot install libjpeg8 directly.
 
@@ -134,7 +134,7 @@ wget -qO- http://clubhouse.sosaglidingclub.com/ogn/rtlsdr-ogn-bin-arm64-0.2.9_Bu
 
 If you used this workaround, skip the next section and continue with "Create the named pipe".
 
-## Download and unpack RTLSDR-OGN
+### Download and unpack RTLSDR-OGN
 
 For Raspberry Pi:
 
@@ -152,7 +152,7 @@ tar xvzf rtlsdr-ogn-bin-ARM-latest.tgz
 
 Binaries for x86 and x86\_64 targets are also available at <http://download.glidernet.org/>.
 
-## Create the named pipe
+### Create the named pipe
 
 Since version 0.2.2, RF reception and decoding are separate processes. They communicate through this FIFO:
 
@@ -161,7 +161,7 @@ cd rtlsdr-ogn
 mkfifo ogn-rf.fifo
 ```
 
-## Configure and tune the receiver
+### Configure and tune the receiver
 
 Connect the antenna. If the USB dongle was not connected during installation, power the system down, insert the dongle and power it on again.
 
@@ -190,7 +190,7 @@ GSM signals are strong, so too much gain can make the result worse. The silver d
 
 NOTE: In Australia, the 900 MHz mobile network has been decommissioned or reduced in many areas. It may be difficult to run gsm\_scan and get a useful result. A V3 dongle is recommended because it usually needs little or no frequency offset.
 
-## Create the receiver configuration
+### Create the receiver configuration
 
 Rename or copy the example configuration so that the file name matches your receiver location or receiver name, for example LFLE.conf, EPZR.conf or myPlace.conf.
 
@@ -225,7 +225,7 @@ NOTE: The FLARM frequency in North America, South America and Israel is differen
 FreqPlan = 2;
 ```
 
-## Install RTLSDR-OGN as a service
+### Install RTLSDR-OGN as a service
 
 If you do not want to start the receiver manually after each boot, install it as a service:
 
@@ -265,7 +265,7 @@ cd rtlsdr-ogn
 ./gsm_scan --ppm 50 --gain 20
 ```
 
-## Check receiver output
+### Check receiver output
 
 Receiver decoding output is available with:
 
@@ -279,13 +279,13 @@ APRS data output is available with:
 telnet localhost 50001
 ```
 
-## Final steps
+### Final steps
 
 Please add your new receiver to the [receiver list](/ground-stations/receivers/).
 
 See also: [increase Raspberry Pi stability](/ground-stations/reliability/).
 
-## Optional: RTL-SDR.com V3 bias-T support
+### Optional: RTL-SDR.com V3 bias-T support
 
 The RTL-SDR.com V3 dongle has a built-in bias-T circuit that can supply power to a preamplifier. This is optional. Use this section only if you need software-controlled bias-T power.
 
@@ -328,7 +328,7 @@ Valid gain settings are:
 ```
 
 
-## Installation Notes for Gentoo Linux
+### Installation Notes for Gentoo Linux
 
 Say you have installed a Gentoo box and want to turn it into a receiver. The main Portage tree does not feature the necessary ebuilds, but you can find them in the [Bitcetera overlay](https://github.com/svoop/bitcetera-overlay). First of all, you have to [install Layman](https://wiki.gentoo.org/wiki/Layman) to get access to the Gentoo overlay repository.
 
@@ -359,18 +359,18 @@ rc-update rtlsdr-ogn default
 By the way, the Bitcetera overlay contains the "media-radio/rtlsdr-airband" ebuild as well, an [AM demodulator to relay radio voice communication to an Icecast server](https://github.com/szpajder/RTLSDR-Airband). It is possible to use two RTL DVB-T dongles at the same time, one for OGN and another one for Airband.
 
 
-## Odroid C1 Installation
+### Odroid C1 Installation
 
 This is a quick installation guide for ODROID-C1/C1+, but it should also work for other ODROIDS such as C4 etc. Please refer to the [comprehensive installation guide for ODROID-U3](/ground-stations/installation/other-boards/) for more details and explications.
 
-# Install OS
+## Install OS
 
 1. Download [ODROID Etcher](https://github.com/awesometic/odroid-etcher/releases)  
 2. Flash minimal Ubuntu to the eMMC card  
 3. Put the eMMC card in your ODROID-C1  
 4. Boot the ODROID-C1
 
-# Install OGN
+## Install OGN
 
 Login as user root (default password: odroid):
 
@@ -442,11 +442,11 @@ telnet localhost 50001
 ```
 
 
-## Odroid-U3 Installation
+### Odroid-U3 Installation
 
 *'Easy'* installation of RTLSDR-OGN on Odroid-U3
 
-# Get the latest ubuntu image for odroid
+## Get the latest ubuntu image for odroid
 
 and expand partition thanks to
 
@@ -454,7 +454,7 @@ and expand partition thanks to
 sudo odroid-config
 ```
 
-# Upgrade OS (Ubuntu 14.04 LTS after upgrade)
+## Upgrade OS (Ubuntu 14.04 LTS after upgrade)
 
 ```
 sudo apt-get update
@@ -463,7 +463,7 @@ do-release-upgrade
 sudo reboot
 ```
 
-# Manual installation of RTLSDR-OGN
+## Manual installation of RTLSDR-OGN
 
 This page describes a manual installation of an OGN receiver using an RTL-SDR compatible USB receiver. Some Linux knowledge is assumed: you should be comfortable using the command line, editing configuration files and running commands with sudo.
 
@@ -475,7 +475,7 @@ The usual installation flow is:
 - set or verify the SDR frequency correction,
 - run the receiver manually or install it as a service.
 
-## Before you start
+### Before you start
 
 You need:
 
@@ -485,7 +485,7 @@ You need:
 - internet access during installation,
 - the receiver location and [APRS receiver name](/ground-stations/naming/) you intend to use.
 
-## Install rtl-sdr
+### Install rtl-sdr
 
 On Debian, Ubuntu, Raspberry Pi OS and similar distributions:
 
@@ -502,7 +502,7 @@ lsusb
 dmesg
 ```
 
-## Prevent kernel modules from claiming the USB dongle
+### Prevent kernel modules from claiming the USB dongle
 
 Skip this section if rtl-sdr was installed from the package manager and the dongle works correctly.
 
@@ -521,7 +521,7 @@ EOF
 
 Reboot after changing the blacklist.
 
-## Install required packages
+### Install required packages
 
 ```
 sudo apt-get -y install libconfig9 libjpeg8 libfftw3-dev lynx ntpdate ntp
@@ -529,7 +529,7 @@ sudo apt-get -y install libconfig9 libjpeg8 libfftw3-dev lynx ntpdate ntp
 
 On newer Debian or Raspberry Pi OS releases, libjpeg8 may no longer be available from the package repository. If the command above fails because of libjpeg8, use the workaround in the next section.
 
-## Workaround for newer Debian or Raspberry Pi OS releases
+### Workaround for newer Debian or Raspberry Pi OS releases
 
 As described in <https://github.com/glidernet/ogn-rf/issues/20>, some newer Raspberry Pi OS and Debian installations cannot install libjpeg8 directly.
 
@@ -549,7 +549,7 @@ wget -qO- http://clubhouse.sosaglidingclub.com/ogn/rtlsdr-ogn-bin-arm64-0.2.9_Bu
 
 If you used this workaround, skip the next section and continue with "Create the named pipe".
 
-## Download and unpack RTLSDR-OGN
+### Download and unpack RTLSDR-OGN
 
 For Raspberry Pi:
 
@@ -567,7 +567,7 @@ tar xvzf rtlsdr-ogn-bin-ARM-latest.tgz
 
 Binaries for x86 and x86\_64 targets are also available at <http://download.glidernet.org/>.
 
-## Create the named pipe
+### Create the named pipe
 
 Since version 0.2.2, RF reception and decoding are separate processes. They communicate through this FIFO:
 
@@ -576,7 +576,7 @@ cd rtlsdr-ogn
 mkfifo ogn-rf.fifo
 ```
 
-## Configure and tune the receiver
+### Configure and tune the receiver
 
 Connect the antenna. If the USB dongle was not connected during installation, power the system down, insert the dongle and power it on again.
 
@@ -605,7 +605,7 @@ GSM signals are strong, so too much gain can make the result worse. The silver d
 
 NOTE: In Australia, the 900 MHz mobile network has been decommissioned or reduced in many areas. It may be difficult to run gsm\_scan and get a useful result. A V3 dongle is recommended because it usually needs little or no frequency offset.
 
-## Create the receiver configuration
+### Create the receiver configuration
 
 Rename or copy the example configuration so that the file name matches your receiver location or receiver name, for example LFLE.conf, EPZR.conf or myPlace.conf.
 
@@ -640,7 +640,7 @@ NOTE: The FLARM frequency in North America, South America and Israel is differen
 FreqPlan = 2;
 ```
 
-## Install RTLSDR-OGN as a service
+### Install RTLSDR-OGN as a service
 
 If you do not want to start the receiver manually after each boot, install it as a service:
 
@@ -680,7 +680,7 @@ cd rtlsdr-ogn
 ./gsm_scan --ppm 50 --gain 20
 ```
 
-## Check receiver output
+### Check receiver output
 
 Receiver decoding output is available with:
 
@@ -694,13 +694,13 @@ APRS data output is available with:
 telnet localhost 50001
 ```
 
-## Final steps
+### Final steps
 
 Please add your new receiver to the [receiver list](/ground-stations/receivers/).
 
 See also: [increase Raspberry Pi stability](/ground-stations/reliability/).
 
-## Optional: RTL-SDR.com V3 bias-T support
+### Optional: RTL-SDR.com V3 bias-T support
 
 The RTL-SDR.com V3 dongle has a built-in bias-T circuit that can supply power to a preamplifier. This is optional. Use this section only if you need software-controlled bias-T power.
 
@@ -742,7 +742,7 @@ Valid gain settings are:
 0.0 0.9 1.4 2.7 3.7 7.7 8.7 12.5 14.4 15.7 16.6 19.7 20.7 22.9 25.4 28.0 29.7 32.8 33.8 36.4 37.2 38.6 40.2 42.1 43.4 43.9 44.5 48.0 49.6
 ```
 
-# Optional: Install automatic updater
+## Optional: Install automatic updater
 
 If you have followed the instructions above you can install the automatic update script. This script runs every night at a random time between 11pm and 6am and should work fine as long as the device is powered up at that point in time. If an update is installed it will restart the Flarm service.
 
@@ -763,7 +763,7 @@ Checking automatic updater is installed... installed.
 ```
 
 
-## RK3188 Installation
+### RK3188 Installation
 
 Based on original work done by Paweł Jałocha.  
 Complementary instruction for HDMI Android TV dongles with Rockchip RK3188 processor.  
@@ -771,12 +771,12 @@ Please be aware that this is a much more complex install than the ODROID U3 or P
 
 ![rockchip-rk3188-mini-pc-2.jpg](/images/wiki/wiki-rk3188-installation/rockchip-rk3188-mini-pc-2.jpg)
 
-# Outstanding issues
+## Outstanding issues
 
 - WiFi doesn't appear to be recognised, I believe the RADXA board that this kernel is for doesn't use the same WiFi chip or doesn't support WiFi.
 - Changing the default passwords seems to prevent the device from rebooting
 
-# Download the distribution for the RK3188
+## Download the distribution for the RK3188
 
 Download the correct version for you device from the list on this page:
 
@@ -788,7 +788,7 @@ It is also possible that you will need to update the firmware on your device to 
 
 The SDR Stick and the Ethernet plug into the normal looking USB port on the short side of the device. I used a powered HUB as it didn't appear to power both my Ethernet adapter and the RTL card properly.
 
-# Network Connection
+## Network Connection
 
 The best way to configure and run this device is to use an Ethernet connection. Unfortunately the RK3188 I have didn't come with an Ethernet port, though I believe there are other dongles that do.
 
@@ -796,7 +796,7 @@ The installation will automatically DHCP onto a network if you have a supported 
 
 It will also start an ssh server so you can ssh in using the he default username of linuxium with a password of p (a single lowercase letter 'p')
 
-# Basic stuff
+## Basic stuff
 
 Set the timezone and expand the partition (the default is too small to upgrade packages with)
 
@@ -812,7 +812,7 @@ When it has rebooted, complete the resizing
 sudo resize2fs /dev/mmcblk0p1
 ```
 
-# Upgrade OS and firmware
+## Upgrade OS and firmware
 
 This does not appear to update the linux install but it will update the list of packages
 
@@ -822,11 +822,11 @@ sudo apt-get dist-upgrade
 sudo apt-get upgrade
 ```
 
-# Install tool to help with WiFi
+## Install tool to help with WiFi
 
 If you are going to use WiFi to connect to your network then you probably want to install wicd
 
-# Install rtl-sdr driver
+## Install rtl-sdr driver
 
 There is a more detailed guide here, <http://sdr.osmocom.org/trac/wiki/rtl-sdr> or you can just type the commands below:
 
@@ -849,13 +849,13 @@ You need to add to the udev rules as install seems to fail
 
 Now, once the DVB-T dongle is plugged into the USB port, you should find a corresponding message in **dmesg**
 
-# Install required packages
+## Install required packages
 
 ```
 sudo apt-get -y install libconfig-dev fftw3-dev libjpeg-dev
 ```
 
-# Download the binary and unpack it
+## Download the binary and unpack it
 
 ```
 wget http://download.glidernet.org/arm/rtlsdr-ogn-bin-ARM-latest.tgz
@@ -876,7 +876,7 @@ sudo shutdown -P now
 insert the USB DVB-T stick and remove and replace power to turn it on..  
 Attach your aerial.
 
-# Receiver configuration and tuning for best performance
+## Receiver configuration and tuning for best performance
 
 The very first thing you need in order to receive the signals is to be on the correct radio frequency.  
 Cheap SDR receivers use cheap crystals and their frequency tolerance is about +/-50-100ppm.  
@@ -899,13 +899,13 @@ GSM signals are very strong, thus too much gain is not good. You need to find an
 Rename the **Example.conf** so that the name corresponds to your receiver's location (e.g. LFLE.conf, EPZR.conf, myPlace.conf) end edit the file, to set-up the receiver:  
 enter your crystal correction, GSM frequency for calibration, geographical position, [APRS name](/ground-stations/naming/). (You will find more details about receiver's configuration [here](/ground-stations/configuration/))
 
-# Run the receiver
+## Run the receiver
 
 ./rtlsdr-ogn<your config file>
 
 to stop it, press Ctrl-C a few times and wait few seconds.
 
-# Install as service
+## Install as service
 
 If you don't want to start the receiver by hand every time the RPI boots, then install it as a service:
 
@@ -932,7 +932,7 @@ You can see console output of your receiver at any time with:
 telnet localhost 50000
 ```
 
-# And to finalize
+## And to finalize
 
 - Change your password by running passed **note changing passwords may prevent desktop starting, so make sure you have hdmi/keyboard access… I'll try and figure out what the problem is when I get HDMI!!**
 
@@ -955,6 +955,6 @@ sudo /usr/bin/ssh-keygen -A
 
 - Please don't forget to add your new receiver to the [receiver list](/ground-stations/receivers/).
 
-# Performance
+## Performance
 
 The tested device proves to have nice performance. OK, it is a bit weaker than Odroid U3, however the difference is not big. See the [CPU Boards - performance comparison](/ground-stations/hardware/) tests results.

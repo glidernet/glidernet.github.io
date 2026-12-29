@@ -15,7 +15,7 @@ breadcrumb:
     href: "/pilots/trackers/modules/"
 ---
 
-# Flashable tracker modules
+## Flashable tracker modules
 
 This page is intended to collect off-the-shelf modules that can be bought for a moderate price and flashed with suitable firmware to make OGN-compatible trackers.
 
@@ -23,7 +23,7 @@ For new practical trackers this is now the recommended direction. The older hand
 
 This list should be treated as a starting point, not as a purchase recommendation. Module availability, RF band options, board revisions and firmware support change quickly. Before buying, check the exact hardware revision, selected frequency band, supported firmware target and local radio regulations.
 
-## OGN tracker firmware
+### OGN tracker firmware
 
 The current OGN tracker firmware families are:
 
@@ -35,7 +35,7 @@ The current OGN tracker firmware families are:
 
 Both nRF52 and ESP32 tracker firmware can provide traffic data over BLE for navigation applications such as XCSoar or SkyDemon, depending on the selected firmware configuration and application support.
 
-## What makes a module interesting for OGN tracker firmware?
+### What makes a module interesting for OGN tracker firmware?
 
 A useful tracker module normally combines:
 
@@ -49,7 +49,7 @@ A useful tracker module normally combines:
 
 The important point is firmware support. A board sold for Meshtastic, LoRaWAN or general IoT tracking is not automatically an OGN tracker. It becomes useful for OGN only when suitable OGN-compatible firmware exists and has been tested on that exact hardware.
 
-## Best ready-to-flash candidates
+### Best ready-to-flash candidates
 
 These are the most interesting modules at the moment because they are complete or nearly complete portable tracker devices: RF, GNSS, battery support, enclosure/display options and a practical flashing path.
 
@@ -59,7 +59,7 @@ These are the most interesting modules at the moment because they are complete o
 | [LILYGO T-Echo / T-Echo Plus](https://lilygo.cc/products/t-echo-lilygo) | nRF52 | nRF52840, SX1262, GNSS, e-paper display, battery support | Complete LoRa/GNSS tracker-style device with display, battery support and enclosure options. | [nRF52 OGN tracker firmware](https://github.com/pjalocha/nrf52-ogn-tracker) |
 | [Elecrow ThinkNode-M5](https://www.elecrow.com/thinknode-m5-meshtastic-lora-signal-transceiver-esp32-s3-1-54-screen-gps-function.html) | ESP32 | ESP32-S3, SX1262, GNSS, e-paper display, battery, enclosure | Ready-to-carry LoRa/GNSS device with screen and battery; can be flashed with ESP32 OGN tracker firmware. | [ESP32 OGN tracker firmware](https://github.com/pjalocha/ogn-tracker) |
 
-## Other modules and development boards
+### Other modules and development boards
 
 These modules may be useful, but normally need more work before they become a practical aircraft tracker: wiring, battery, enclosure, antenna arrangement, firmware target selection or testing.
 
@@ -71,7 +71,7 @@ These modules may be useful, but normally need more work before they become a pr
 | [RAK/WisBlock tracking modules](https://store.rakwireless.com/collections/wisnode-track) | module dependent | Various LoRa/GNSS tracker modules and kits | Modular hardware family with GPS tracker options; exact board and firmware target need to be checked. | *to be documented/tested* |
 | *add more modules here* |  |  |  |  |
 
-## Information to collect for each module
+### Information to collect for each module
 
 For each candidate module, collect:
 
@@ -87,7 +87,7 @@ For each candidate module, collect:
 - known limitations,
 - approximate price and date checked.
 
-## Buying checklist
+### Buying checklist
 
 Before buying a module, verify:
 

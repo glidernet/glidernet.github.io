@@ -13,7 +13,7 @@ breadcrumb:
     href: "/ground-stations/reliability/"
 ---
 
-## Send email notifications
+### Send email notifications
 
 Using something like a Raspberry Pi is great, but it often means its located in a hard to get at place, ( top of a hangar ! ), or you have no remote access.
 
@@ -28,7 +28,7 @@ This is a basic guide to setting up email, using Gmail, ( rather than your ISP m
 [use-gmail-as-a-smarthost](http://www.cyberciti.biz/tips/linux-use-gmail-as-a-smarthost.html)  
 [From raspberrypi.org](http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&t=32077)
 
-# Required software
+## Required software
 
 First install the ssmtp and mutt libraries.
 
@@ -88,9 +88,9 @@ the –s is the subject….
 Its now a 'relatively trivial' task to use a bash script to send an email with whatever contents you want,  
 eg local ip, logfiles, disk usage etc and then call that from crontab to send you a daily email.
 
-# Notification scripts
+## Notification scripts
 
-## Example bash script with inline status information
+### Example bash script with inline status information
 
 create file in nano
 
@@ -133,7 +133,7 @@ chmod a+x email_inline.sh
 
 Then add it to your crontab ( notes on that to follow, or use MAN ;) )
 
-## Example bash script with attached status file
+### Example bash script with attached status file
 
 create file in nano
 
@@ -169,11 +169,11 @@ chmod a+x email_attachment.sh
 Finally, add it to your crontab
 
 
-## Prevent SD card corruption
+### Prevent SD card corruption
 
 The past showed that the cause of a broken receiver is often a corrupt SD card. This site gives some hints how to prevent the write access which is the main cause for SD card corruption
 
-# SD card quality
+## SD card quality
 
 A flash cell might write 20,000 times. Load levelling in the controller rotates the wear across lots of cells. To work for a long time, the manufacturer provides spare cells. You buy 16 GB but the card contains 18 GB or 20 GB. A cheap manufacturer saves money by providing only 16.0001 GB.  
 Don't buy the cheapest No-Name SD cards. Industrial class cards should be the best for a OGN receiver.
@@ -181,12 +181,12 @@ Don't buy the cheapest No-Name SD cards. Industrial class cards should be the be
 - [swissbit Industrial SD Cards](https://www.mouser.de/new/Swissbit/swissbit-industrial-SD-memory)
 - [SanDisk Industrial](https://www.sandisk.co.uk/oem-design/industrial/industrial-cards) (you can buy them from ebay: 8GB ~12€]
 
-# The noatime Mount Flag (caution: for experts only!)
+## The noatime Mount Flag (caution: for experts only!)
 
 If the partitions are not mounted with the flag "noatime" then every read access is also a write access, because the time of each read is written to the meta-data!  
 Change the file "/etc/fstab" and mount the partitions with "noatime"
 
-# Disable Swap mechanism
+## Disable Swap mechanism
 
 ```
 sudo systemctl stop dphys-swapfile
@@ -194,7 +194,7 @@ sudo systemctl disable dphys-swapfile
 sudo apt-get purge dphys-swapfile
 ```
 
-# OverlayFS
+## OverlayFS
 
 The OverlayFS makes the SD card read only. You can always enable or disable the read only file system. The only downside is that if you make changes, you have to remember to disable the OverlayFS before, because otherwise all changes will only live until the next reboot. When OverlayFS is enabled, writable memory (visible to the system) drops to just under 500MB for a Raspberry 2 (with 1GB RAM). But that is quite enough for all "normal" log files that occur during operation. When OverlayFS is disabled, the complete SD card is writable as before.
 
@@ -230,7 +230,7 @@ sudo overlayctl disable
 sudo reboot
 ```
 
-# log2ram
+## log2ram
 
 A good deal of write activity on Unix/Linux systems is done by the various log files. These contain helpful information when debugging but once everything is up-and-running you can probably live without most of them.
 
@@ -248,13 +248,13 @@ cd log2ram
 Then follow the instructions in README.md
 
 
-## Raspberry Pi Increase Stability
+### Raspberry Pi Increase Stability
 
-# Prevent SD card corruption
+## Prevent SD card corruption
 
 </ground-stations/reliability/>
 
-# Activate watchdog (for RPI 2 and more recent)
+## Activate watchdog (for RPI 2 and more recent)
 
 ```
 echo "RuntimeWatchdogSec=10s" >> /etc/systemd/system.conf
@@ -264,7 +264,7 @@ echo "ShutdownWatchdogSec=4min" >> /etc/systemd/system.conf
 To check if it working well, to generate a kernel panic: echo c > /proc/sysrq-trigger  
 (but this may corrupt your file system)
 
-# Activate watchdog (for RPI A, B, B+)
+## Activate watchdog (for RPI A, B, B+)
 
 RPi include an internal watchdog which can reboot RPi if it has crashed.  
 To activate it:
@@ -282,7 +282,7 @@ An other interesting watchdog option may be "interface" to monitor trafic on net
 To confirm watchdog is installed and running type 'sudo service watchdog status'  
 It should return confirmation that watchdog is running
 
-# Incrase USB power output (For RPi B+ or RPi 2)
+## Incrase USB power output (For RPi B+ or RPi 2)
 
 In /boot/config.txt add the following line and then reboot:
 
@@ -292,7 +292,7 @@ max_usb_current=1
 
 More information are available on: <https://www.raspberrypi.org/forums/viewtopic.php?p=594183#p594183>
 
-# Solder polyfuse (For RPI A or B. Not required for B+ or Pi2)
+## Solder polyfuse (For RPI A or B. Not required for B+ or Pi2)
 
 RPi is protected by a polyfuse. It is very interesting to protect it but has a big drawback: it may have big resistance so reduce available voltage for board.  
 See this thread for discussion: <https://groups.google.com/forum/#!topic/openglidernetwork/NsOziIhT8Is>

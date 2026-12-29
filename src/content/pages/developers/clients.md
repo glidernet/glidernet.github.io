@@ -13,9 +13,9 @@ breadcrumb:
     href: "/developers/clients/"
 ---
 
-## Building ogn-gateway-java
+### Building ogn-gateway-java
 
-# Building the gateway (from cmd-line)
+## Building the gateway (from cmd-line)
 
 In order to build the gateway (and its auxiliary libraries) you need to have in your build system installed and configured:
 
@@ -79,7 +79,7 @@ mvn package
 
 This will build, test and produce a deployable **tar.gz** with all the gateway needs inside the **target** folder. Voila! The gateway is ready for deployment!
 
-## building a docker image
+### building a docker image
 
 *Optional*  
 If you have docker installed on your machine and wish to build and register a ogn-gateway-java docker image in your local registry, call:
@@ -88,7 +88,7 @@ If you have docker installed on your machine and wish to build and register a og
 mvn -P docker clean install
 ```
 
-# Deploying the gateway (on a linux system)
+## Deploying the gateway (on a linux system)
 
 1. Use SCP/FTP (or whichever tool you like) to copy over the ong-gateway's tar.gz to the host where the gateway is supposed to run.  
 2. untar the tar.gz (*tar -zxf*) to the destination location ( e.g. ~/ogn/ogn-gateway )  
@@ -112,7 +112,7 @@ ognadm the-password-you-want-to-set-for-this-user
 
 Remember to "chmod 600" the two files ;-)
 
-# Launching the gateway
+## Launching the gateway
 
 Prerequirements:
 
@@ -129,7 +129,7 @@ Start the gateway using the **ogn-gateway-sh** script you will find inside the g
 *****************************************************************************
 ```
 
-# The structure of the gateway once deployed
+## The structure of the gateway once deployed
 
 Once unpacked the gateway presents a following structure:
 
@@ -169,9 +169,9 @@ Tmp folder, e.g. for storring the pid lock file
 Contains the gateway's version number as defined in the project's pom.xml, e.g: 1.0.0-SNAPSHOT
 
 
-## Subscribing to OGN data using Perl
+### Subscribing to OGN data using Perl
 
-# Subscribing to OGN beacons (by Mel)
+## Subscribing to OGN beacons (by Mel)
 
 Requirements
 
@@ -219,18 +219,18 @@ $is->disconnect() || die "Failed to disconnect: $is->{error}";
 ```
 
 
-## Subscribing to OGN data using Python
+### Subscribing to OGN data using Python
 
-# python-ogn-client
+## python-ogn-client
 
 Repository: <https://github.com/glidernet/python-ogn-client>  
 PyPI: <https://pypi.python.org/pypi/ogn-client>
 
 A python3 module for the Open Glider Network. It can be used to connect to the OGN-APRS-Servers and to parse APRS-/OGN-Messages.
 
-## Usage
+### Usage
 
-### Parser
+#### Parser
 
 Parse APRS/OGN packet.
 
@@ -243,7 +243,7 @@ beacon = parse_aprs("FLRDDDEAD>APRS,qAS,EDER:/114500h5029.86N/00956.98E'342/049/
 beacon.update(parse_ogn_beacon(beacon['comment']))
 ```
 
-### APRS-Client
+#### APRS-Client
 
 Connect to OGN and display all incoming beacons.
 
@@ -274,7 +274,7 @@ except KeyboardInterrupt:
     client.disconnect()
 ```
 
-# ogn-python
+## ogn-python
 
 Repository: <https://github.com/glidernet/ogn-python>
 
@@ -306,9 +306,9 @@ if __name__ == '__main__':
     show_last_hour()
 ```
 
-# Subscribing to OGN Beacons in Python with libfap (by tobiz)
+## Subscribing to OGN Beacons in Python with libfap (by tobiz)
 
-## Overview
+### Overview
 
 This Python code illustrates how to access an OGN Beacon, read data lines and parse them into fields.  
 Parsing of fields is done by libfap.py which is available in github. A version of libfap.py is included here  
@@ -321,26 +321,26 @@ as 'Readonly' even if a 'keepalive' write is used.
 
 This code is offered as an illustration of how to contact and access an OGN Beacon in Python, it is not definitive and may contain errors (although it has received limited testing). Corrections and/or modifications are welcome.
 
-### Developments: OGN-Flight-Logger
+#### Developments: OGN-Flight-Logger
 
 An application, based on this example is under development in github, see [OGN Flight Logger V2](http://github.com/tobiz/OGN-Flight-Logger_V2). This application intends to log all flight durations and maximum altitudes attained during each flight of a specified fleet at a nominated location to an SQLite3 database. It is in development as an Eclipse PyDev project.
 
 OGN Flight Logger is now operational and can be used to output on a daily basis a list of flights, their registration, start, finish times, duration and maximum altitude attained as a .csv file. V2 has been enhanced to include a set of track points for each flight as .gpx and/or .igc files for each flight; this now available in github. An option has been added to deleted flight and track .csv/.igc files after a specified number of days.
 
-## Dependencies
+### Dependencies
 
 To run this example code the following Python modules and other libraries must be installed in addition to the standard ones:
 
-### Python
+#### Python
 
 1. ctypes
 2. libfap.py (the github version should be used when it has been corrected and the version in this example removed)
 
-### Other
+#### Other
 
 1. libfap (the 'c' library is used by libfap.py)
 
-## Notes concerning the code
+### Notes concerning the code
 
 The following notes concerning the fuction of the code are provided to assist in getting it to work.
 
@@ -350,12 +350,12 @@ The following notes concerning the fuction of the code are provided to assist in
 4. libfap.py is used to parse the data lines returned from the OGN Beacon, the example code illustrates how to do this but does nothing with the result. Note that a line returned by the Beacon may not have fields which libfap.py parses in which case these can be returned as pointers which if referenced raise ValueError Exceptions; these need to be handled appropriately.
 5. The 'keepalive' to keep the socket open are the lines "rtn = sock\_file.write("#Python Example App\n\n"); sock\_file.flush()". If flush() is not called the 'writes' are buffered and not sent, the result being the Beacon will start returning zero length lines after approx 30 minutes of being opened. The text on the write is arbitary except it must start with '#' and end with newline '\n'.
 
-## Acknowledgements
+### Acknowledgements
 
 This example is based on that provided in github by Tom Hayward (kd7lxl). I would like to thank Tom for providing libfap.py and the original example.  
 For additional details on libfap.py go to github.
 
-## Python code example
+### Python code example
 
 ```
 #
@@ -648,34 +648,34 @@ sock.close()
 print "Python Test Exit"
 ```
 
-# OGN to SilentWings interface
+## OGN to SilentWings interface
 
 [SWiface](https://github.com/glidernet/SWiface) OGN to Silent Wings Studio interface (Python)
 
 
-## Subscribing to OGN data using Ruby
+### Subscribing to OGN data using Ruby
 
-## Gems for OGN flavoured APRS
+### Gems for OGN flavoured APRS
 
 - [ogn\_client-ruby](https://rubygems.org/gems/ogn_client-ruby)
   - [GitHub](https://github.com/svoop/ogn_client-ruby)
   - [Wiki](https://github.com/svoop/ogn_client-ruby/wiki)
 
-## Gems for APRS
+### Gems for APRS
 
 - [aprs-is](https://rubygems.org/gems/aprs-is)
 - [aprs\_parser](https://rubygems.org/gems/aprs_parser)
 
 
-## Ogn Client
+### Ogn Client
 
-## **[GIT repository](https://github.com/wbuczak/ogn-client-java)**
+### **[GIT repository](https://github.com/wbuczak/ogn-client-java)**
 
 *depends-on: ogn-commons*
 
 For detailed API description, please look into the [JavaDoc](http://glidernet.github.io/ogn-client-java)
 
-#### Main classes and interfaces
+##### Main classes and interfaces
 
 | class or interface | description | additional info |
 | --- | --- | --- |
@@ -684,9 +684,9 @@ For detailed API description, please look into the [JavaDoc](http://glidernet.gi
 | [OgnClient](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/OgnClient.java) |  | When connecting, you can pass [APRS filter](http://www.aprs-is.net/javAPRSFilter.aspx) as an argument to Client's connect() method. |
 | [OgnClientFactory](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/OgnClientFactory.java) | To be used to create OGN client instances | can be used with or without AircraftDescriptorProviders (see 2 examples below) |
 
-#### Demo client programs
+##### Demo client programs
 
-##### Subscribing to aircraft beacons
+###### Subscribing to aircraft beacons
 
 ###### Simplest subscription
 
@@ -711,7 +711,7 @@ Please note that one can register more than one aircraft descriptor providers at
 Sometimes you may need to create several instances of OGN client (e.g. you may want them to subscribe with different filters or to different servers, on different ports etc..)  
 [OgnDemoAircraftBeaconsClient3](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/demo/OgnDemoAircraftBeaconsClient3.java) demonstrates how to do it.
 
-##### Subscribing to receiver beacons
+###### Subscribing to receiver beacons
 
 The example below demonstrates how to use OGN client to subscribe to ReceiverBeacons.
 
@@ -719,7 +719,7 @@ The example below demonstrates how to use OGN client to subscribe to ReceiverBea
 [Program Output](/developers/clients/)
 
 
-## Subscribing to OGN data using C++
+### Subscribing to OGN data using C++
 
 Cpp-lib has an APRS/OGN and DDB parser.
 
@@ -786,39 +786,39 @@ int main() {
 ```
 
 
-## Subscribing to OGN data using Java
+### Subscribing to OGN data using Java
 
-# Subscribing to OGN data
+## Subscribing to OGN data
 
 A simple Java API is available allowing to subscribe to the OGN beacons (aircraft positioning updates as well as base stations beacons).  
 The source code is available on GitHub and can easily be built with [Apache Maven](http://maven.apache.org).
 
-# Projects
+## Projects
 
-## libraries
+### libraries
 
-### [ogn-commons](/developers/clients/)
+#### [ogn-commons](/developers/clients/)
 
 This project provides classes and interfaces describing aircraft and receiver beacons (OgnBeacon and its specializations: AircraftBeacon & ReceiverBeacon), classes implementing parsing mechanisms for OGN APRS sentences, utility classes for serialization and deserialization of OGN beacons to and from JSON, aircraft descriptors, handling FlarmNet database, etc.  
 This module is to be shared across other java modules or applications and should be easily compilable on different platforms (including Android), therefore it is kept simple, with absolute minimum 3rd party dependencies needed.
 
-### [ogn-client](/developers/clients/)
+#### [ogn-client](/developers/clients/)
 
 This project provides classes and interfaces allowing subscription to OGN beacons. It provides factory for creating OGN client objects, handling subscriptions, defines beacon listeners, etc..  
 This library can be used by any Java application which needs to subscribe to OGN data.
 
-## applications
+### applications
 
-### [ogn-gateway-java](/developers/clients/)
+#### [ogn-gateway-java](/developers/clients/)
 
 The gateway is a standalone application and its main purpose is logging traffic passing through the OGN infrastructure and relaying OGN beacons to different systems (namely live.glidernet.org, FR24,…) in expected format and using expected protocol. In addition some computing plugins are implemented (e.g. the "stats" plugin), which process information extracted from the beacons (aircraft and receiver).  
 The so-called "forwarders" are implemented as plugins and once deployed to the expected plugin folder are automatically registered and start working. No need to restart ogn-gateway for that! OGN gateway also logs all packets into IGC files (can be enabled/disabled).
 
-### [ogn-gateway-web](/developers/clients/)
+#### [ogn-gateway-web](/developers/clients/)
 
 The gateway-web is a standalone spring boot application and its main purpose is serving data acquired into ogn statistics database (through ogn-gatway with statistics plugin) via HTTP.
 
-# howto build
+## howto build
 
 To build modules, you will need JDK 8+ and [Maven](http://maven.apache.org/) to be installed in your system. This is not the place to introduce Maven in details, most Java developers are familiar with the tool anyway. If you are developing under Eclipse, it will be convenient for you to install [m2e](https://www.eclipse.org/m2e) plugin.
 
@@ -838,12 +838,12 @@ cd ogn-gateway-java
 mvn package
 ```
 
-## quick maven installation under ubuntu
+### quick maven installation under ubuntu
 
 Follow this [simple procedure](http://examples.javacodegeeks.com/enterprise-java/maven/how-to-install-maven-on-ubuntu)
 
 
-## Ogndemoreceiverbeaconsclient Output
+### Ogndemoreceiverbeaconsclient Output
 
 ```
 {
@@ -893,9 +893,9 @@ Follow this [simple procedure](http://examples.javacodegeeks.com/enterprise-java
 ```
 
 
-## ogn-gateway-java
+### ogn-gateway-java
 
-# Introduction
+## Introduction
 
 **[GIT repository](https://github.com/wbuczak/ogn-gateway-java)**
 
@@ -908,7 +908,7 @@ OGN gateway is a java application which subscribes to OGN data (AircraftBeacons 
 
 ![ogn-gateway-pure-aprs-standalone.png](/images/wiki/dev-java-ogn-gateway-java/ogn-gateway-pure-aprs-standalone.png)
 
-# Running the gateway in docker
+## Running the gateway in docker
 
 ![docker.png](/images/wiki/dev-java-ogn-gateway-java/docker.png) greatly simplifies startup of the application. Images are available on Docker Hub repository. That's the easiest and fastest way of launching the gateway. You can run it on your machine (or in a cloud!) and you don't need to checkout the code, compile, configure, etc.. anymore.
 
@@ -916,11 +916,11 @@ OGN gateway is a java application which subscribes to OGN data (AircraftBeacons 
 
 Of course if you still prefer to do it the "classic" way (i.e. checkout sources, build & run the app…) follow [this tutorial](/developers/clients/).
 
-# The OGN gateway plugins
+## The OGN gateway plugins
 
 A plugin receives notifications on its interface ( respectively AircraftBeacon or ReceiverBeacons ) and can do with it whatever it needs ( forward, compute some information etc.)
 
-## Available plugins
+### Available plugins
 
 | plugin name | current version | description | requirements |
 | --- | --- | --- | --- |
@@ -932,7 +932,7 @@ A plugin receives notifications on its interface ( respectively AircraftBeacon o
 | [ogn-gateway-asterix](https://github.com/wbuczak/ogn-gateway-asterix) | *0.0.1 under development* | This plugin sends (UDP multicast) OGN beacons converted to [Asterix CAT21](https://www.eurocontrol.int/sites/default/files/content/documents/nm/asterix/archives/asterix-cat021-asterix-ads-b-messages-part-12-v1.4-072009.pdf) . [This ogn-gateway configuration](/developers/clients/) is proposed for ATC |  |
 | [ogn-gateway-udp](https://github.com/wbuczak/ogn-gateway-udp) | 0.0.1 | This plugin multicasts (UDP multicast) OGN beacons converted to JSON |  |
 
-## Implementing new plugin
+### Implementing new plugin
 
 Implementing a new ogn plugin is generally quite easy (well..it depends of course what the new plugin will be doing;-) ) and in practice one does not need to be aware at all of the whole ogn-gateway internals!. OGN gateway plugin is a standalone project which should produce a jar archive just compliant with the two following rules:
 
@@ -946,11 +946,11 @@ org.ogn.gateway.fr24.FR24Forwarder
 
 For a reference have a look into the code of any existing plugins from the [list](#available-plugins)
 
-## Deploying a new plugin
+### Deploying a new plugin
 
 Once build, your new plugin jar simply needs to be put into ogn-gateway's configured plugin folder. It will be automatically discovered and initialized. No need to restart the gateway.
 
-# Log files description
+## Log files description
 
 Once started, the OGN gateway will be producing a number of logs. I shortly describe the default set below. Please note that the number of logs and their thresholds can easily be reconfigured (also at runtime) by manipulating the **log4j.xml** configuration file which can be found in the conf subfolder.
 
@@ -1148,7 +1148,7 @@ example:
 
 The logging thresholds of ALL logs can be changed at runtime by modifying the log4j.xml configuration (which can be found in the /conf subfolder). The file is monitored and the new configuration will be taken into account usually in 30sec (of course that can also be configured as a property in the gateway.properties or passed as a JVM env. variable)
 
-# Introspecting the gateway process (JMX)
+## Introspecting the gateway process (JMX)
 
 JMX is very handy to introspect a running java process. JMX beans expose a variety of metrics which can be monitored at run-time and help to detect problems (e.g. memory leaks, growing number of threads, deadlocks etc..). There is a set of beans exposed by default by every java process but in addition ogn-gateway-java exports a set of its own "specific" beans.
 
@@ -1164,21 +1164,21 @@ and in order to connect remotely to the ogn-gateway-java process, type the host,
 
 For more information on jconsole's features please refer to this [manual](http://docs.oracle.com/javase/6/docs/technotes/guides/management/jconsole.html)
 
-# Configuration parameters
+## Configuration parameters
 
 There is a set of configuration parameters which can be set in order to tune OGN gateway. These parameters can be specified in the ogn.properties, passed to the java process directly as JVM env variables (-Dvariabe=value) or set through system environment variables. In either case the result is the same.  
 Unless overwritten, the gateway will use default values for all its parameters. To see the parameters names as well as their default values, please refer to the gateway's [Configuration](https://github.com/wbuczak/ogn-gateway-java/blob/master/src/main/java/org/ogn/gateway/Configuration.java) class definition (parameter names and their default values can be seen annotated with @Value).
 
 Please also note that the whole Configuration class is a JMX bean and all its attributes can be [introspected through JMX](#introspecting-the-gateway-process-jmx)
 
-# [OGN gateway for the ATC](/developers/clients/)
+## [OGN gateway for the ATC](/developers/clients/)
 
 OGN gateway with ASTERIX plugin is a good choice for feeding ATC radar consoles with OGN tracks.
 
 
-## ogn-gateway-web
+### ogn-gateway-web
 
-# Introduction
+## Introduction
 
 **[GIT repository](https://github.com/wbuczak/ogn-gateway-web)**
 
@@ -1186,19 +1186,19 @@ OGN gateway with ASTERIX plugin is a good choice for feeding ATC radar consoles 
 
 OGN gateway-web is a standalone java spring boot application which is meant to serve statistics (in JSON format) + generated charts via HTTP.
 
-# Running the gateway-web in docker
+## Running the gateway-web in docker
 
 [Docker image](https://hub.docker.com/r/ogndocker/ogn-gateway-web/) is available in Docker Hub repository. That's the easiest and fastest way of launching this app. You can run it on your machine (or in a cloud!) and you don't need to checkout the code, compile, configure, etc.. anymore.
 
 Of course if you still prefer to do it the "classic" way (i.e. checkout sources, build & run the app…) follow the [this tutorial](/developers/clients/) for ogn-gatway (the build steps are practically the same).
 
-## production system deployment topology
+### production system deployment topology
 
 A stack of containers is defined in a docker cloud. A reverse proxy [ogn-gateway-web-nginx](https://hub.docker.com/r/ogndocker/ogn-gateway-web-nginx) stands between a user and the ogn-gateway-web container. Only the proxy exposes port (http 80). Proxy serves IGC files and runs server-side python cgi scripts (e.g. rendering igc file list pages). All requests for stats (/rest & /charts) are redirected to the ogn-gateway-web container, on port 8080.
 
 ![docker-ogn-gateway-web-deployment-topo.PNG](/images/wiki/dev-java-ogn-gateway-web/docker-ogn-gateway-web-deployment-topo.PNG)
 
-# REST requests
+## REST requests
 
 <http://{HOST}:{PORT}/rest>
 
@@ -1213,7 +1213,7 @@ A stack of containers is defined in a docker cloud. A reverse proxy [ogn-gateway
 | /topalt-all/{date}/{limit} |  | <http://stats.ogn.aero/rest/topalt-all/2018-04-29/30> |
 | /topalt-all/{date} |  | <http://stats.ogn.aero/rest/topalt-all/2018-04-29> |
 
-# CHART requests
+## CHART requests
 
 <http://{HOST}:{PORT}/charts>
 
@@ -1229,26 +1229,26 @@ A stack of containers is defined in a docker cloud. A reverse proxy [ogn-gateway
 | /topalt/{date}/{limit} |  | <http://stats.ogn.aero/charts/topalt/2018-04-29/30> |
 
 
-## ogn-php
+### ogn-php
 
-## Basic OGN PHP client
+### Basic OGN PHP client
 
 There's a very basic OGN PHP client available. It's main use-case is to provide live-tracking and flight log (IGC) downloads on (for example) a club website.
 
 [GIT repository](https://github.com/dbursem/ogn-client-php)
 
-## OGN to SilentWings interface
+### OGN to SilentWings interface
 
 [SWiface-PHP](https://github.com/glidernet/SWiface-PHP) OGN to Silent Wings Studio interface (PHP +Python)
 
 
-## Ogn Gateway - configuration for the ATC
+### Ogn Gateway - configuration for the ATC
 
-# Gateway setup
+## Gateway setup
 
 ![ogn-gateway-with-asterix-plugin.png](/images/wiki/ogn-gateway-java-for-atc/ogn-gateway-with-asterix-plugin.png)
 
-# Narrowing the subscription area
+## Narrowing the subscription area
 
 ![ogn-gateway-for-atc-subscription.png](/images/wiki/ogn-gateway-java-for-atc/ogn-gateway-for-atc-subscription.png)
 
@@ -1261,11 +1261,11 @@ Example:
 ```
 
 
-## ogn-commons
+### ogn-commons
 
-## **[GIT repository](https://github.com/wbuczak/ogn-commons-java)**
+### **[GIT repository](https://github.com/wbuczak/ogn-commons-java)**
 
-#### Beacons interfaces
+##### Beacons interfaces
 
 | class or interface | description | additional info |
 | --- | --- | --- |
@@ -1275,14 +1275,14 @@ Example:
 | [AircraftDescriptor](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftDescriptor.java) | static aircraft descriptive information | when subscribed to aircraft beacons, AircraftDescritor is given in a callback (see: ogn-client's [AircraftBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/AircraftBeaconListener.java) for details) |
 | [AircraftDescriptorProvider](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/descriptor/AircraftDescriptorProvider.java) | interface which all aircraft descriptor providers must implement |  |
 
-#### AircraftType and AddressType
+##### AircraftType and AddressType
 
 | class or interface | description | additional info |
 | --- | --- | --- |
 | [AircraftType](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftType.java) | defines all possible aircraft types handled by the system. The definitions are taken from FLARM spec. |  |
 | [AddressType](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AddressType.java) | defines types of hardware addresses supported by OGN | if type is "OGN", it means a packet originates from a OGN tracker |
 
-#### Aircraft Descriptor providers
+##### Aircraft Descriptor providers
 
 The "core" aircraft beacons do not carry any "descriptive" information about an aircraft, such as e.g. it's registration or competition number. By using descriptor providers you can easily get link these static information to each aircraft beacon received.
 
@@ -1290,7 +1290,7 @@ The "core" aircraft beacons do not carry any "descriptive" information about an 
 | --- | --- | --- |
 | [FileDbDescriptorProvider](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/FileDbDescriptorProvider.java) | This AircraftDescriptorProvider resolves AircraftDescriptors from different file databases, e.g. FlarmNetdepricated or OGN db | for an example of how different types of descriptor providers (ONG, FlarmNet..) are created and used, refer to [OgnDemoAircraftBeaconsClient2](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/demo/OgnDemoAircraftBeaconsClient2.java) |
 
-#### Other classes
+##### Other classes
 
 | class or interface | description | additional info |
 | --- | --- | --- |
@@ -1298,7 +1298,7 @@ The "core" aircraft beacons do not carry any "descriptive" information about an 
 | [FlarmNetDb](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/flarmnet/FlarmNetDb.java) | Handles FlarmNet db. Flarmnet data can be loaded remotely (e.g. directly from flarmnet) or from a local flarmnet db. file and is kept in the internal cache. Every time refresh() is called the cache is updated. This class is thread-safe! | **Depricated**: Please use OgnDb instead |
 | [OgnDb](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/ogn/OgnDb.java) | Handles OGN db. OGN data can be loaded remotely (e.g. directly from ogn server) or from a local db file. file and is kept in the internal cache. Every time refresh() is called the cache is updated. This class is thread-safe! |  |
 
-#### Utility classes
+##### Utility classes
 
 | class or interface | description | additional info |
 | --- | --- | --- |
@@ -1308,7 +1308,7 @@ The "core" aircraft beacons do not carry any "descriptive" information about an 
 | [Version](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/Version.java) | conversion of version strings in X.Y.Z format to numeric representation and vice versa |  |
 
 
-## Ogndemoaircraftbeaconsclient Output
+### Ogndemoaircraftbeaconsclient Output
 
 ```
 {
@@ -1359,7 +1359,7 @@ The "core" aircraft beacons do not carry any "descriptive" information about an 
 ```
 
 
-## Ogndemoaircraftbeaconsclient2 Output
+### Ogndemoaircraftbeaconsclient2 Output
 
 ```
 *********************************************

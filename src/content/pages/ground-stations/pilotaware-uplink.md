@@ -13,7 +13,7 @@ breadcrumb:
     href: "/ground-stations/pilotaware-uplink/"
 ---
 
-# PilotAware Uplink
+## PilotAware Uplink
 
 A method to broadcast OGN station traffic on the PilotAware open protocol so that PilotAware equipped aircraft within range of the station see FLARM/OGN-Tracker equipped aircraft on their moving map and collision avoidance systems. This being achieved with no change at all to equipment in either aircraft.
 
@@ -23,7 +23,7 @@ Pilotaware also have an active forum on the subject and detailed new build instr
 
 [Heat Map of PilotAware uplinks](http://ognrange.onglide.com/?#PW%,max,all,52.6548_-1.430113,8,#00990000:#009900ff,)
 
-## Transmitter
+### Transmitter
 
 ---
 
@@ -33,7 +33,7 @@ This approach offers a number of substantial advantages, not only is it physical
 
 The RPi case needs to be modified to allow the antenna connection to protrude. On cases with a flat end piece this is a simple drilling or cutting job but on others it may compromise the structural integrity of the case or be totally impossible.
 
-## Antenna
+### Antenna
 
 ---
 
@@ -47,7 +47,7 @@ The antenna needs to be connected to the receiver with a length of coax terminat
 
 Do the best you can when siting this antenna as the PilotAware communication link is usually the limiting factor of the system. This tends to be due to antenna siting issues in the aircraft, with many having adequate range forward of the aircraft but little rearward or even to the sides. Aircraft equipped with external PilotAware antennas usually have excellent performance but they are a minority.
 
-## Software
+### Software
 
 ---
 
@@ -57,7 +57,7 @@ The software requires no configuration, it reads the existing OGN station conf f
 
 Once installed the PilotAware console is available on telnet localhost 50002 and an additional html page on port 8082.
 
-### Software Installation
+#### Software Installation
 
 (The easiest way of doing this is to copy each command from here and paste it into your SSH window)
 

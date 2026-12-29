@@ -367,7 +367,7 @@ code {
 .prose img.receiver-status {
   display: inline-block;
   margin: 0;
-  height: 24px;
+  height: 40px;
   width: auto;
   max-width: none;
   max-height: none;
@@ -522,9 +522,88 @@ code {
 }
 
 .receiver-hit-list img.receiver-status {
-  height: 24px;
+  height: 40px;
   width: auto;
   max-width: none;
+}
+
+.status-legend {
+  list-style: none;
+  margin: 0.8rem 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.status-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.status-swatch {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgb(3 4 5 / 0.25);
+  flex: 0 0 auto;
+}
+
+.status-green { background: #2e9d4f; }
+.status-yellow { background: #e0b000; }
+.status-red { background: #d23b3b; }
+
+.page-toc {
+  margin: 1rem 0 1.4rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.page-toc-title {
+  margin: 0 0 0.45rem;
+  font-weight: 700;
+}
+
+.page-toc ol {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.page-toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.diagram {
+  margin: 0.8rem 0 1.1rem;
+}
+
+.diagram a {
+  display: block;
+  overflow-x: auto;
+}
+
+.diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+}
+
+.diagram figcaption {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 760px) {
+  .diagram img {
+    width: 720px;
+    max-width: none;
+  }
 }
 
 .note {
@@ -857,7 +936,7 @@ code {
   }
 
   .prose td img.receiver-status {
-    height: 24px;
+    height: 40px;
   }
 }
 

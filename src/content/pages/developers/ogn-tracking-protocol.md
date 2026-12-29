@@ -13,7 +13,7 @@ breadcrumb:
     href: "/developers/ogn-tracking-protocol/"
 ---
 
-# OGN Tracking Protocol
+## OGN Tracking Protocol
 
 This page describes the OGN Tracking Protocol used by OGN-compatible trackers. It is intended to become a technical specification, not only an implementation note.
 
@@ -25,13 +25,13 @@ For bit-exact reference, see the current firmware sources:
 - [github.com/pjalocha/nrf52-ogn-tracker](https://github.com/pjalocha/nrf52-ogn-tracker)
 - [github.com/pjalocha/cubecell-ogn-tracker](https://github.com/pjalocha/cubecell-ogn-tracker)
 
-# Scope
+## Scope
 
 OGNTP is a radio protocol for aircraft tracking and electronic conspicuity. A tracker transmits position, status and optional information packets. OGN ground receivers receive and decode those packets, then forward valid reports into the OGN network.
 
 OGNTP is not FLARM. It uses a different packet format and radio framing. Interoperability is provided mainly through OGN SDR receivers and multi-protocol tracker firmware, which can receive or transmit several systems where supported by hardware, software and local radio rules.
 
-# Physical layer
+## Physical layer
 
 The classic OGNTP v1 radio signal uses:
 
@@ -48,7 +48,7 @@ The classic OGNTP v1 radio signal uses:
 
 Regional frequency plans are handled by receiver and tracker firmware. In Europe and Africa, OGNTP commonly uses 868.2 MHz and 868.4 MHz. Other regions use different ISM bands and channel plans. Implementations must comply with local radio regulations for frequency, duty cycle and output power.
 
-# Preamble and sync
+## Preamble and sync
 
 The RF chip normally sends a preamble before the sync word. The preamble is used by the receiver for bit and byte synchronization. Preamble details can differ between RF chips, so implementations must be tested for interoperability.
 
@@ -62,7 +62,7 @@ This sync is followed by the 26-byte OGNTP packet.
 
 The packet structures in the firmware are defined in little-endian CPU order. Common RF chips such as nRF905, CC1101, SPIRIT1 and RFM69 reverse the bit order within each byte before transmission, so the on-air bit order can differ from the C structure view. Implementers should compare against the reference byte stream produced by the firmware.
 
-# OGN1 packet overview
+## OGN1 packet overview
 
 An OGN1 transmitted packet contains 26 bytes after the sync word:
 
@@ -84,7 +84,7 @@ Data[3]
 
 Each 32-bit word is serialized least-significant byte first by the reference implementation.
 
-# Header format
+## Header format
 
 The OGN1 header is a 32-bit word.
 
@@ -102,7 +102,7 @@ The address parity bit is calculated so that the number of 1 bits in header bits
 
 If Encrypted is set, the 16-byte data field is not a normal public OGN position/status payload. Receivers that do not know the private format or key should not attempt to decode it as a standard packet.
 
-# Position packet data format
+## Position packet data format
 
 When NonPos = 0 and Encrypted = 0, the 128-bit data field is interpreted as a position packet.
 
@@ -128,7 +128,7 @@ Bit numbering below is per 32-bit data word, with bit 0 the least significant bi
 
 The barometric altitude difference is a signed 9-bit value split across BaroMSB and BaroAltDiff. If both parts are zero, barometric altitude is considered absent by current firmware.
 
-## Variable-resolution fields
+### Variable-resolution fields
 
 Several numeric fields use variable-resolution coding. This preserves fine resolution for small values while extending the range for larger values.
 
@@ -150,7 +150,7 @@ Approximate decoded ranges are:
 | TurnRate | 8 | 0.1 deg/s | -47.2 .. +47.2 deg/s |
 | ClimbRate | 9 | 0.1 m/s | -95.2 .. +95.2 m/s |
 
-# Non-position packets
+## Non-position packets
 
 When NonPos = 1, the data field carries another report type rather than the normal position structure.
 
@@ -164,7 +164,7 @@ Current firmware uses non-position packets for:
 
 This section is not yet a complete bit-level specification. The status, info and wind packet layouts should be expanded from the current OGN1\_Packet source before this page is treated as complete.
 
-# Whitening and encryption
+## Whitening and encryption
 
 For normal public packets, the 16-byte data field is whitened before FEC is calculated. The header is not whitened.
 
@@ -179,7 +179,7 @@ Receivers reverse this operation after receiving and correcting the packet. Whit
 
 If Encrypted is set, the data field is custom/encrypted and normal public decoding does not apply.
 
-# Forward error correction
+## Forward error correction
 
 OGN1 uses LDPC forward error correction. The 20-byte header+data field is 160 bits. The transmitter appends 48 parity bits, giving a 208-bit packet:
 
@@ -189,7 +189,7 @@ OGN1 uses LDPC forward error correction. The 20-byte header+data field is 160 bi
 
 The parity field is calculated by the firmware LDPC\_Encode() function over the 20-byte packet after whitening. Receivers use the corresponding LDPC check/correction logic and may use soft-bit information from the demodulator.
 
-# Packet relay
+## Packet relay
 
 OGNTP allows trackers to relay packets from other trackers. The purpose is to improve reception of low-flying or ground aircraft by allowing higher aircraft to retransmit their packets.
 
@@ -200,7 +200,7 @@ The Relay header field counts how many times a packet has been relayed:
 
 A relay implementation must avoid unlimited retransmission. When changing the relay count, the transmitter must regenerate FEC because the header is part of the protected packet.
 
-# Reference encoding sequence
+## Reference encoding sequence
 
 A transmitter should follow this sequence for a normal position packet:
 
@@ -220,7 +220,7 @@ Header: Data [FEC] => 0B123456: E9B75B48 4D917BCF D63A3178 0700C5B9 [2F0E3A3B 39
 Bytes: 56 34 12 0B 48 5B B7 E9 CF 7B 91 4D 78 31 3A D6 B9 C5 00 07 3B 3A 0E 2F A1 39
 ```
 
-# Implementations
+## Implementations
 
 Current and historical OGN tracker implementations include:
 
@@ -234,7 +234,7 @@ Current and historical OGN tracker implementations include:
 
 See also: [OGN Tracker](/pilots/trackers/) and [flashable tracker modules](/pilots/trackers/modules/).
 
-# Open items
+## Open items
 
 This page still needs:
 

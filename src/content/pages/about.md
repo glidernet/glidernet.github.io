@@ -29,7 +29,12 @@ OGN has three tiers.
 
 Pilots can choose how an aircraft appears by registering it in the [Device Database](https://ddb.glidernet.org). Applications that show OGN traffic must follow the [data usage rules](/ogn-data-usage/).
 
-![OGN topology](/images/wiki/about/ogn-topology.png)
+<figure class="diagram">
+  <a href="/images/wiki/about/ogn-topology.png">
+    <img src="/images/wiki/about/ogn-topology.png" width="786" height="576" alt="OGN topology" />
+  </a>
+  <figcaption>Open the diagram to read it at full size. On a narrow screen, scroll the diagram sideways.</figcaption>
+</figure>
 
 ## About and project pages
 

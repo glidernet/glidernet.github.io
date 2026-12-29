@@ -27,7 +27,7 @@ The design proposed here should be taken with flexibility and by no mean it shou
 
 The box, the battery, the antenna, the charging circuit, etc. are all elements which can be replaced by whatever is locally available. Most likely other CPU's from the STM32 family are able to run the software and steer the hardware.
 
-# List of core elements
+## List of core elements
 
 The core elements required to construct DYI OGN tracker are:
 
@@ -71,7 +71,7 @@ I recommend getting both the ST-Link programmer and the USB-UART. Especially if 
 *Center: remaining elements: plastic box, battery with its holder, SMA socket, antenna, power switch, etc.*  
 *Right: old recycled laptop battery (in this example 9-cell, taken from an old Thinkpad T42)*
 
-# Assembly instruction
+## Assembly instruction
 
 **Word of caution**: keep in mind that this is mostly 3.3V electronics and some elements may not tolerate 5V.  
 In particular the RF module is specified for max. 3.6V thus be careful not to accidentally connect 5V from the USB-UART, logic analyzer or 4V from the battery. The RF module is supplied through the STM32 board low-drop voltage regulator. Only apply 4 or 5V to the 5V input on the STM32 board.
@@ -172,7 +172,7 @@ The pins of the STM32 CPU board are listed on to of the *main.cpp* file - please
 
 Connect the pigtail of the SMA connector to the GND (screen) and ANT (center conductor) of the RF module.
 
-# Software for DIY tracker
+## Software for DIY tracker
 
 Once hardware is created, you will need to install OGN DYI tracker firmware on it.
 
@@ -189,7 +189,7 @@ If you have trouble compiling, here are the .bin or .hex files to download to th
 | RFM69W | diy-tracker\_W.bin | diy-tracker\_W.hex | +13dB tx power |
 | RFM69HW | diy-tracker\_HW.bin | diy-tracker\_HW.hex | +14dB tx power |
 
-## Beta release of a major rewrite
+### Beta release of a major rewrite
 
 New features:
 
@@ -209,15 +209,15 @@ git clone <https://github.com/glidernet/diy-tracker>
 
 then enter the **diy-tracker** directory, check options in the makefile and type **make**.
 
-# Additional modules
+## Additional modules
 
-## Bluetooth module
+### Bluetooth module
 
 ![HC-06.jpg](/images/wiki/stm32-ogn-tracker/HC-06.jpg)
 
 HC-06 bluetooth module (costs $3-4) can be easily connected to the tracker console (STM32 UART1) serial port for wireless access. No change in the code, just configure the Bluetooth module with few simple AT commands !
 
-### Configuration
+#### Configuration
 
 You need to make sure at least for the serial bit rate the device is preset for. You can check it by connecting the bluetooth module to a USB-UART port and typing "AT" on the terminal: simplest one is the PuTTY for Windows or minicom for Linux. If you see the module response "OK" - you are at the right speed, if not you need to find the right speed by trial and error. Try first 9600 and 115200.
 
@@ -235,7 +235,7 @@ Other useful configuration commands are:
 | AT+PINxxxx | set pin: for pairing with this device |
 | AT+NAMExxx | set name to xxx: for identifying this device |
 
-### Connections
+#### Connections
 
 | STM32 pin | HC-06 pin | function |
 | --- | --- | --- |
@@ -244,25 +244,25 @@ Other useful configuration commands are:
 | G | GND | common ground |
 | 3.3 | VCC | power supply 3.3V |
 
-### Usage
+#### Usage
 
 Connect to the bluetooth module from your smartphone, tablet or laptop. Default pin is 1234, but can be easily changed by an AT+PINxxxx command. Treat the device as a virtual serial port or like bluetooth GPS (as it already sends the NMEA sentences from the GPS).
 
-### Issues
+#### Issues
 
 This particular Bluetooth module takes 8 mA when connected to your smartphone but can take as much as 30mA when not connected. It is thus advised no to connect it unless it is really being used. You can either phisically disconnect this module or make a slide switch that disconnects the power when you don't actually want or need to use the bluetooth connection.
 
-### More info
+#### More info
 
 Details on the configuration can be found [here](http://wiki.mikrokopter.de/en/HC-06), [here](http://mcuoneclipse.com/2013/06/19/using-the-hc-06-bluetooth-module/) and [here](http://embeddedprogrammer.blogspot.ch/2012/06/ubuntu-hacking-hc-06-bluetooth-module.html)
 
-## (Micro)SD card slot
+### (Micro)SD card slot
 
 ![microSD.jpg](/images/wiki/stm32-ogn-tracker/microSD.jpg)
 
 yes, you can connect an microSD card to the STM32, using the SPI interface. This has been done, and more details is to come soon. Software exists already to read and write files on the FAT16/32 file system. I used a 2GB microSD, microSDHC should work but has not been tried yet.
 
-### Connections
+#### Connections
 
 | STM32 pin | SD adapter pin | function |
 | --- | --- | --- |
@@ -273,13 +273,13 @@ yes, you can connect an microSD card to the STM32, using the SPI interface. This
 | G | GND | common ground |
 | 3.3 | VCC | power supply 3.3V |
 
-## BMP180 pressure sensor
+### BMP180 pressure sensor
 
 ![BMP180.jpg](/images/wiki/stm32-ogn-tracker/BMP180.jpg)
 
 is done and reading pressure and temperature works.
 
-### Connections
+#### Connections
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -289,34 +289,34 @@ is done and reading pressure and temperature works.
 | G | GND | common ground |  |
 | 3.3 | VCC | power supply 3.3V |  |
 
-## Potentiometer
+### Potentiometer
 
 initially it was meant to control the buzzer volume, but as its position can be read by the CPU, it could be used for any software-controlled function, like setup, mode switching, etc.  
 At same time it integrates the power switch, thus no extra space is needed in the box.
 
 ![Tracker-with-knob.jpg](/images/wiki/stm32-ogn-tracker/Tracker-with-knob.jpg)
 
-### Connection:
+#### Connection:
 
 The potentiometer is connected to the ADC channel #8, thus PB0.
 
-### Usage
+#### Usage
 
 at this moment software reads the potentiometer position and produces 4-bit position code, thus it functions as 16-level positional encoder. Histeresis is applied to avoid spurious data and short beep is made with a rising pitch every time the encoder output changes to let the operator get the feel as it turns the knob.
 
-## Schematics with the above additional parts
+### Schematics with the above additional parts
 
 ![DIY-Tracker-schematics.png](/images/wiki/stm32-ogn-tracker/DIY-Tracker-schematics.png) ![DIY-Tracker-PCB.png](/images/wiki/stm32-ogn-tracker/DIY-Tracker-PCB.png)  
 ![DIY-Tracker-PCB-front.jpg](/images/wiki/stm32-ogn-tracker/DIY-Tracker-PCB-front.jpg) ![DIY-Tracker-PCB-back1.jpg](/images/wiki/stm32-ogn-tracker/DIY-Tracker-PCB-back1.jpg) ![DIY-Tracker-PCB-back2.jpg](/images/wiki/stm32-ogn-tracker/DIY-Tracker-PCB-back2.jpg)  
 and a very simple PCB which helps to assemble all the parts.
 
-# Room to expand
+## Room to expand
 
-## additional hardware on board
+### additional hardware on board
 
 The DIY is not closed in the sense it can be expanded with more hardware. Pressure and inertial sensors are one of the natural choices. There is no software for it but it can all be done by the community. One particular item is combined pressure, accelerometer, gyroscope and magnetic compass, can be bought on [aliexpress](http://www.aliexpress.com/snapshot/6537124437.html?orderId=66218432585192). What if we make a barometric vario compensated and expanded with inertial sensors ? We all know that thermals can be sensed by our "bottom", right ? What if we make an instrument for exactly this purpose ?
 
-## additional features
+### additional features
 
 - simplified configuration
 

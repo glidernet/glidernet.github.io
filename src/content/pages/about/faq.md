@@ -13,9 +13,9 @@ breadcrumb:
     href: "/about/faq/"
 ---
 
-# General operation
+## General operation
 
-## What does an OGN receiver do?
+### What does an OGN receiver do?
 
 An OGN receiver listens to radio beacons from aircraft and electronic conspicuity devices, decodes them in software and forwards valid position reports to the OGN network.
 
@@ -35,7 +35,7 @@ Systems being received include:
 
 The exact frequencies depend on the region and the selected band plan.
 
-## How does the receiver select the regional frequency plan?
+### How does the receiver select the regional frequency plan?
 
 rtlsdr-ogn selects the appropriate ISM and GSM band plans from the GPS coordinates in the receiver configuration file.
 
@@ -49,13 +49,13 @@ http://receiver-address:8080
 
 It is also visible in the file name of downloaded spectrum or spectrogram files.
 
-## Is OGN limited to one protocol?
+### Is OGN limited to one protocol?
 
 No. OGN started in the gliding community and FLARM reception was one of the first important use cases, but the receiver software and network have expanded to support several electronic conspicuity and tracking systems.
 
 The practical result depends on radio coverage, local frequency regulations, receiver hardware, CPU performance and configured software support.
 
-## I want my aircraft to become visible on OGN. What should I do?
+### I want my aircraft to become visible on OGN. What should I do?
 
 The usual solution is to install or carry an OGN-compatible tracker. An OGN tracker transmits your aircraft position so that nearby OGN ground receivers can receive it and forward it to the OGN network.
 
@@ -65,7 +65,7 @@ You can also use a ready-made commercial or community-built tracker where availa
 
 An OGN tracker makes the aircraft visible where there is compatible radio coverage. It is an electronic conspicuity and tracking aid, not a replacement for certified avionics or required collision-avoidance equipment.
 
-## What are the benefits of being electronically visible?
+### What are the benefits of being electronically visible?
 
 Electronic visibility helps other people and systems know where you are. For OGN this means that your aircraft can be received by ground stations, shown on tracking maps, included in club or competition monitoring and recorded for later flight analysis.
 
@@ -79,9 +79,9 @@ For example, if you fly a paraglider or hang glider, being electronically visibl
 
 Stratux is an important open-source, low-cost cockpit receiver project, especially for ADS-B and related traffic display use. SafeSky is an app-based conspicuity service: a smartphone or tablet can share its position through the mobile network and display traffic from SafeSky and connected/integrated sources where coverage and connectivity allow.
 
-# Hardware
+## Hardware
 
-## What computer should I use?
+### What computer should I use?
 
 A Raspberry Pi 3 or Raspberry Pi 4 is the common recommendation and is easy to obtain. 512 MB of RAM is normally enough.
 
@@ -89,7 +89,7 @@ A Raspberry Pi 1 or Raspberry Pi Zero can still work for simpler reception, but 
 
 In principle, any Linux computer can work if it has enough CPU power, USB support and SDR support. Other SBCs such as Orange Pi or Odroid boards can work. Intel or AMD Linux mini-PCs and thin clients can also be used.
 
-## What SDR receiver should I use?
+### What SDR receiver should I use?
 
 An RTL-SDR compatible USB receiver is the easiest and cheapest option.
 
@@ -97,13 +97,13 @@ For RTL-SDR USB sticks, receivers with an R820T or R820T2 tuner are recommended.
 
 In principle, hardware supported by SoapySDR can also be used, but RTL-SDR remains the most common setup.
 
-## Which RTL-SDR dongles are recommended?
+### Which RTL-SDR dongles are recommended?
 
 The RTL-SDR.com "silver" sticks are commonly recommended. They include a stable oscillator and programmable bias-T, which can power a mast-mounted LNA such as the Uputronics filtered LNA.
 
 Other good TCXO-based RTL-SDR receivers can also work well.
 
-## Can I put the RTL-SDR dongle on a USB extension cable?
+### Can I put the RTL-SDR dongle on a USB extension cable?
 
 Yes, this can work and may reduce antenna feeder loss by putting the SDR closer to the antenna.
 
@@ -111,7 +111,7 @@ USB extension lengths such as 2 x 10 m or even 2 x 20 m have been used, but th
 
 Use a screened, good quality USB cable. A thicker cable is usually better because it reduces voltage drop. The power supply should provide a solid 5 V; in some cases 5.2 V can help compensate for cable voltage drop.
 
-## What antenna should I use?
+### What antenna should I use?
 
 A vertical collinear antenna for the local ISM band is recommended. In Europe this usually means 868 MHz. In North America the antenna should cover 902-928 MHz.
 
@@ -119,25 +119,25 @@ A gain of about 5-9 dBi is a typical target. Avoid antennas with downtilt; choos
 
 Be careful with advertised antenna gain. It is often overstated. For example, an 8 dBi antenna that is only 50 cm long at 868 MHz is physically unrealistic. Judge antennas partly by their physical length and construction, not only by the advertised gain.
 
-## What does dBi mean?
+### What does dBi mean?
 
 dBi means gain in dB relative to an ideal isotropic antenna.
 
 If an antenna gain is stated only in "dB", without a reference, the number is incomplete. dB is always a relative measure, so you need to know what it is relative to.
 
-## What coaxial cable should I use?
+### What coaxial cable should I use?
 
 Use low-loss coaxial cable. H155 is acceptable for shorter runs, with about 0.25 dB/m loss around 900 MHz. For longer runs, use lower-loss cable such as H2000 Flex, around 0.15 dB/m at 900 MHz.
 
 If a good LNA is mounted directly at the antenna, the coax loss after the LNA is much less critical. For example, a receiver can work well with a Uputronics LNA at the antenna followed by 35 m of H155 cable.
 
-## Do I need an RF filter?
+### Do I need an RF filter?
 
 Use a filter, or a filtered LNA, when strong nearby transmitters overload the RTL-SDR receiver or create intermodulation.
 
 This is more likely near mobile phone base stations, radio/TV towers or other strong RF sources.
 
-## Do I need an LNA?
+### Do I need an LNA?
 
 An LNA can improve sensitivity, especially when it is mounted close to the antenna.
 
@@ -145,7 +145,7 @@ The best configuration is often a low-noise, high-dynamic-range LNA followed by 
 
 The Uputronics filtered LNA has worked well on several OGN sites and is commonly recommended.
 
-## What are intermodulation problems?
+### What are intermodulation problems?
 
 Intermodulation happens when strong RF signals overload the receiver frontend and create unwanted signals or raise the apparent noise floor.
 
@@ -155,7 +155,7 @@ If the site is close to a mobile phone base station or radio/TV tower, the cheap
 
 To diagnose this, check the noise level reported by the receiver and inspect the spectrograms. To fix it, add filtering at the antenna or use a filtered LNA.
 
-## Can an OGN receiver coexist with an ADS-B receiver?
+### Can an OGN receiver coexist with an ADS-B receiver?
 
 Yes. An OGN receiver can run on the same Raspberry Pi or Linux computer as an ADS-B receiver, for example one feeding the FR24 network.
 
@@ -165,9 +165,9 @@ It is possible to share one antenna, but this requires additional RF hardware su
 
 You may need a stronger power supply for the second SDR and enough CPU capacity for both receivers.
 
-# Configuration
+## Configuration
 
-## Where is the OGN receiver configuration?
+### Where is the OGN receiver configuration?
 
 On service-based installations, the service configuration is normally:
 
@@ -187,7 +187,7 @@ Some prebuilt images generate the runtime receiver configuration at startup. For
 
 You can verify that changes took effect on the HTTP status pages, normally ports 8080 and 8081. These pages list most active configuration values.
 
-## What receiver name should I use?
+### What receiver name should I use?
 
 Use a name up to 9 characters where possible. Avoid special characters. A dash may work, but simple letters and numbers are safest.
 
@@ -195,11 +195,11 @@ For airfields, use an international code such as EPKA when appropriate. For othe
 
 See also: [receiver naming convention](/ground-stations/naming/).
 
-## What position and altitude should I configure?
+### What position and altitude should I configure?
 
 Configure the real receiver antenna position and altitude as accurately as practical. The receiver coordinates are used for network display, coverage analysis and automatic regional band-plan selection.
 
-## Do I need to set frequency correction?
+### Do I need to set frequency correction?
 
 It depends on the SDR dongle.
 
@@ -207,7 +207,7 @@ Older or very cheap RTL-SDR dongles can have crystal errors up to about 100 ppm.
 
 Modern dongles with a TCXO, such as the RTL-SDR.com silver stick and many newer RTL-SDR models, normally have an error below about 1-2 ppm. In that case you can usually use zero correction.
 
-## How should I configure receiver gain?
+### How should I configure receiver gain?
 
 The fixed receiver gain is configured as RF.OGN.Gain in the receiver configuration file.
 
@@ -215,7 +215,7 @@ Starting from RTLSDR-OGN version 0.3.2, automatic gain control is also available
 
 Use fixed gain when you want a simple known setting. Use automatic gain control when the local RF environment changes or when you want the receiver to adapt within defined noise limits.
 
-## What syntax does the configuration file use?
+### What syntax does the configuration file use?
 
 The receiver configuration uses the libconfig format. Settings are organized into nested groups, for example:
 
@@ -233,9 +233,9 @@ RF:
 
 For the general format and syntax rules, see the libconfig manual: [libconfig configuration file grammar](https://hyperrealm.github.io/libconfig/libconfig_manual.html).
 
-# Software operation
+## Software operation
 
-## Which processes run the receiver?
+### Which processes run the receiver?
 
 The receiver consists of two tasks running in parallel as separate processes: **ogn-rf** and **ogn-decode**.
 
@@ -243,13 +243,13 @@ The receiver consists of two tasks running in parallel as separate processes: **
 
 **ogn-decode** processes the spectra produced by **ogn-rf**, detects packets, demodulates and decodes them, then sends aircraft positions to the APRS server.
 
-## What is /etc/rtlsdr-ogn.conf?
+### What is /etc/rtlsdr-ogn.conf?
 
 /etc/rtlsdr-ogn.conf configures the process wrapper used by the service. It tells the system where the binaries are, where they run, which receiver configuration file to use and which control ports are used to monitor the tasks.
 
-# Monitoring and troubleshooting
+## Monitoring and troubleshooting
 
-## How can I monitor my OGN receiver?
+### How can I monitor my OGN receiver?
 
 Check that both tasks are running:
 
@@ -282,13 +282,13 @@ lynx localhost:8081
 
 Check basic parameters, statistics, traffic counters and spectrograms.
 
-## How can I check if my receiver works as expected?
+### How can I check if my receiver works as expected?
 
 Check the noise level and traffic on the HTTP status page, normally port 8081.
 
 If traffic is being received, check the sensitivity indication and the distance to received aircraft. Do not judge performance from a very short observation period, especially when local traffic is low.
 
-## How can I check if the RTL-SDR receiver works?
+### How can I check if the RTL-SDR receiver works?
 
 Check the output of **ogn-rf** on port 50000. Problems with the RTL-SDR device are usually reported there.
 
@@ -298,7 +298,7 @@ Also check:
 - spectrograms: look for typical ISM band signals,
 - dmesg: check for USB or RTL-SDR errors after connecting the dongle.
 
-## How can I judge receiver sensitivity?
+### How can I judge receiver sensitivity?
 
 Check the traffic and distances to received aircraft on the 8081 HTTP page.
 
@@ -306,7 +306,7 @@ Also check the sensitivity measure expressed as SNR at 10 km distance. A good r
 
 This measure is heuristic. It can be inaccurate when traffic is low, aircraft geometry is poor or the observation period is short. Do not jump to conclusions too soon.
 
-## What is the measured sensitivity of an OGN receiver using an RTL-SDR dongle?
+### What is the measured sensitivity of an OGN receiver using an RTL-SDR dongle?
 
 Laboratory measurements were made with a signal generator, attenuator and an OGN receiver based on an RTL-SDR USB dongle. A constant 25 Hz packet stream was transmitted while the input signal level was reduced, and the receiver recorded packet error rate, SNR and the number of corrected bits.
 
@@ -320,7 +320,7 @@ For details, see the second part of:
 
 - Bit error correction and receiver sensitivity measurements (PDF)
 
-## What are spectrograms?
+### What are spectrograms?
 
 A spectrogram shows one reception timeslot, about 850 ms long.
 
@@ -330,7 +330,7 @@ The horizontal axis is frequency. Lower frequencies are on the left, higher freq
 
 The image width corresponds to the selected RF bandwidth, usually 1 MHz or 2 MHz.
 
-## What is the spectrogram pixel scale?
+### What is the spectrogram pixel scale?
 
 At 1 MHz sample rate, spectrogram files are typically 2048 x 831 pixels and 512 x 3321 pixels.
 
@@ -346,7 +346,7 @@ The height represents time. In the 831-pixel-high spectrogram, one vertical pixe
 
 On port 8080, spectrogram pixels are about 1.95 kHz x 0.25 ms. On port 8081, they are about 0.49 kHz x 1.0 ms.
 
-## How do signals look on spectrograms?
+### How do signals look on spectrograms?
 
 A centered vertical line corresponds to a carrier at the selected center frequency, for example 868.8 MHz depending on the band plan.
 
@@ -356,23 +356,23 @@ An OGN packet is about 5 ms long, so it takes about 20 vertical pixels on the 8
 
 You can use the spectrogram to estimate how long a signal lasts from its vertical size and how wide it is in frequency from its horizontal size.
 
-# Installation
+## Installation
 
-## Where are the installation instructions?
+### Where are the installation instructions?
 
 See the manual installation guide: [manual installation guide](/ground-stations/installation/manual/).
 
-# Open questions
+## Open questions
 
 If you have a question which is not on the list, put it here and it should be answered at some point.
 
 Remember this is a Wiki: anybody from the OGN group can edit this page.
 
-## OGN Receiver Frequently Asked Questions
+### OGN Receiver Frequently Asked Questions
 
-# General operation
+## General operation
 
-## What does an OGN receiver do?
+### What does an OGN receiver do?
 
 An OGN receiver listens to radio beacons from aircraft and electronic conspicuity devices, decodes them in software and forwards valid position reports to the OGN network.
 
@@ -392,7 +392,7 @@ Systems being received include:
 
 The exact frequencies depend on the region and the selected band plan.
 
-## How does the receiver select the regional frequency plan?
+### How does the receiver select the regional frequency plan?
 
 rtlsdr-ogn selects the appropriate ISM and GSM band plans from the GPS coordinates in the receiver configuration file.
 
@@ -406,15 +406,15 @@ http://receiver-address:8080
 
 It is also visible in the file name of downloaded spectrum or spectrogram files.
 
-## Is OGN limited to one protocol?
+### Is OGN limited to one protocol?
 
 No. OGN started in the gliding community and FLARM reception was one of the first important use cases, but the receiver software and network have expanded to support several electronic conspicuity and tracking systems.
 
 The practical result depends on radio coverage, local frequency regulations, receiver hardware, CPU performance and configured software support.
 
-# Hardware
+## Hardware
 
-## What computer should I use?
+### What computer should I use?
 
 A Raspberry Pi 3 or Raspberry Pi 4 is the common recommendation and is easy to obtain. 512 MB of RAM is normally enough.
 
@@ -422,7 +422,7 @@ A Raspberry Pi 1 or Raspberry Pi Zero can still work for simpler reception, but 
 
 In principle, any Linux computer can work if it has enough CPU power, USB support and SDR support. Other SBCs such as Orange Pi or Odroid boards can work. Intel or AMD Linux mini-PCs and thin clients can also be used.
 
-## What SDR receiver should I use?
+### What SDR receiver should I use?
 
 An RTL-SDR compatible USB receiver is the easiest and cheapest option.
 
@@ -430,13 +430,13 @@ For RTL-SDR USB sticks, receivers with an R820T or R820T2 tuner are recommended.
 
 In principle, hardware supported by SoapySDR can also be used, but RTL-SDR remains the most common setup.
 
-## Which RTL-SDR dongles are recommended?
+### Which RTL-SDR dongles are recommended?
 
 The RTL-SDR.com "silver" sticks are commonly recommended. They include a stable oscillator and programmable bias-T, which can power a mast-mounted LNA such as the Uputronics filtered LNA.
 
 Other good TCXO-based RTL-SDR receivers can also work well.
 
-## Can I put the RTL-SDR dongle on a USB extension cable?
+### Can I put the RTL-SDR dongle on a USB extension cable?
 
 Yes, this can work and may reduce antenna feeder loss by putting the SDR closer to the antenna.
 
@@ -444,7 +444,7 @@ USB extension lengths such as 2 x 10 m or even 2 x 20 m have been used, but th
 
 Use a screened, good quality USB cable. A thicker cable is usually better because it reduces voltage drop. The power supply should provide a solid 5 V; in some cases 5.2 V can help compensate for cable voltage drop.
 
-## What antenna should I use?
+### What antenna should I use?
 
 A vertical collinear antenna for the local ISM band is recommended. In Europe this usually means 868 MHz. In North America the antenna should cover 902-928 MHz.
 
@@ -452,25 +452,25 @@ A gain of about 5-9 dBi is a typical target. Avoid antennas with downtilt; choos
 
 Be careful with advertised antenna gain. It is often overstated. For example, an 8 dBi antenna that is only 50 cm long at 868 MHz is physically unrealistic. Judge antennas partly by their physical length and construction, not only by the advertised gain.
 
-## What does dBi mean?
+### What does dBi mean?
 
 dBi means gain in dB relative to an ideal isotropic antenna.
 
 If an antenna gain is stated only in "dB", without a reference, the number is incomplete. dB is always a relative measure, so you need to know what it is relative to.
 
-## What coaxial cable should I use?
+### What coaxial cable should I use?
 
 Use low-loss coaxial cable. H155 is acceptable for shorter runs, with about 0.25 dB/m loss around 900 MHz. For longer runs, use lower-loss cable such as H2000 Flex, around 0.15 dB/m at 900 MHz.
 
 If a good LNA is mounted directly at the antenna, the coax loss after the LNA is much less critical. For example, a receiver can work well with a Uputronics LNA at the antenna followed by 35 m of H155 cable.
 
-## Do I need an RF filter?
+### Do I need an RF filter?
 
 Use a filter, or a filtered LNA, when strong nearby transmitters overload the RTL-SDR receiver or create intermodulation.
 
 This is more likely near mobile phone base stations, radio/TV towers or other strong RF sources.
 
-## Do I need an LNA?
+### Do I need an LNA?
 
 An LNA can improve sensitivity, especially when it is mounted close to the antenna.
 
@@ -478,7 +478,7 @@ The best configuration is often a low-noise, high-dynamic-range LNA followed by 
 
 The Uputronics filtered LNA has worked well on several OGN sites and is commonly recommended.
 
-## What are intermodulation problems?
+### What are intermodulation problems?
 
 Intermodulation happens when strong RF signals overload the receiver frontend and create unwanted signals or raise the apparent noise floor.
 
@@ -488,7 +488,7 @@ If the site is close to a mobile phone base station or radio/TV tower, the cheap
 
 To diagnose this, check the noise level reported by the receiver and inspect the spectrograms. To fix it, add filtering at the antenna or use a filtered LNA.
 
-## Can an OGN receiver coexist with an ADS-B receiver?
+### Can an OGN receiver coexist with an ADS-B receiver?
 
 Yes. An OGN receiver can run on the same Raspberry Pi or Linux computer as an ADS-B receiver, for example one feeding the FR24 network.
 
@@ -498,9 +498,9 @@ It is possible to share one antenna, but this requires additional RF hardware su
 
 You may need a stronger power supply for the second SDR and enough CPU capacity for both receivers.
 
-# Configuration
+## Configuration
 
-## Where is the OGN receiver configuration?
+### Where is the OGN receiver configuration?
 
 On service-based installations, the service configuration is normally:
 
@@ -520,7 +520,7 @@ Some prebuilt images generate the runtime receiver configuration at startup. For
 
 You can verify that changes took effect on the HTTP status pages, normally ports 8080 and 8081. These pages list most active configuration values.
 
-## What receiver name should I use?
+### What receiver name should I use?
 
 Use a name up to 9 characters where possible. Avoid special characters. A dash may work, but simple letters and numbers are safest.
 
@@ -528,11 +528,11 @@ For airfields, use an international code such as EPKA when appropriate. For othe
 
 See also: [receiver naming convention](/ground-stations/naming/).
 
-## What position and altitude should I configure?
+### What position and altitude should I configure?
 
 Configure the real receiver antenna position and altitude as accurately as practical. The receiver coordinates are used for network display, coverage analysis and automatic regional band-plan selection.
 
-## Do I need to set frequency correction?
+### Do I need to set frequency correction?
 
 It depends on the SDR dongle.
 
@@ -540,7 +540,7 @@ Older or very cheap RTL-SDR dongles can have crystal errors up to about 100 ppm.
 
 Modern dongles with a TCXO, such as the RTL-SDR.com silver stick and many newer RTL-SDR models, normally have an error below about 1-2 ppm. In that case you can usually use zero correction.
 
-## How should I configure receiver gain?
+### How should I configure receiver gain?
 
 The fixed receiver gain is configured as RF.OGN.Gain in the receiver configuration file.
 
@@ -548,7 +548,7 @@ Starting from RTLSDR-OGN version 0.3.2, automatic gain control is also available
 
 Use fixed gain when you want a simple known setting. Use automatic gain control when the local RF environment changes or when you want the receiver to adapt within defined noise limits.
 
-## What syntax does the configuration file use?
+### What syntax does the configuration file use?
 
 The receiver configuration uses the libconfig format. Settings are organized into nested groups, for example:
 
@@ -566,9 +566,9 @@ RF:
 
 For the general format and syntax rules, see the libconfig manual: [libconfig configuration file grammar](https://hyperrealm.github.io/libconfig/libconfig_manual.html).
 
-# Software operation
+## Software operation
 
-## Which processes run the receiver?
+### Which processes run the receiver?
 
 The receiver consists of two tasks running in parallel as separate processes: **ogn-rf** and **ogn-decode**.
 
@@ -576,13 +576,13 @@ The receiver consists of two tasks running in parallel as separate processes: **
 
 **ogn-decode** processes the spectra produced by **ogn-rf**, detects packets, demodulates and decodes them, then sends aircraft positions to the APRS server.
 
-## What is /etc/rtlsdr-ogn.conf?
+### What is /etc/rtlsdr-ogn.conf?
 
 /etc/rtlsdr-ogn.conf configures the process wrapper used by the service. It tells the system where the binaries are, where they run, which receiver configuration file to use and which control ports are used to monitor the tasks.
 
-# Monitoring and troubleshooting
+## Monitoring and troubleshooting
 
-## How can I monitor my OGN receiver?
+### How can I monitor my OGN receiver?
 
 Check that both tasks are running:
 
@@ -615,13 +615,13 @@ lynx localhost:8081
 
 Check basic parameters, statistics, traffic counters and spectrograms.
 
-## How can I check if my receiver works as expected?
+### How can I check if my receiver works as expected?
 
 Check the noise level and traffic on the HTTP status page, normally port 8081.
 
 If traffic is being received, check the sensitivity indication and the distance to received aircraft. Do not judge performance from a very short observation period, especially when local traffic is low.
 
-## How can I check if the RTL-SDR receiver works?
+### How can I check if the RTL-SDR receiver works?
 
 Check the output of **ogn-rf** on port 50000. Problems with the RTL-SDR device are usually reported there.
 
@@ -631,7 +631,7 @@ Also check:
 - spectrograms: look for typical ISM band signals,
 - dmesg: check for USB or RTL-SDR errors after connecting the dongle.
 
-## How can I judge receiver sensitivity?
+### How can I judge receiver sensitivity?
 
 Check the traffic and distances to received aircraft on the 8081 HTTP page.
 
@@ -639,7 +639,7 @@ Also check the sensitivity measure expressed as SNR at 10 km distance. A good r
 
 This measure is heuristic. It can be inaccurate when traffic is low, aircraft geometry is poor or the observation period is short. Do not jump to conclusions too soon.
 
-## What are spectrograms?
+### What are spectrograms?
 
 A spectrogram shows one reception timeslot, about 850 ms long.
 
@@ -649,7 +649,7 @@ The horizontal axis is frequency. Lower frequencies are on the left, higher freq
 
 The image width corresponds to the selected RF bandwidth, usually 1 MHz or 2 MHz.
 
-## What is the spectrogram pixel scale?
+### What is the spectrogram pixel scale?
 
 At 1 MHz sample rate, spectrogram files are typically 2048 x 831 pixels and 512 x 3321 pixels.
 
@@ -665,7 +665,7 @@ The height represents time. In the 831-pixel-high spectrogram, one vertical pixe
 
 On port 8080, spectrogram pixels are about 1.95 kHz x 0.25 ms. On port 8081, they are about 0.49 kHz x 1.0 ms.
 
-## How do signals look on spectrograms?
+### How do signals look on spectrograms?
 
 A centered vertical line corresponds to a carrier at the selected center frequency, for example 868.8 MHz depending on the band plan.
 
@@ -675,13 +675,13 @@ An OGN packet is about 5 ms long, so it takes about 20 vertical pixels on the 8
 
 You can use the spectrogram to estimate how long a signal lasts from its vertical size and how wide it is in frequency from its horizontal size.
 
-# Installation
+## Installation
 
-## Where are the installation instructions?
+### Where are the installation instructions?
 
 See the manual installation guide: [manual installation guide](/ground-stations/installation/manual/).
 
-# Open questions
+## Open questions
 
 If you have a question which is not on the list, put it here and it should be answered at some point.
 
