@@ -13,6 +13,8 @@ breadcrumb:
     href: "/about/infrastructure/"
 ---
 
+This table lists the current OGN servers, where they run, and the services they provide.
+
 | Server | Location | Services | Owner |
 | --- | --- | --- | --- |
 | ogn1 | Europe/France/Gravelines (ovh.com) | [APRS](http://glidern1.glidernet.org:14501/), [Download](http://download.glidernet.org/) | Seb |

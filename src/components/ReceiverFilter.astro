@@ -7,8 +7,8 @@ interface Props {
 const { mode, receiversJson = "[]" } = Astro.props;
 const placeholder =
   mode === "country"
-    ? "Filter by APRS name, airfield, location, or contact…"
-    : "Search all countries by APRS name, airfield, location, contact, or country…";
+    ? "Name, airfield, location, or contact"
+    : "Name, airfield, location, or country";
 ---
 
 <div class="receiver-filter" data-receiver-filter={mode}>
@@ -46,7 +46,7 @@ const placeholder =
   }
 
   function isHeaderRow(row: HTMLTableRowElement) {
-    return row.querySelectorAll("th").length > 0;
+    return !row.classList.contains("receiver-section") && row.querySelectorAll("th").length > 0;
   }
 
   function aprsName(row: HTMLTableRowElement) {
@@ -57,8 +57,8 @@ const placeholder =
   }
 
   function isSectionRow(row: HTMLTableRowElement) {
-    if (isHeaderRow(row)) return false;
     if (row.classList.contains("receiver-section")) return true;
+    if (isHeaderRow(row)) return false;
     if (aprsName(row) && row.querySelector("a")) return false;
     const filled = [...row.children].filter((cell) => (cell.textContent || "").trim());
     return filled.length > 0 && filled.length <= 2;

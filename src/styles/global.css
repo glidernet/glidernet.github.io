@@ -398,6 +398,12 @@ code {
   width: 1%;
 }
 
+.page-wide .prose table th:nth-child(4),
+.page-wide .prose table td:nth-child(4) {
+  width: 8.5rem;
+  overflow-wrap: anywhere;
+}
+
 .prose pre,
 .prose code {
   font-family: var(--mono);
