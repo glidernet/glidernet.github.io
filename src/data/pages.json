@@ -56,15 +56,6 @@
     ]
   },
   {
-    "path": "/about/news/",
-    "title": "Announcements",
-    "description": "Announcements from 2014 to 2018.",
-    "section": "about",
-    "sources": [
-      "news"
-    ]
-  },
-  {
     "path": "/about/press/",
     "title": "Marketing Materials",
     "description": "Presentations, articles and material about OGN.",

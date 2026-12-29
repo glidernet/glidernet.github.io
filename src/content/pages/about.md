@@ -34,7 +34,6 @@ Pilots can choose how an aircraft appears by registering it in the [Device Datab
 ## About and project pages
 
 - [History](/about/history/)
-- [News](/about/news/)
 - [Frequently asked questions](/about/faq/)
 - [Infrastructure](/about/infrastructure/)
 - [Logos](/about/logos/)
