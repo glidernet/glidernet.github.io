@@ -22,11 +22,6 @@ breadcrumb:
 | ogn5 | South America/Brasil (aws) | [APRS](http://glidern4.glidernet.org:14501/) | Felipe/Angel |
 | ogn6 | Europe/Germany/Hetzner | [APRS](http://glidern5.glidernet.org:14501/) | Heikki |
 | ogn7 | USA | [OGNRANGE](https://range.glidernet.org/) | USA via Angel |
-| OVH | Europe/France/Graveline (ovh.com) | [Grafana data storage](http://grafana.glidernet.org/) | Seb |
 | OVH | World wide/Anycast (ovh.com) | glidernet.org DNS servers (dns200.anycast.me & ns200.anycast.me) | Seb |
-| Wiki | AWS | retired OGN wiki (Wikidot, hosted on AWS EC2) | Wojtek |
 | Onglide | Europe/UK | [ognrange](http://ognrange.onglide.com) | Mel |
 | Ktrax | Europe/Ireland (AWS) | [Ktrax](https://ktrax.kisstech.ch/ktrax) (hosted on AWS EC2) | Kisstech/Gerhard |
-| Glidertracker | Europe/Germany | [glidertracker.de](http://glidertracker.de/) | Lukas |
-| ogn.peanutpod.de | ? | [ogn.peanutpod.de](http://ogn.peanutpod.de/) | kerel |
-| ognstats | Europe/Switzerland | ognstats | Wojtek |

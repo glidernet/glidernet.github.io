@@ -20,8 +20,8 @@ breadcrumb:
 | No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
-|  | [YU1WAT](http://ognrange.onglide.com/#YU1WAT) | Home based Raspberry Pi and OGN Ver-0.3.2 ARM , Petrovac na Mlavi, RS |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YU1WAT" alt="Status for YU1WAT" loading="lazy" /> | [Vinko](mailto:username@email?subject=OGN%20receiver:APRSNAME) |
-|  | [LYVA](http://ognrange.onglide.com/#LYVA) | Receiver located at LYVA: <https://www.aeroklubvaljevo.com/> |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LYVA" alt="Status for LYVA" loading="lazy" /> | [Lovro](mailto:lovrod@gmail.com?subject=OGN%20receiver:LYVA) |
+|  | [YU1WAT](https://range.onglide.com/?station=YU1WAT) | Home based Raspberry Pi and OGN Ver-0.3.2 ARM , Petrovac na Mlavi, RS |  | [<img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YU1WAT" alt="Status for YU1WAT" loading="lazy" />](https://range.onglide.com/?station=YU1WAT) | [Vinko](mailto:username@email?subject=OGN%20receiver:APRSNAME) |
+|  | [LYVA](https://range.onglide.com/?station=LYVA) | Receiver located at LYVA: <https://www.aeroklubvaljevo.com/> |  | [<img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LYVA" alt="Status for LYVA" loading="lazy" />](https://range.onglide.com/?station=LYVA) | [Lovro](mailto:lovrod@gmail.com?subject=OGN%20receiver:LYVA) |
 
 ## Serbia receivers
 
@@ -30,4 +30,4 @@ breadcrumb:
 | No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
-|  | [YU1WAT](http://ognrange.onglide.com/#YU1WAT) | Home based Raspberry Pi and OGN Ver-0.2.6 RPI-GPU , Petrovac na Mlavi, RS |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YU1WAT" alt="Status for YU1WAT" loading="lazy" /> | [Vinko](mailto:username@email?subject=OGN%20receiver:APRSNAME) |
+|  | [YU1WAT](https://range.onglide.com/?station=YU1WAT) | Home based Raspberry Pi and OGN Ver-0.2.6 RPI-GPU , Petrovac na Mlavi, RS |  | [<img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YU1WAT" alt="Status for YU1WAT" loading="lazy" />](https://range.onglide.com/?station=YU1WAT) | [Vinko](mailto:username@email?subject=OGN%20receiver:APRSNAME) |

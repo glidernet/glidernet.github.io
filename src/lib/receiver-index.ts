@@ -8,6 +8,7 @@ export interface ReceiverHit {
   location: string;
   contact: string;
   statusSrc: string;
+  rangeStation: string;
 }
 
 const COUNTRY_TITLES: Record<string, string> = {
@@ -80,7 +81,13 @@ export async function loadReceiverIndex(): Promise<ReceiverHit[]> {
       const key = `${countryPath}#${link[1]}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      const statusSrc = (cells[4] || "").match(/src="([^"]+)"/)?.[1] || "";
+      const statusSrc = line.match(/src="([^"]+)"/)?.[1] || "";
+      const rangeStation =
+        line.match(/https:\/\/range\.onglide\.com\/\?station=([^&#,\s)]+)/)?.[1] ||
+        nameCell.match(/[?&]station=([^&#,\s)]+)/)?.[1] ||
+        nameCell.match(/#([^,#)\s]+)/)?.[1] ||
+        statusSrc.match(/[?&]station=([^&#]+)/)?.[1] ||
+        link[1];
       hits.push({
         country,
         countryPath,
@@ -88,6 +95,7 @@ export async function loadReceiverIndex(): Promise<ReceiverHit[]> {
         location: stripMd(cells[2] || ""),
         contact: stripMd(cells[5] || ""),
         statusSrc,
+        rangeStation,
       });
     }
   }

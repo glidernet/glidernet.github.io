@@ -152,6 +152,7 @@ const placeholder =
       location: string;
       contact: string;
       statusSrc: string;
+      rangeStation: string;
     }>;
     const countryItems = [...document.querySelectorAll<HTMLElement>(".prose li, .prose h2")];
 
@@ -180,8 +181,9 @@ const placeholder =
       hitsEl!.innerHTML = hits
         .map((item) => {
           const href = `${item.countryPath}#${encodeURIComponent(item.name)}`;
+          const rangeHref = `https://range.onglide.com/?station=${encodeURIComponent(item.rangeStation || item.name)}`;
           const status = item.statusSrc
-            ? `<img class="receiver-status" src="${item.statusSrc}" alt="Status for ${item.name}" loading="lazy" />`
+            ? `<a href="${rangeHref}" target="_blank" rel="noopener noreferrer"><img class="receiver-status" src="${item.statusSrc}" alt="Status for ${item.name}" loading="lazy" /></a>`
             : "";
           const detail = [item.country, item.location].filter(Boolean).join(" · ");
           return `<li><a href="${href}"><strong>${item.name}</strong><span>${detail}</span></a>${status}</li>`;
