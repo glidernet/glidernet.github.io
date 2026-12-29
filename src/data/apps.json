@@ -434,7 +434,7 @@
     "contactHref": "mailto:info@isolid.be"
   },
   {
-    "name": "nmeaMixer",
+    "name": "Nmea Mixer",
     "url": "https://nmeamixer.dev4c.fr/",
     "kind": "App",
     "summary": "Android app that sends FLARM, OGN, and GPS traffic to XCSoar and other flight navigation apps, and can publish the aircraft position to OGN.",
