@@ -560,10 +560,18 @@ code {
   padding: 1rem;
   background: #fff;
   color: var(--ink);
+  overscroll-behavior: contain;
 }
 
 .search-dialog::backdrop {
   background: rgb(3 4 5 / 0.35);
+}
+
+.search-label {
+  display: block;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0.85rem 0 0.45rem;
 }
 
 .search-dialog input[type="search"] {
@@ -573,11 +581,24 @@ code {
   border-radius: 8px;
   padding: 0.55rem 0.75rem;
   font: inherit;
+  color: var(--ink);
+  background: #fff;
+}
+
+.search-dialog input[type="search"]::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.search-status {
+  min-height: 1.4rem;
+  margin: 0.7rem 0 0;
+  color: var(--muted);
 }
 
 .search-results {
   list-style: none;
-  margin: 0.8rem 0 0;
+  margin: 0.4rem 0 0;
   padding: 0;
   max-height: 50vh;
   overflow: auto;

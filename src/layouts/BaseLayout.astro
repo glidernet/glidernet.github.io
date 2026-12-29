@@ -123,7 +123,9 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
     <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
       <form method="dialog">
         <h2 id="search-title">Search glidernet.org</h2>
-        <input id="search-input" type="search" placeholder="Search guides, receivers, developers…" autocomplete="off" />
+        <label class="search-label" for="search-input">Search pages</label>
+        <input id="search-input" type="search" placeholder="Search guides, receivers, developers…" autocomplete="off" enterkeyhint="search" />
+        <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
         <ul class="search-results" id="search-results"></ul>
         <p><button class="btn btn-secondary" value="close">Close</button></p>
       </form>
@@ -141,7 +143,9 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
       const openBtn = document.getElementById("search-open");
       const input = document.getElementById("search-input") as HTMLInputElement | null;
       const results = document.getElementById("search-results");
+      const status = document.getElementById("search-status");
       let pagefind: any = null;
+      let searchSeq = 0;
 
       async function loadPagefind() {
         if (pagefind) return pagefind;
@@ -152,6 +156,67 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
           pagefind = null;
         }
         return pagefind;
+      }
+
+      function escapeHtml(value: string) {
+        return value.replace(/[&<>"']/g, (char) => {
+          if (char === "&") return "&amp;";
+          if (char === "<") return "&lt;";
+          if (char === ">") return "&gt;";
+          if (char === '"') return "&quot;";
+          return "&#39;";
+        });
+      }
+
+      function queryTokens(query: string) {
+        return query.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      }
+
+      function tokenPattern(token: string) {
+        const escaped = token.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return token.length < 4
+          ? new RegExp(`(?:^|[^a-z0-9])${escaped}(?:[^a-z0-9]|$)`)
+          : new RegExp(`(?:^|[^a-z0-9])${escaped}`);
+      }
+
+      function pageMatches(title: string, content: string, tokens: string[]) {
+        const haystack = `${title} ${content}`.toLowerCase();
+        return tokens.every((token) => tokenPattern(token).test(haystack));
+      }
+
+      function plainExcerpt(title: string, content: string, tokens: string[]) {
+        const text = content.replace(/\s+/g, " ").trim();
+        const lower = text.toLowerCase();
+        const titleHit = tokens.some((token) => tokenPattern(token).test(title.toLowerCase()));
+        let index = 0;
+        if (!titleHit) {
+          for (const token of tokens) {
+            const match = tokenPattern(token).exec(lower);
+            if (match) {
+              index = match.index + (match[0].startsWith(token) ? 0 : 1);
+              break;
+            }
+          }
+        }
+        let start = Math.max(0, index - 36);
+        if (start > 0) {
+          const space = text.indexOf(" ", start);
+          if (space >= 0 && space < index) start = space + 1;
+        }
+        let end = Math.min(text.length, start + 150);
+        if (end < text.length) {
+          const space = text.lastIndexOf(" ", end);
+          if (space > start + 40) end = space;
+        }
+        let excerpt = text.slice(start, end).trim();
+        if (start > 0) excerpt = `…${excerpt}`;
+        if (end < text.length) excerpt = `${excerpt}…`;
+        return excerpt;
+      }
+
+      function resultLink(url: string) {
+        const external = /^https?:\/\//i.test(url) && !/^https?:\/\/glidernet\.org(?:[/:?#]|$)/i.test(url);
+        return external ? ' target="_blank" rel="noopener noreferrer"' : "";
       }
 
       openBtn?.addEventListener("click", async () => {
@@ -174,23 +239,41 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
         });
       });
 
+      input?.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") event.preventDefault();
+      });
+
       input?.addEventListener("input", async () => {
-        if (!results) return;
+        if (!results || !input) return;
         const q = input.value.trim();
+        const seq = ++searchSeq;
         results.innerHTML = "";
+        if (status) status.textContent = "";
         if (!q) return;
         const pf = await loadPagefind();
+        if (seq !== searchSeq) return;
         if (!pf) {
-          results.innerHTML = "<li>Search is available on the built site.</li>";
+          if (status) status.textContent = "Search is available on the built site.";
           return;
         }
+        const tokens = queryTokens(q);
         const search = await pf.search(q);
-        const items = await Promise.all(search.results.slice(0, 8).map((r: any) => r.data()));
+        const fetched = await Promise.all(search.results.slice(0, 24).map((r: any) => r.data()));
+        if (seq !== searchSeq) return;
+        const items = fetched
+          .filter((item: any) => pageMatches(item.meta?.title || "", item.content || "", tokens))
+          .slice(0, 8);
+        if (!items.length) {
+          if (status) status.textContent = `No pages match “${q}”.`;
+          return;
+        }
+        if (status) status.textContent = items.length === 1 ? "1 page" : `${items.length} pages`;
         results.innerHTML = items
-          .map(
-            (item: any) =>
-              `<li><a href="${item.url}"${/^https?:\/\//i.test(item.url) && !/^https?:\/\/glidernet\.org(?:[/:?#]|$)/i.test(item.url) ? ' target="_blank" rel="noopener noreferrer"' : ""}><strong>${item.meta?.title || item.url}</strong><small>${item.excerpt || ""}</small></a></li>`,
-          )
+          .map((item: any) => {
+            const title = item.meta?.title || item.url;
+            const excerpt = plainExcerpt(title, item.content || "", tokens);
+            return `<li><a href="${escapeHtml(item.url)}"${resultLink(item.url)}><strong>${escapeHtml(title)}</strong><small>${escapeHtml(excerpt)}</small></a></li>`;
+          })
           .join("");
       });
     </script>
