@@ -32,11 +32,15 @@ const nav = [
   { href: "/apps/", label: "Apps", match: "/apps" },
   { href: "/ground-stations/", label: "Ground Stations", match: "/ground-stations" },
   { href: "/developers/", label: "Developers", match: "/developers" },
+  { href: "/about/faq/", label: "FAQ", match: "/about/faq" },
   { href: "/about/", label: "About", match: "/about" },
 ];
 
 function isCurrent(match: string) {
   if (match === "/") return pathname === "/";
+  if (match === "/about") {
+    return (pathname === "/about/" || pathname.startsWith("/about/")) && !pathname.startsWith("/about/faq/");
+  }
   return pathname === `${match}/` || pathname.startsWith(`${match}/`);
 }
 
@@ -82,7 +86,7 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
           <button class="search-toggle" type="button" id="search-open" aria-haspopup="dialog">
             Search
           </button>
-          <a class="btn btn-primary" href="/search-and-rescue/" aria-label="SAR — Search and Rescue">SAR</a>
+          <a class="btn btn-primary header-sar" href="/search-and-rescue/" aria-label="SAR — Search and Rescue">SAR</a>
         </div>
       </div>
     </header>
@@ -109,14 +113,9 @@ const pageTitle = title === "Open Glider Network" ? title : `${title} · Open Gl
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <div>Open Glider Network · <a href="https://glidernet.org">glidernet.org</a></div>
-        <div>
-          <a href="/ogn-data-usage/">Data usage rules</a>
-          {" · "}
-          <a href="/contribute/">Edit this website</a>
-          {" · "}
-          <a href="/contact/">Contact</a>
-        </div>
+        <span class="footer-home"><a href="/">Open Glider Network</a> · <a href="/">glidernet.org</a></span>
+        <span aria-hidden="true">·</span>
+        <span class="footer-links"><a href="/ogn-data-usage/">Data usage rules</a> · <a href="/contribute/">Edit this website</a> · <a href="/contact/">Contact</a></span>
       </div>
     </footer>
 

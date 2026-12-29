@@ -202,6 +202,15 @@ a:hover {
   color: #fff;
 }
 
+.header-sar {
+  box-sizing: border-box;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 0.85rem;
+  font-size: 1rem;
+  line-height: 1;
+}
+
 .btn-secondary {
   background: #fff;
   color: var(--ink);
@@ -301,6 +310,10 @@ h3 {
   margin: 1.2rem 0 0;
   padding: 0;
   list-style: none;
+}
+
+.card-list-snug {
+  gap: 0.65rem;
 }
 
 .card {
@@ -645,10 +658,14 @@ code {
 .footer-inner {
   max-width: 1120px;
   margin: 0 auto;
-  display: grid;
-  gap: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem 0.7rem;
   color: var(--muted);
   font-size: 0.95rem;
+  text-align: center;
 }
 
 .footer-inner a {
