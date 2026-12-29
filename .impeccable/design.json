@@ -180,7 +180,7 @@
       "name": "Status Legend",
       "kind": "custom",
       "description": "Receiver status colors, separate from the brand red.",
-      "html": "<ul class=\"ds-legend\"><li><span class=\"ds-swatch ds-green\"></span> Received in the last 5 minutes</li><li><span class=\"ds-swatch ds-yellow\"></span> Received, with gaps</li><li><span class=\"ds-swatch ds-red\"></span> Not received recently</li><li><span class=\"ds-swatch ds-black\"></span> Not received for a very long time</li></ul>",
+      "html": "<ul class=\"ds-legend\"><li><span class=\"ds-swatch ds-green\"></span> Green means the receiver is working normally.</li><li><span class=\"ds-swatch ds-yellow\"></span> Yellow means the receiver has intermittent connectivity.</li><li><span class=\"ds-swatch ds-red\"></span> Red means no recent traffic or beacons from the site.</li><li><span class=\"ds-swatch ds-black\"></span> Black means the receiver has not been received for a very long time, or has never been received.</li></ul>",
       "css": ".ds-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; font-family: Inter, \"Segoe UI\", sans-serif; color: #111317; } .ds-legend li { display: flex; align-items: center; gap: 0.5rem; } .ds-swatch { width: 0.85rem; height: 0.85rem; border-radius: 999px; border: 1px solid rgb(3 4 5 / 0.25); } .ds-green { background: #2e9d4f; } .ds-yellow { background: #e0b000; } .ds-red { background: #d23b3b; } .ds-black { background: #030405; border-color: #030405; }"
     }
   ],
