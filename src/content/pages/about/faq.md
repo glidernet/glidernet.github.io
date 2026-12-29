@@ -378,10 +378,8 @@ You can use the spectrogram to estimate how long a signal lasts from its vertica
 
 ### Where are the installation instructions?
 
-See the manual installation guide: [manual installation guide](/ground-stations/installation/manual/).
+See the manual installation guide: [Installation guide](/ground-stations/installation/).
 
 ## Open questions
 
-If you have a question which is not on the list, put it here and it should be answered at some point.
-
-Remember this is a Wiki: anybody from the OGN group can edit this page.
+If you have a question which is not on the list, use the Search feature on this website, search in our [Google Group](/contact/), ask in our [Google Group](/contact/), or [open an issue](https://github.com/glidernet/glidernet.github.io/issues).
