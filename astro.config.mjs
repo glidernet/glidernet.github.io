@@ -18,6 +18,12 @@ const pagefindTypes = {
 function serveBuiltPagefind() {
   return {
     name: 'serve-built-pagefind',
+    enforce: 'pre',
+    resolveId(id) {
+      if (id === '/pagefind/pagefind.js' || id.startsWith('/pagefind/')) {
+        return { id, external: true };
+      }
+    },
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const url = req.url?.split('?')[0] ?? '';
