@@ -13,6 +13,24 @@ breadcrumb:
     href: "/about/faq/"
 ---
 
+## Discussion group
+
+### Subscribing to OGN group
+
+If you wish to join us, please request subscription to our [Open Glider Network Google Group](https://groups.google.com/forum/#!forum/openglidernetwork).
+
+1. Find our [Open Glider Network](https://groups.google.com/forum/#!forum/openglidernetwork) group
+
+![Google Groups page for Open Glider Network, with Sign in to view this group highlighted](/images/wiki/subscribing/ogn_sub1.png)
+
+2. You need an account, register yourself unless you already have one
+
+![Google sign-in page for Google Groups](/images/wiki/subscribing/ogn_sub2.png)
+
+3. Apply for membership
+
+![Google Groups page for Open Glider Network, with Apply for membership highlighted](/images/wiki/subscribing/ogn_sub3.png)
+
 ## General operation
 
 ### What does an OGN receiver do?
