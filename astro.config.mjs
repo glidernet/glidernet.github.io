@@ -1,9 +1,94 @@
 // @ts-check
 import { createReadStream, existsSync, statSync } from 'node:fs';
+import http from 'node:http';
 import { extname, join, normalize } from 'node:path';
 import { unified } from '@astrojs/markdown-remark';
 import { defineConfig } from 'astro/config';
 import { rehypeExternalLinks, rehypeReceiverSectionRows } from './src/lib/external-link.mjs';
+
+const LIVE_PREFIX = '/__impeccable';
+
+function rewriteLiveScript(source) {
+  return source
+    .replaceAll("'http://localhost:' + PORT + '", `'${LIVE_PREFIX}`)
+    .replaceAll('http://localhost:${PORT}', LIVE_PREFIX);
+}
+
+function proxyImpeccableLive() {
+  return {
+    name: 'proxy-impeccable-live',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const url = req.url ?? '';
+        if (!url.startsWith(`${LIVE_PREFIX}/`) && url !== LIVE_PREFIX) {
+          next();
+          return;
+        }
+        const targetPath = url.slice(LIVE_PREFIX.length) || '/';
+        const proxyReq = http.request(
+          {
+            hostname: '127.0.0.1',
+            port: 8400,
+            path: targetPath,
+            method: req.method,
+            headers: { ...req.headers, host: '127.0.0.1:8400' },
+          },
+          (proxyRes) => {
+            const pathOnly = targetPath.split('?')[0];
+            res.statusCode = proxyRes.statusCode ?? 502;
+            for (const [key, value] of Object.entries(proxyRes.headers)) {
+              if (value !== undefined && key !== 'content-length' && key !== 'transfer-encoding') {
+                res.setHeader(key, value);
+              }
+            }
+            if (pathOnly !== '/live.js') {
+              proxyRes.pipe(res);
+              return;
+            }
+            const chunks = [];
+            proxyRes.on('data', (chunk) => chunks.push(chunk));
+            proxyRes.on('end', () => {
+              res.end(rewriteLiveScript(Buffer.concat(chunks).toString('utf8')));
+            });
+          },
+        );
+        proxyReq.on('error', () => {
+          res.statusCode = 502;
+          res.end('Impeccable live helper is not running.');
+        });
+        req.pipe(proxyReq);
+      });
+
+      server.middlewares.use((req, res, next) => {
+        if (!req.headers.accept?.includes('text/html')) {
+          next();
+          return;
+        }
+        const chunks = [];
+        const originalWrite = res.write.bind(res);
+        const originalEnd = res.end.bind(res);
+        res.write = (chunk, encoding, callback) => {
+          if (chunk) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk, encoding));
+          if (typeof encoding === 'function') encoding();
+          else if (typeof callback === 'function') callback();
+          return true;
+        };
+        res.end = (chunk, encoding, callback) => {
+          if (chunk) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(String(chunk)));
+          let body = Buffer.concat(chunks);
+          const type = String(res.getHeader('content-type') ?? '');
+          if (type.includes('text/html')) {
+            body = Buffer.from(body.toString('utf8').replaceAll('http://localhost:8400/', `${LIVE_PREFIX}/`));
+          }
+          res.write = originalWrite;
+          res.end = originalEnd;
+          return originalEnd(body, callback);
+        };
+        next();
+      });
+    },
+  };
+}
 
 const pagefindTypes = {
   '.css': 'text/css; charset=utf-8',
@@ -52,7 +137,7 @@ export default defineConfig({
   site: 'https://glidernet.org',
   trailingSlash: 'always',
   vite: {
-    plugins: [serveBuiltPagefind()],
+    plugins: [serveBuiltPagefind(), proxyImpeccableLive()],
   },
   markdown: {
     processor: unified({
