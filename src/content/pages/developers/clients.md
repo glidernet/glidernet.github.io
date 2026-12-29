@@ -677,9 +677,12 @@ For detailed API description, please look into the [JavaDoc](http://glidernet.gi
 
 #### Main classes and interfaces
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | class or interface | description | additional info | | --- | --- | --- | | [AircraftBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/AircraftBeaconListener.java) |  |  | | [ReceiverBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/ReceiverBeaconListener.java) |  |  | | [OgnClient](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/OgnClient.java) |  | When connecting, you can pass [APRS filter](http://www.aprs-is.net/javAPRSFilter.aspx) as an argument to Client's connect() method. | | [OgnClientFactory](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/OgnClientFactory.java) | To be used to create OGN client instances | can be used with or without AircraftDescriptorProviders (see 2 examples below) | |
+| class or interface | description | additional info |
+| --- | --- | --- |
+| [AircraftBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/AircraftBeaconListener.java) |  |  |
+| [ReceiverBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/ReceiverBeaconListener.java) |  |  |
+| [OgnClient](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/OgnClient.java) |  | When connecting, you can pass [APRS filter](http://www.aprs-is.net/javAPRSFilter.aspx) as an argument to Client's connect() method. |
+| [OgnClientFactory](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/OgnClientFactory.java) | To be used to create OGN client instances | can be used with or without AircraftDescriptorProviders (see 2 examples below) |
 
 #### Demo client programs
 
@@ -919,9 +922,15 @@ A plugin receives notifications on its interface ( respectively AircraftBeacon o
 
 ## Available plugins
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | plugin name | current version | description | requirements | | --- | --- | --- | --- | | [ogn-gateway-live](https://github.com/wbuczak/ogn-gateway-live) | 1.0.0 | a plugin forwarding AircraftBeacons to [live.glidernet.org](http://live.glidernet.org) through HTTP POST | live.glidernet.org requires authentication. Therefore the plugin needs live.glidernet.org.passwd property to be set (it can be put into ogn-gateway's property file (conf/gateway.properties) (prefered method!) or it can be set as a JVM env. variable at the gateway's startup (-Dlive.glidernet.org.passwd=…) Unless set a default value ( anonymous ) will be used | | [ogn-gateway-fr24](https://github.com/wbuczak/ogn-gateway-fr24) | 1.0.0 | a plugin forwarding AircraftBeacons to [FlightRadar24](http://flightradar24.com/) |  | | ogn-gateway-sbb | *1.0.0 under development* | a plugin starting an SBB server which forwards AircraftBeacons to connected clients according to SBS/Basestation TCP/30003 [protocol](http://homepages.mcb.net/bones/SBS/Article/Barebones42_Socket_Data.htm) |  | | [ogn-gateway-stats](https://github.com/wbuczak/ogn-gateway-stats) | 1.0.0 | This plugin is responsible for the analysis, computing and storing of selected information extracted from aircraft and receiver beacons in a SQLite database. These information include: number of aircraft beacons received by each individual OGN station (daily), max. range captured by each of the receivers (daily), max. altitudes captured by each of the receivers (daily), etc.. |  | | [ogn-gateway-amqp](https://github.com/wbuczak/ogn-gateway-amqp) | 1.0.0 | This plugin relays OGN beacons to AMQP (RabbitMQ) broker |  | | [ogn-gateway-asterix](https://github.com/wbuczak/ogn-gateway-asterix) | *0.0.1 under development* | This plugin sends (UDP multicast) OGN beacons converted to [Asterix CAT21](https://www.eurocontrol.int/sites/default/files/content/documents/nm/asterix/archives/asterix-cat021-asterix-ads-b-messages-part-12-v1.4-072009.pdf) . [This ogn-gateway configuration](/developers/clients/) is proposed for ATC |  | | [ogn-gateway-udp](https://github.com/wbuczak/ogn-gateway-udp) | 0.0.1 | This plugin multicasts (UDP multicast) OGN beacons converted to JSON |  | |
+| plugin name | current version | description | requirements |
+| --- | --- | --- | --- |
+| [ogn-gateway-live](https://github.com/wbuczak/ogn-gateway-live) | 1.0.0 | a plugin forwarding AircraftBeacons to [live.glidernet.org](http://live.glidernet.org) through HTTP POST | live.glidernet.org requires authentication. Therefore the plugin needs live.glidernet.org.passwd property to be set (it can be put into ogn-gateway's property file (conf/gateway.properties) (prefered method!) or it can be set as a JVM env. variable at the gateway's startup (-Dlive.glidernet.org.passwd=…) Unless set a default value ( anonymous ) will be used |
+| [ogn-gateway-fr24](https://github.com/wbuczak/ogn-gateway-fr24) | 1.0.0 | a plugin forwarding AircraftBeacons to [FlightRadar24](http://flightradar24.com/) |  |
+| ogn-gateway-sbb | *1.0.0 under development* | a plugin starting an SBB server which forwards AircraftBeacons to connected clients according to SBS/Basestation TCP/30003 [protocol](http://homepages.mcb.net/bones/SBS/Article/Barebones42_Socket_Data.htm) |  |
+| [ogn-gateway-stats](https://github.com/wbuczak/ogn-gateway-stats) | 1.0.0 | This plugin is responsible for the analysis, computing and storing of selected information extracted from aircraft and receiver beacons in a SQLite database. These information include: number of aircraft beacons received by each individual OGN station (daily), max. range captured by each of the receivers (daily), max. altitudes captured by each of the receivers (daily), etc.. |  |
+| [ogn-gateway-amqp](https://github.com/wbuczak/ogn-gateway-amqp) | 1.0.0 | This plugin relays OGN beacons to AMQP (RabbitMQ) broker |  |
+| [ogn-gateway-asterix](https://github.com/wbuczak/ogn-gateway-asterix) | *0.0.1 under development* | This plugin sends (UDP multicast) OGN beacons converted to [Asterix CAT21](https://www.eurocontrol.int/sites/default/files/content/documents/nm/asterix/archives/asterix-cat021-asterix-ads-b-messages-part-12-v1.4-072009.pdf) . [This ogn-gateway configuration](/developers/clients/) is proposed for ATC |  |
+| [ogn-gateway-udp](https://github.com/wbuczak/ogn-gateway-udp) | 0.0.1 | This plugin multicasts (UDP multicast) OGN beacons converted to JSON |  |
 
 ## Implementing new plugin
 
@@ -1193,17 +1202,31 @@ A stack of containers is defined in a docker cloud. A reverse proxy [ogn-gateway
 
 <http://{HOST}:{PORT}/rest>
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | URL | description | example | | --- | --- | --- | | /activerec/{days} | returns a JSON with a list of active receivers within the last N days | <http://stats.ogn.aero/rest/activerec/30> | | /toprange/{count} |  | <http://stats.ogn.aero/rest/toprange/25> | | /toprange-all/{date} |  | <http://stats.ogn.aero/rest/toprange-all/2018-04-29> | | /toprange/{date}/{count} |  | <http://stats.ogn.aero/rest/toprange/2018-04-29/5> | | /topcount/{date}/{count} |  | <http://stats.ogn.aero/rest/topcount/2018-04-29/30> | | /topcount-all/{date} |  | <http://stats.ogn.aero/rest/topcount-all/2018-04-29> | | /topalt-all/{date}/{limit} |  | <http://stats.ogn.aero/rest/topalt-all/2018-04-29/30> | | /topalt-all/{date} |  | <http://stats.ogn.aero/rest/topalt-all/2018-04-29> | |
+| URL | description | example |
+| --- | --- | --- |
+| /activerec/{days} | returns a JSON with a list of active receivers within the last N days | <http://stats.ogn.aero/rest/activerec/30> |
+| /toprange/{count} |  | <http://stats.ogn.aero/rest/toprange/25> |
+| /toprange-all/{date} |  | <http://stats.ogn.aero/rest/toprange-all/2018-04-29> |
+| /toprange/{date}/{count} |  | <http://stats.ogn.aero/rest/toprange/2018-04-29/5> |
+| /topcount/{date}/{count} |  | <http://stats.ogn.aero/rest/topcount/2018-04-29/30> |
+| /topcount-all/{date} |  | <http://stats.ogn.aero/rest/topcount-all/2018-04-29> |
+| /topalt-all/{date}/{limit} |  | <http://stats.ogn.aero/rest/topalt-all/2018-04-29/30> |
+| /topalt-all/{date} |  | <http://stats.ogn.aero/rest/topalt-all/2018-04-29> |
 
 # CHART requests
 
 <http://{HOST}:{PORT}/charts>
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | URL | description | example | | --- | --- | --- | | /online-rec | draws a chart with active receivers within the last 30 days | <http://stats.ogn.aero/charts//online-rec> | | /online-rec/{days} | draws a chart with active receivers within the last N days | <http://stats.ogn.aero/charts/online-rec/120> | | /dist-aircraft/{days} |  | <http://stats.ogn.aero/charts/dist-aircraft/7> | | /toprec-range/{count} |  | <http://stats.ogn.aero/charts/toprec-range/10> | | /toprec-range/{date}/{count} |  | <http://stats.ogn.aero/charts/toprec-range/2018-04-29/10> | | /toprec-count/{limit} |  | <http://stats.ogn.aero/charts/toprec-count/30> | | /toprec-count/{date}/{limit} |  | <http://stats.ogn.aero/charts/toprec-count/2018-04-29/30> | | /topalt/{date}/{limit} |  | <http://stats.ogn.aero/charts/topalt/2018-04-29/30> | |
+| URL | description | example |
+| --- | --- | --- |
+| /online-rec | draws a chart with active receivers within the last 30 days | <http://stats.ogn.aero/charts//online-rec> |
+| /online-rec/{days} | draws a chart with active receivers within the last N days | <http://stats.ogn.aero/charts/online-rec/120> |
+| /dist-aircraft/{days} |  | <http://stats.ogn.aero/charts/dist-aircraft/7> |
+| /toprec-range/{count} |  | <http://stats.ogn.aero/charts/toprec-range/10> |
+| /toprec-range/{date}/{count} |  | <http://stats.ogn.aero/charts/toprec-range/2018-04-29/10> |
+| /toprec-count/{limit} |  | <http://stats.ogn.aero/charts/toprec-count/30> |
+| /toprec-count/{date}/{limit} |  | <http://stats.ogn.aero/charts/toprec-count/2018-04-29/30> |
+| /topalt/{date}/{limit} |  | <http://stats.ogn.aero/charts/topalt/2018-04-29/30> |
 
 
 ## ogn-php
@@ -1244,35 +1267,45 @@ Example:
 
 #### Beacons interfaces
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | class or interface | description | additional info | | --- | --- | --- | | [OgnBeacon](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/OgnBeacon.java) | parent beacon interface with properties common to all beacons regardless of their type |  | | [AircraftBeacon](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftBeacon.java) | interface of the aircraft beacon |  | | [ReceiverBeacon](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/ReceiverBeacon.java) | interface of the ground receiver beacon |  | | [AircraftDescriptor](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftDescriptor.java) | static aircraft descriptive information | when subscribed to aircraft beacons, AircraftDescritor is given in a callback (see: ogn-client's [AircraftBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/AircraftBeaconListener.java) for details) | | [AircraftDescriptorProvider](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/descriptor/AircraftDescriptorProvider.java) | interface which all aircraft descriptor providers must implement |  | |
+| class or interface | description | additional info |
+| --- | --- | --- |
+| [OgnBeacon](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/OgnBeacon.java) | parent beacon interface with properties common to all beacons regardless of their type |  |
+| [AircraftBeacon](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftBeacon.java) | interface of the aircraft beacon |  |
+| [ReceiverBeacon](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/ReceiverBeacon.java) | interface of the ground receiver beacon |  |
+| [AircraftDescriptor](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftDescriptor.java) | static aircraft descriptive information | when subscribed to aircraft beacons, AircraftDescritor is given in a callback (see: ogn-client's [AircraftBeaconListener](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/AircraftBeaconListener.java) for details) |
+| [AircraftDescriptorProvider](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/descriptor/AircraftDescriptorProvider.java) | interface which all aircraft descriptor providers must implement |  |
 
 #### AircraftType and AddressType
 
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | class or interface | description | additional info | | --- | --- | --- | | [AircraftType](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftType.java) | defines all possible aircraft types handled by the system. The definitions are taken from FLARM spec. |  | | [AddressType](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AddressType.java) | defines types of hardware addresses supported by OGN | if type is "OGN", it means a packet originates from a OGN tracker | |
+| class or interface | description | additional info |
+| --- | --- | --- |
+| [AircraftType](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftType.java) | defines all possible aircraft types handled by the system. The definitions are taken from FLARM spec. |  |
+| [AddressType](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AddressType.java) | defines types of hardware addresses supported by OGN | if type is "OGN", it means a packet originates from a OGN tracker |
 
 #### Aircraft Descriptor providers
 
 The "core" aircraft beacons do not carry any "descriptive" information about an aircraft, such as e.g. it's registration or competition number. By using descriptor providers you can easily get link these static information to each aircraft beacon received.
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| | class or interface | description | additional info | | --- | --- | --- | | [FileDbDescriptorProvider](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/FileDbDescriptorProvider.java) | This AircraftDescriptorProvider resolves AircraftDescriptors from different file databases, e.g. FlarmNetdepricated or OGN db | for an example of how different types of descriptor providers (ONG, FlarmNet..) are created and used, refer to [OgnDemoAircraftBeaconsClient2](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/demo/OgnDemoAircraftBeaconsClient2.java) | |
+| class or interface | description | additional info |
+| --- | --- | --- |
+| [FileDbDescriptorProvider](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/FileDbDescriptorProvider.java) | This AircraftDescriptorProvider resolves AircraftDescriptors from different file databases, e.g. FlarmNetdepricated or OGN db | for an example of how different types of descriptor providers (ONG, FlarmNet..) are created and used, refer to [OgnDemoAircraftBeaconsClient2](https://github.com/wbuczak/ogn-client-java/blob/master/src/main/java/org/ogn/client/demo/OgnDemoAircraftBeaconsClient2.java) |
 
 #### Other classes
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | class or interface | description | additional info | | --- | --- | --- | | [IgcLogger](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/igc/IgcLogger.java) | The Igc logger creates IGC logs. It can work in sync or async (non-blocking) mode |  | | [FlarmNetDb](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/flarmnet/FlarmNetDb.java) | Handles FlarmNet db. Flarmnet data can be loaded remotely (e.g. directly from flarmnet) or from a local flarmnet db. file and is kept in the internal cache. Every time refresh() is called the cache is updated. This class is thread-safe! | **Depricated**: Please use OgnDb instead | | [OgnDb](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/ogn/OgnDb.java) | Handles OGN db. OGN data can be loaded remotely (e.g. directly from ogn server) or from a local db file. file and is kept in the internal cache. Every time refresh() is called the cache is updated. This class is thread-safe! |  | |
+| class or interface | description | additional info |
+| --- | --- | --- |
+| [IgcLogger](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/igc/IgcLogger.java) | The Igc logger creates IGC logs. It can work in sync or async (non-blocking) mode |  |
+| [FlarmNetDb](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/flarmnet/FlarmNetDb.java) | Handles FlarmNet db. Flarmnet data can be loaded remotely (e.g. directly from flarmnet) or from a local flarmnet db. file and is kept in the internal cache. Every time refresh() is called the cache is updated. This class is thread-safe! | **Depricated**: Please use OgnDb instead |
+| [OgnDb](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/db/ogn/OgnDb.java) | Handles OGN db. OGN data can be loaded remotely (e.g. directly from ogn server) or from a local db file. file and is kept in the internal cache. Every time refresh() is called the cache is updated. This class is thread-safe! |  |
 
 #### Utility classes
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | class or interface | description | additional info | | --- | --- | --- | | [AprsUtils](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/AprsUtils.java) | utility methods handy when decoding OGN APRS messages |  | | [JsonUtils](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/JsonUtils.java) | serialization/deserialization to/from JSON |  | | [StringUtils](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/StringUtils.java) | utility methods converting ASCII to HEX (and vice verca), generating md5 hashes etc.. |  | | [Version](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/Version.java) | conversion of version strings in X.Y.Z format to numeric representation and vice versa |  | |
+| class or interface | description | additional info |
+| --- | --- | --- |
+| [AprsUtils](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/AprsUtils.java) | utility methods handy when decoding OGN APRS messages |  |
+| [JsonUtils](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/JsonUtils.java) | serialization/deserialization to/from JSON |  |
+| [StringUtils](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/StringUtils.java) | utility methods converting ASCII to HEX (and vice verca), generating md5 hashes etc.. |  |
+| [Version](https://github.com/wbuczak/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/utils/Version.java) | conversion of version strings in X.Y.Z format to numeric representation and vice versa |  |
 
 
 ## Ogndemoaircraftbeaconsclient Output

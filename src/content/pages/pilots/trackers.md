@@ -109,9 +109,12 @@ That construction is now obsolete for most users who simply want a functional OG
 
 Yes. Some community members and companies have offered ready-made OGN trackers. Availability, supported protocols, firmware features and certification status can change, so contact the supplier directly before buying or installing a device.
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | Supplier or project | Notes | | --- | --- | | [ibisek.com / OGN Cube](https://ogn.ibisek.com/index.php/en) | Ready-made OGN Cube tracker family; check current availability. | | [Soartronic](http://www.soartronic.net/) | Historical supplier link; verify current availability. | | [Avionix Engineering OGN/IGC Tracker](https://www.avionix-shop.eu/product/14989635/ogn-igc-tracker) | Commercial tracker; check current product page and stock status. | | *Please add your site/contact here if you are offering ready-to-buy OGN Trackers* |  | |
+| Supplier or project | Notes |
+| --- | --- |
+| [ibisek.com / OGN Cube](https://ogn.ibisek.com/index.php/en) | Ready-made OGN Cube tracker family; check current availability. |
+| [Soartronic](http://www.soartronic.net/) | Historical supplier link; verify current availability. |
+| [Avionix Engineering OGN/IGC Tracker](https://www.avionix-shop.eu/product/14989635/ogn-igc-tracker) | Commercial tracker; check current product page and stock status. |
+| *Please add your site/contact here if you are offering ready-to-buy OGN Trackers* |  |
 
 # A bit of history
 

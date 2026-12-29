@@ -642,6 +642,18 @@ The ESP32 modules appear to have cheap crystals which need correcting. This far 
 
 # References
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| |  |  | | --- | --- | | Referenced: | <http://esp32.net> | | Pinout | <http://esp32.net/images/Heltec/WIFI-LoRa-32/Heltec_WIFI-LoRa-32_DiagramPinoutFromTop.jpg>  <http://esp32.net/images/Heltec/WIFI-LoRa-32/Heltec_WIFI-LoRa-32_DiagramPinoutFromBottom.jpg> | | Arduino code | <https://robotzero.one/heltec-wifi-lora-32> | | ESP32 API | <https://esp-idf.readthedocs.io/en/latest/api-reference/index.html> | | UART example | <https://github.com/espressif/esp-idf/blob/f4009b94dca9d17b909e1094d6e3d7dbb75d52c0/examples/peripherals/uart_echo> | | SPI example | <https://github.com/espressif/esp-idf/tree/f4009b94dca9d17b909e1094d6e3d7dbb75d52c0/examples/peripherals/spi_master> | | I2C example | <https://github.com/espressif/esp-idf/tree/f4009b94dca9d17b909e1094d6e3d7dbb75d52c0/examples/peripherals/i2c> | | OLED driver | <https://github.com/olikraus/u8g2/tree/master/csrc> | | OLED datasheet | <https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf> | | OLED example | <https://github.com/yanbe/ssd1306-esp-idf-i2c> | | OLED article | <http://robotcantalk.blogspot.co.uk/2015/03/interfacing-arduino-with-ssd1306-driven.html> | | GPS GN-801 pic | <https://ae01.alicdn.com/kf/HTB1TQFZnnTI8KJjSsphq6AFppXat.jpg> | | Heltec WiFi LoRa 32 (V2) | <https://heltec.org/project/wifi-lora-32/> | |
+|  |  |
+| --- | --- |
+| Referenced: | <http://esp32.net> |
+| Pinout | <http://esp32.net/images/Heltec/WIFI-LoRa-32/Heltec_WIFI-LoRa-32_DiagramPinoutFromTop.jpg>  <http://esp32.net/images/Heltec/WIFI-LoRa-32/Heltec_WIFI-LoRa-32_DiagramPinoutFromBottom.jpg> |
+| Arduino code | <https://robotzero.one/heltec-wifi-lora-32> |
+| ESP32 API | <https://esp-idf.readthedocs.io/en/latest/api-reference/index.html> |
+| UART example | <https://github.com/espressif/esp-idf/blob/f4009b94dca9d17b909e1094d6e3d7dbb75d52c0/examples/peripherals/uart_echo> |
+| SPI example | <https://github.com/espressif/esp-idf/tree/f4009b94dca9d17b909e1094d6e3d7dbb75d52c0/examples/peripherals/spi_master> |
+| I2C example | <https://github.com/espressif/esp-idf/tree/f4009b94dca9d17b909e1094d6e3d7dbb75d52c0/examples/peripherals/i2c> |
+| OLED driver | <https://github.com/olikraus/u8g2/tree/master/csrc> |
+| OLED datasheet | <https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf> |
+| OLED example | <https://github.com/yanbe/ssd1306-esp-idf-i2c> |
+| OLED article | <http://robotcantalk.blogspot.co.uk/2015/03/interfacing-arduino-with-ssd1306-driven.html> |
+| GPS GN-801 pic | <https://ae01.alicdn.com/kf/HTB1TQFZnnTI8KJjSsphq6AFppXat.jpg> |
+| Heltec WiFi LoRa 32 (V2) | <https://heltec.org/project/wifi-lora-32/> |

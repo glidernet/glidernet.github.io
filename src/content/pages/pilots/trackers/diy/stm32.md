@@ -31,9 +31,22 @@ The box, the battery, the antenna, the charging circuit, etc. are all elements w
 
 The core elements required to construct DYI OGN tracker are:
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | element | type | where to buy it | comments | | --- | --- | --- | --- | | main CPU | STM32F103C8T6 development board | e.g. [vcc-gnd.taobao.com](http://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-6273763141.9.uIWeai&id=41307177488) [ebay](http://www.ebay.com/itm/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino-DHUS-/321569700934?pt=LH_DefaultDomain_0&hash=item4adf0c3c46) [aliexpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino/32278016818.html) | this STM32 board has low-drop voltage regulator and can run from a Li-Ion cell or USB 5V power. At 3V it still runs, at 2.7V the VK16u6 GPS gives up. | | RF transceiver | RFM69W or RFM69HW | e.g. [HOPERF](http://www.hoperf.com/rf/fsk_module/RFM69W.htm) [ebay](http://www.ebay.com/itm/RFM69HW-868Mhz-20dBm-HopeRF-Wireless-Transceiver-RFM69HW-868S2-/171567167962?pt=LH_DefaultDomain_0&hash=item27f23339da) [aliexpress](http://www.aliexpress.com/item/4pcs-lot-RFM69HW-20dBm-RF-433-868-915MHZ/32266200227.html) | make sure to get the 868MHz version, worth getting several on aliexpress with free shipping | | SMA-female socket with pigtail | SMA female socket | e.g. [aliexpress](http://www.aliexpress.com/item/20PCS-SMA-female-pigtail-cable-with-20CM-RG316-cable-Modified-the-router-cable-DIY-free-shipping/1069120875.html) | this one has a very hard coax, you might find a softer one. Beware of existence or reverse-polarity SMA (RP-SMA very popular and used for 2.4GHz wireless networks) - if you decide to go for reverse-polarity match your antenna to have the right connector too. | | antenna with SMA-male connector | SMA male plug | e.g. [ebay](http://www.ebay.com/itm/868Mhz-antenna-module-aerial-2dbi-Omni-direction-SMA-male-straight-OMNI-10cm-NEW-/271735275007?pt=LH_DefaultDomain_0&hash=item3f44af3dff) [aliexpress](http://www.aliexpress.com/item/5pcs-SW868-ZT100-Straight-Rod-Antenna-For-Wireless-RF-Module-in-Different-Frequency-433-470-868/1690205167.html) | any 1/4 wave or dipol (better but longer !) for 868MHz or 900MHz should do. Beware of reverse polarity SMA - see above. If you use 1/4 wave it is worth to install the correct counter-weight inside the tracker box made of e.g. a strip of copper foil | | GPS | VK16u6 | e.g. from [ebay](http://www.ebay.com/itm/VK16U6-ublox-GPS-Tracking-Module-w-4mm-Ceramic-Antenna-TTL-Output-gi-/281552760997?pt=LH_DefaultDomain_0&hash=item418dda30a5) [aliexpress](http://www.aliexpress.com/item/2PCS-lot-Ublox-GPS-Module-with-Antenna-TTL-Signal-Output-VK16U6/32274683158.html) | any GPS with TTL UART and PPS output should do, for example VK2828U7G5LF appears as good and takes less power | | battery | 18650 Li-Ion cell | e.g. [aliexpress](http://www.aliexpress.com/item/4pcs-lot-3-7V-2600mAh-Original-18650-rechargeable-Battery-For-Samsung-Wholesale-safe-batteries-Industrial-use/2043085441.html) or take apart an old laptop battery pack | any other Li-Ion battery will do or run it off USB power. Beware of several fake offers for 18650 cells on the on-line sites: they claim capacity up to 10000mAh but don't often reach 100mAh. If you get a 2200mAh or 2600mAh battery it should last more than 20 hours as the tracker takes at most 90mAh. | | battery holder | for 18650 cell | e.g. [aliexpress](http://www.aliexpress.com/item/Free-shipping-New-10Pcs-lot-Plastic-Battery-Storage-Case-Box-Holder-for-1-x-18650-Black/1596095866.html) | you don't need it if you get a battery with soldering leads | | charging circuit | for single cell | e.g. [ebay](http://www.ebay.com/itm/Hot-Durable-Rechargeable-Li-ion-Battery-Charger-1pcs-Board-Charger-Module-CASP-/161450307403?pt=LH_DefaultDomain_2&hash=item2597302f4b) or better [ebay](http://www.ebay.com/itm/5V-Micro-USB-1A-18650-Lithium-Battery-Charging-Board-Charger-Module-New-DX-/271721457195?pt=LH_DefaultDomain_0&hash=item3f43dc662b) | if you can get the one with undervoltage protection | | plastic project box (black) | 100x60x25mm | e.g. [this one](http://www.banggood.com/Black-Plastic-Electronic-Box-Instrument-Case-100x60x25mm-p-948108.html) or from [ebay](http://www.ebay.com/itm/5-Pcs-DIY-Plastic-Electronic-Project-Box-Enclosure-Instrument-Case-100x60x25mm-/291237004832?pt=LH_DefaultDomain_0&hash=item43cf140620) | if you run it off external supply the box can be smaller | | 2 ferrite cores | T50-26 13 x 7 x 5mm | e.g. [aliexpress](http://www.aliexpress.com/item/Lot-2-13mm-x-7mm-x-5mm-Iron-Core-Power-Inductor-Ferrite-Rings-Toroid-Color-Yellow/792905491.html) | not sure this is the best, any EMI core should do | | 1 LED diode | blue, 5mm |  | blue LEDs seem to take least current. one needs also 470ohm resistor in series | | buzzer/speaker |  | e.g. [ebay](http://www.ebay.com/itm/10pcs-Alarm-Buzzer-Speaker-for-Motherboard-PC-Interanal-BIOS-Mini-Onboard-Case-/131458259522?pt=LH_DefaultDomain_0&hash=item1e9b85da42) | this one is rather soft, thus you may find a louder one | | 1 ON/OFF switch | Mini toggle SPDT | e.g. [ebay](http://www.ebay.com/itm/Blue-Mini-6-Pins-Toggle-On-On-Switch-AC-120V-For-Fender-Guitar-Useful-/111624235328?pt=LH_DefaultDomain_2&hash=item19fd52a940) | or any other switch that fits | | adhesive copper foil tape |  | e.g. [ebay](http://www.ebay.co.uk/itm/50mmx1m-Copper-Foil-Tape-Pedal-Single-Sided-Adhesive-EMI-Shielding-MFR-/261362221692?pt=LH_DefaultDomain_3&hash=item3cda67027c) | used to create antenna counter-weight inside the tracker box | |
+| element | type | where to buy it | comments |
+| --- | --- | --- | --- |
+| main CPU | STM32F103C8T6 development board | e.g. [vcc-gnd.taobao.com](http://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-6273763141.9.uIWeai&id=41307177488) [ebay](http://www.ebay.com/itm/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino-DHUS-/321569700934?pt=LH_DefaultDomain_0&hash=item4adf0c3c46) [aliexpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino/32278016818.html) | this STM32 board has low-drop voltage regulator and can run from a Li-Ion cell or USB 5V power. At 3V it still runs, at 2.7V the VK16u6 GPS gives up. |
+| RF transceiver | RFM69W or RFM69HW | e.g. [HOPERF](http://www.hoperf.com/rf/fsk_module/RFM69W.htm) [ebay](http://www.ebay.com/itm/RFM69HW-868Mhz-20dBm-HopeRF-Wireless-Transceiver-RFM69HW-868S2-/171567167962?pt=LH_DefaultDomain_0&hash=item27f23339da) [aliexpress](http://www.aliexpress.com/item/4pcs-lot-RFM69HW-20dBm-RF-433-868-915MHZ/32266200227.html) | make sure to get the 868MHz version, worth getting several on aliexpress with free shipping |
+| SMA-female socket with pigtail | SMA female socket | e.g. [aliexpress](http://www.aliexpress.com/item/20PCS-SMA-female-pigtail-cable-with-20CM-RG316-cable-Modified-the-router-cable-DIY-free-shipping/1069120875.html) | this one has a very hard coax, you might find a softer one. Beware of existence or reverse-polarity SMA (RP-SMA very popular and used for 2.4GHz wireless networks) - if you decide to go for reverse-polarity match your antenna to have the right connector too. |
+| antenna with SMA-male connector | SMA male plug | e.g. [ebay](http://www.ebay.com/itm/868Mhz-antenna-module-aerial-2dbi-Omni-direction-SMA-male-straight-OMNI-10cm-NEW-/271735275007?pt=LH_DefaultDomain_0&hash=item3f44af3dff) [aliexpress](http://www.aliexpress.com/item/5pcs-SW868-ZT100-Straight-Rod-Antenna-For-Wireless-RF-Module-in-Different-Frequency-433-470-868/1690205167.html) | any 1/4 wave or dipol (better but longer !) for 868MHz or 900MHz should do. Beware of reverse polarity SMA - see above. If you use 1/4 wave it is worth to install the correct counter-weight inside the tracker box made of e.g. a strip of copper foil |
+| GPS | VK16u6 | e.g. from [ebay](http://www.ebay.com/itm/VK16U6-ublox-GPS-Tracking-Module-w-4mm-Ceramic-Antenna-TTL-Output-gi-/281552760997?pt=LH_DefaultDomain_0&hash=item418dda30a5) [aliexpress](http://www.aliexpress.com/item/2PCS-lot-Ublox-GPS-Module-with-Antenna-TTL-Signal-Output-VK16U6/32274683158.html) | any GPS with TTL UART and PPS output should do, for example VK2828U7G5LF appears as good and takes less power |
+| battery | 18650 Li-Ion cell | e.g. [aliexpress](http://www.aliexpress.com/item/4pcs-lot-3-7V-2600mAh-Original-18650-rechargeable-Battery-For-Samsung-Wholesale-safe-batteries-Industrial-use/2043085441.html) or take apart an old laptop battery pack | any other Li-Ion battery will do or run it off USB power. Beware of several fake offers for 18650 cells on the on-line sites: they claim capacity up to 10000mAh but don't often reach 100mAh. If you get a 2200mAh or 2600mAh battery it should last more than 20 hours as the tracker takes at most 90mAh. |
+| battery holder | for 18650 cell | e.g. [aliexpress](http://www.aliexpress.com/item/Free-shipping-New-10Pcs-lot-Plastic-Battery-Storage-Case-Box-Holder-for-1-x-18650-Black/1596095866.html) | you don't need it if you get a battery with soldering leads |
+| charging circuit | for single cell | e.g. [ebay](http://www.ebay.com/itm/Hot-Durable-Rechargeable-Li-ion-Battery-Charger-1pcs-Board-Charger-Module-CASP-/161450307403?pt=LH_DefaultDomain_2&hash=item2597302f4b) or better [ebay](http://www.ebay.com/itm/5V-Micro-USB-1A-18650-Lithium-Battery-Charging-Board-Charger-Module-New-DX-/271721457195?pt=LH_DefaultDomain_0&hash=item3f43dc662b) | if you can get the one with undervoltage protection |
+| plastic project box (black) | 100x60x25mm | e.g. [this one](http://www.banggood.com/Black-Plastic-Electronic-Box-Instrument-Case-100x60x25mm-p-948108.html) or from [ebay](http://www.ebay.com/itm/5-Pcs-DIY-Plastic-Electronic-Project-Box-Enclosure-Instrument-Case-100x60x25mm-/291237004832?pt=LH_DefaultDomain_0&hash=item43cf140620) | if you run it off external supply the box can be smaller |
+| 2 ferrite cores | T50-26 13 x 7 x 5mm | e.g. [aliexpress](http://www.aliexpress.com/item/Lot-2-13mm-x-7mm-x-5mm-Iron-Core-Power-Inductor-Ferrite-Rings-Toroid-Color-Yellow/792905491.html) | not sure this is the best, any EMI core should do |
+| 1 LED diode | blue, 5mm |  | blue LEDs seem to take least current. one needs also 470ohm resistor in series |
+| buzzer/speaker |  | e.g. [ebay](http://www.ebay.com/itm/10pcs-Alarm-Buzzer-Speaker-for-Motherboard-PC-Interanal-BIOS-Mini-Onboard-Case-/131458259522?pt=LH_DefaultDomain_0&hash=item1e9b85da42) | this one is rather soft, thus you may find a louder one |
+| 1 ON/OFF switch | Mini toggle SPDT | e.g. [ebay](http://www.ebay.com/itm/Blue-Mini-6-Pins-Toggle-On-On-Switch-AC-120V-For-Fender-Guitar-Useful-/111624235328?pt=LH_DefaultDomain_2&hash=item19fd52a940) | or any other switch that fits |
+| adhesive copper foil tape |  | e.g. [ebay](http://www.ebay.co.uk/itm/50mmx1m-Copper-Foil-Tape-Pedal-Single-Sided-Adhesive-EMI-Shielding-MFR-/261362221692?pt=LH_DefaultDomain_3&hash=item3cda67027c) | used to create antenna counter-weight inside the tracker box |
 
 All these can be purchased on e-bay or other online sites for **total of $25**
 
@@ -41,9 +54,12 @@ Note for the RF modules: RFM69W can go up to +13dBm, while RFM69HW up to +20dBm 
 
 **Auxiliary parts**: not part of the tracker itself but very useful for programming, testing and development
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | part | type | where to buy it | comments | | --- | --- | --- | --- | | ST-Link V2 | - | e.g. [ebay](http://www.ebay.com/itm/NEW-Mini-ST-Link-V2-stlink-Emulator-Downloader-STM8-STM32-With-Metal-Shell-/271699556039?pt=LH_DefaultDomain_0&hash=item3f428e36c7) | optional for quick STM32 programming, but can be done without through the serial port. Beware, that there are several variants of ST-Link available and they look the same but have different pinout (!) thus don't simply copy the wiring from another model, but check the pin description on the device. Beware of 3.3V and 5V issue - always choose 3.3V, never 5V ! | | USB-TTL UART | CP2102, FT232 | e.g. [ebay](http://www.ebay.com/itm/6Pin-USB-2-0-to-TTL-UART-Module-Serial-Converter-CP2102-STC-PRGMR-Replace-FT232-/181645079290?pt=LH_DefaultDomain_0&hash=item2a4ae3f2fa) | optional for programming the STM32, talking to the tracker on the console port, test the GPS. Avoid the PL2303: the Windows driver is very unstable, although it works fine with Linux | | Logic analyzer | - | e.g. [ebay](http://www.ebay.com/itm/New-USB-Logic-Analyzer-Device-Set-USB-Cable-24MHz-8CH-24MHz-for-ARM-FPGA-/111540669744?pt=LH_DefaultDomain_2&hash=item19f8578d30) | for experts: debugging, watching the timing | | Jumper wire |  | e.g. [ebay](http://www.ebay.com/itm/40pcs-10cm-1p-1p-female-to-Female-jumper-wire-Dupont-cable-/121247597807?pt=LH_DefaultDomain_0&hash=item1c3aeb84ef) | for quick test wiring. ST-Link and USB-UART may have this included, but if not, you are going to need this | |
+| part | type | where to buy it | comments |
+| --- | --- | --- | --- |
+| ST-Link V2 | - | e.g. [ebay](http://www.ebay.com/itm/NEW-Mini-ST-Link-V2-stlink-Emulator-Downloader-STM8-STM32-With-Metal-Shell-/271699556039?pt=LH_DefaultDomain_0&hash=item3f428e36c7) | optional for quick STM32 programming, but can be done without through the serial port. Beware, that there are several variants of ST-Link available and they look the same but have different pinout (!) thus don't simply copy the wiring from another model, but check the pin description on the device. Beware of 3.3V and 5V issue - always choose 3.3V, never 5V ! |
+| USB-TTL UART | CP2102, FT232 | e.g. [ebay](http://www.ebay.com/itm/6Pin-USB-2-0-to-TTL-UART-Module-Serial-Converter-CP2102-STC-PRGMR-Replace-FT232-/181645079290?pt=LH_DefaultDomain_0&hash=item2a4ae3f2fa) | optional for programming the STM32, talking to the tracker on the console port, test the GPS. Avoid the PL2303: the Windows driver is very unstable, although it works fine with Linux |
+| Logic analyzer | - | e.g. [ebay](http://www.ebay.com/itm/New-USB-Logic-Analyzer-Device-Set-USB-Cable-24MHz-8CH-24MHz-for-ARM-FPGA-/111540669744?pt=LH_DefaultDomain_2&hash=item19f8578d30) | for experts: debugging, watching the timing |
+| Jumper wire |  | e.g. [ebay](http://www.ebay.com/itm/40pcs-10cm-1p-1p-female-to-Female-jumper-wire-Dupont-cable-/121247597807?pt=LH_DefaultDomain_0&hash=item1c3aeb84ef) | for quick test wiring. ST-Link and USB-UART may have this included, but if not, you are going to need this |
 
 I recommend getting both the ST-Link programmer and the USB-UART. Especially if you are a programmer, the cycle: change the code, reload, see the effect is much quicker when you work with the ST-Link. Otherwise you need to start/stop the serial terminal, switch the jumpers for every cycle.
 
@@ -73,9 +89,17 @@ STM32 CPU: power it up through its USB and then red LED should come up, while bl
 
 Wire the RF module, use short pieces of cables to connect to STM32:
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | STM32 pin | RFM69(H)W pin | function | signal direction | | --- | --- | --- | --- | | 3.3V | 3.3V | power | LDO -> RF chip | | G | GND | common ground |  | | A4 | NSS | SPI select | CPU -> RF chip | | A5 | SCK | SPI clock | CPU -> RF chip | | A6 | MISO | SPI MISO | RF chip -> CPU | | A7 | MOSI | SPI MOSI | CPU-> RF chip | | B5 | RESET | chip reset | CPU -> RF chip | | B4 | DIO0 | interrupt request | RF chip -> CPU | | B3 | DIO4 | aux. status | RF chip -> CPU | |
+| STM32 pin | RFM69(H)W pin | function | signal direction |
+| --- | --- | --- | --- |
+| 3.3V | 3.3V | power | LDO -> RF chip |
+| G | GND | common ground |  |
+| A4 | NSS | SPI select | CPU -> RF chip |
+| A5 | SCK | SPI clock | CPU -> RF chip |
+| A6 | MISO | SPI MISO | RF chip -> CPU |
+| A7 | MOSI | SPI MOSI | CPU-> RF chip |
+| B5 | RESET | chip reset | CPU -> RF chip |
+| B4 | DIO0 | interrupt request | RF chip -> CPU |
+| B3 | DIO4 | aux. status | RF chip -> CPU |
 
 ![RF-wiring-cables.JPG](/images/wiki/stm32-ogn-tracker/RF-wiring-cables.JPG)  
 *Preparation of the cables*
@@ -114,9 +138,14 @@ Possibly the most difficult part, because of the fine pitch of the RF module. Us
 
 Wire the GPS to the CPU+RF according to the following list:
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | STM32 pin | GPS wire | Function | Comments | | --- | --- | --- | --- | | 5V | red | VCC - power for the GPS | Battery connects here too | | G | black | GND - common ground |  | | A3 | blue | RxD - serial data GPS -> CPU |  | | A2 | green | TxD - serial data: CPU -> GPS |  | | A1 | white | PPS - timing pulse: GPS -> CPU |  | | A0 | yellow | enable/shutdown the GPS (to save power) | not used at this time | |
+| STM32 pin | GPS wire | Function | Comments |
+| --- | --- | --- | --- |
+| 5V | red | VCC - power for the GPS | Battery connects here too |
+| G | black | GND - common ground |  |
+| A3 | blue | RxD - serial data GPS -> CPU |  |
+| A2 | green | TxD - serial data: CPU -> GPS |  |
+| A1 | white | PPS - timing pulse: GPS -> CPU |  |
+| A0 | yellow | enable/shutdown the GPS (to save power) | not used at this time |
 
 |  |  |
 | --- | --- |
@@ -155,9 +184,10 @@ To download the code with the ST-Link: [ST-Link utility software](http://www.st.
 
 If you have trouble compiling, here are the .bin or .hex files to download to the STM32:
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | RF module | binary file | hex file | comment | | --- | --- | --- | --- | | RFM69W | diy-tracker\_W.bin | diy-tracker\_W.hex | +13dB tx power | | RFM69HW | diy-tracker\_HW.bin | diy-tracker\_HW.hex | +14dB tx power | |
+| RF module | binary file | hex file | comment |
+| --- | --- | --- | --- |
+| RFM69W | diy-tracker\_W.bin | diy-tracker\_W.hex | +13dB tx power |
+| RFM69HW | diy-tracker\_HW.bin | diy-tracker\_HW.hex | +14dB tx power |
 
 ## Beta release of a major rewrite
 
@@ -200,15 +230,19 @@ Now your bluetooth module is configured for 115200bps on the serial port - same 
 
 Other useful configuration commands are:
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| | command | function | | --- | --- | | AT+PINxxxx | set pin: for pairing with this device | | AT+NAMExxx | set name to xxx: for identifying this device | |
+| command | function |
+| --- | --- |
+| AT+PINxxxx | set pin: for pairing with this device |
+| AT+NAMExxx | set name to xxx: for identifying this device |
 
 ### Connections
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | STM32 pin | HC-06 pin | function | | --- | --- | --- | | PA10 | TXD | serial data: Bluetooth -> STM32 | | PA9 | RXD | serial data: STM32 -> Bluetooth | | G | GND | common ground | | 3.3 | VCC | power supply 3.3V | |
+| STM32 pin | HC-06 pin | function |
+| --- | --- | --- |
+| PA10 | TXD | serial data: Bluetooth -> STM32 |
+| PA9 | RXD | serial data: STM32 -> Bluetooth |
+| G | GND | common ground |
+| 3.3 | VCC | power supply 3.3V |
 
 ### Usage
 
@@ -230,9 +264,14 @@ yes, you can connect an microSD card to the STM32, using the SPI interface. This
 
 ### Connections
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | STM32 pin | SD adapter pin | function | | --- | --- | --- | | PB14 | MISO | serial data: STM32 <- SD | | PB15 | MOSI | serial data: STM32 -> SD | | PB13 | CLK | serial clock: STM32 -> SD | | PB12 | CS | select signal: STM32 -> SD | | G | GND | common ground | | 3.3 | VCC | power supply 3.3V | |
+| STM32 pin | SD adapter pin | function |
+| --- | --- | --- |
+| PB14 | MISO | serial data: STM32 <- SD |
+| PB15 | MOSI | serial data: STM32 -> SD |
+| PB13 | CLK | serial clock: STM32 -> SD |
+| PB12 | CS | select signal: STM32 -> SD |
+| G | GND | common ground |
+| 3.3 | VCC | power supply 3.3V |
 
 ## BMP180 pressure sensor
 
@@ -242,9 +281,13 @@ is done and reading pressure and temperature works.
 
 ### Connections
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| |  |  |  |  | | --- | --- | --- | --- | | STM32 pin | SD adapter pin | function |  | | PB7 | SDA | serial data: STM32 <-> BMP180 | 10K pull-up to +3.3V | | PB6 | SCL | serial clock: STM32 <-> BMP180 | 10K pull-up to +3.3V | | G | GND | common ground |  | | 3.3 | VCC | power supply 3.3V |  | |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| STM32 pin | SD adapter pin | function |  |
+| PB7 | SDA | serial data: STM32 <-> BMP180 | 10K pull-up to +3.3V |
+| PB6 | SCL | serial clock: STM32 <-> BMP180 | 10K pull-up to +3.3V |
+| G | GND | common ground |  |
+| 3.3 | VCC | power supply 3.3V |  |
 
 ## Potentiometer
 
