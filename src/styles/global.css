@@ -221,16 +221,21 @@ a:hover {
 .breadcrumb {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.35rem;
   color: var(--muted);
   font-size: 0.92rem;
   margin: 0 0 1rem;
 }
 
-.breadcrumb a {
+.breadcrumb a,
+.breadcrumb span {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+}
+
+.breadcrumb a {
   color: var(--muted);
 }
 
