@@ -19,7 +19,7 @@ breadcrumb:
 
 ## Install Operating System
 
-1. Download the latest Lite version of [Raspian](https://www.raspberrypi.org/downloads/raspbian/) (the full desktop is not needed).
+1. Download the latest Lite version of [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) (the full desktop is not needed).
 2. Follow their instructions to install onto your SD card.
 3. Put a empty file with the name ssh on the boot partition.
 4. Ensure that you can boot from it.

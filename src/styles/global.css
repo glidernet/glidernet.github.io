@@ -228,6 +228,9 @@ a:hover {
 }
 
 .breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--muted);
 }
 
@@ -360,6 +363,7 @@ code {
   display: none !important;
 }
 
+.prose :where(h2, h3)[id],
 .prose tr[id] {
   scroll-margin-top: 5.5rem;
 }
@@ -372,6 +376,13 @@ code {
   max-width: none;
   max-height: none;
   vertical-align: middle;
+}
+
+.page-wide .prose table td a[href*="range.onglide.com"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
 }
 
 .page-wide .prose table th:first-child,
