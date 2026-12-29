@@ -46,6 +46,15 @@
     "tocall": null
   },
   {
+    "name": "Flightlog",
+    "url": "https://flightlog.glidernet.org/",
+    "kind": "Website",
+    "summary": "Airfield flight log of takeoffs and landings from OGN data.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null
+  },
+  {
     "name": "Device Database",
     "url": "https://ddb.glidernet.org/",
     "kind": "Website",
