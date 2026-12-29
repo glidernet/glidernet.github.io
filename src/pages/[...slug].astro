@@ -20,8 +20,23 @@ const { Content, headings } = await render(entry);
 const wide = entry.data.layout === "receivers";
 const isReceiverIndex = entry.data.path === "/ground-stations/receivers/";
 const isReceiverCountry = entry.data.layout === "receivers";
-const showToc = entry.data.path === "/ground-stations/installation/raspberry-pi/";
-const toc = showToc ? headings.filter((heading) => heading.depth === 2) : [];
+const tocMaxDepth =
+  entry.data.path === "/about/faq/"
+    ? 3
+    : entry.data.path === "/ground-stations/installation/raspberry-pi/"
+      ? 2
+      : 0;
+const tocHeadings = tocMaxDepth
+  ? headings.filter((heading) => heading.depth >= 2 && heading.depth <= tocMaxDepth)
+  : [];
+type TocItem = { slug: string; text: string; children: TocItem[] };
+const toc: TocItem[] = [];
+for (const heading of tocHeadings) {
+  const item = { slug: heading.slug, text: heading.text, children: [] as TocItem[] };
+  if (heading.depth === 2 || toc.length === 0) toc.push(item);
+  else toc[toc.length - 1].children.push(item);
+}
+const tocNested = tocMaxDepth >= 3;
 const receiversJson = isReceiverIndex
   ? JSON.stringify(await loadReceiverIndex()).replace(/</g, "\\u003c")
   : "[]";
@@ -47,11 +62,20 @@ const receiversJson = isReceiverIndex
       </ul>
     )}
     {toc.length > 0 && (
-      <nav class="page-toc" aria-label="On this page">
+      <nav class:list={["page-toc", { "page-toc-nested": tocNested }]} aria-label="On this page">
         <p class="page-toc-title">On this page</p>
         <ol>
           {toc.map((heading) => (
-            <li><a href={`#${heading.slug}`}>{heading.text}</a></li>
+            <li>
+              <a href={`#${heading.slug}`}>{heading.text}</a>
+              {heading.children.length > 0 && (
+                <ol>
+                  {heading.children.map((child) => (
+                    <li><a href={`#${child.slug}`}>{child.text}</a></li>
+                  ))}
+                </ol>
+              )}
+            </li>
           ))}
         </ol>
       </nav>

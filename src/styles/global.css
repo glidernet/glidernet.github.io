@@ -613,6 +613,40 @@ code {
   min-height: 44px;
 }
 
+.page-toc-nested > ol > li > a {
+  font-weight: 700;
+}
+
+.page-toc-nested ol ol {
+  margin: 0 0 0.2rem;
+  padding-left: 1.15rem;
+}
+
+.page-toc-nested ol ol a {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0;
+  font-weight: 400;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .page-toc-nested {
+    padding: 0.85rem 0.85rem 0.7rem;
+  }
+
+  .page-toc-nested ol {
+    padding-left: 1.05rem;
+  }
+
+  .page-toc-nested ol ol {
+    padding-left: 0.95rem;
+  }
+}
+
 .diagram {
   margin: 0.8rem 0 1.1rem;
 }
