@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Lithuania
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [EYPR](http://ognrange.onglide.com/#EYPR) | Receiver located at Pociunai airfield. Runs on RPi 1B, ThumbNet receiver and DIY 12 elements collinear antenna. | [Photos](https://goo.gl/photos/trJqmNq6dKmKJ3gR8) [Club](http://www.pociunai.lt) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EYPR" alt="Status for EYPR" loading="lazy" /> | [Martynas](mailto:martynas.bykovas@gmail.com?subject=OGN%20receiver:%20EYPR) |

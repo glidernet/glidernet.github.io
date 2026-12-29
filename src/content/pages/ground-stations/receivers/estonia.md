@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Estonia
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [EERI](http://ognrange.onglide.com/#EERI) | [Ridali Airfield](http://www.purilend.ee/), "OSHINVOY" 868MHz 10 dBi antenna (155cm)+ "RTL2832U+R820T" dongle + RPi 3B + image by Sébastien Chaumontet | [Webcam](http://ridali.2day.ee/cam.php?cam=3&live) [Webcam2](http://ridali.2day.ee/cam.php?cam=4) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EERI" alt="Status for EERI" loading="lazy" /> | [Artjom](mailto:troitski94@gmail.com?subject=OGN%20receiver:%20EERI) |

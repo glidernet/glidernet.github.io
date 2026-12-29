@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/united-states/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [09PA](http://ognrange.onglide.com/#09PA) | Eagle Field, Port Matilda, Pennsylvania (SSA funded Receiver) |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=09PA" alt="Status for 09PA" loading="lazy" /> | [Fred Winter](mailto:Fredericwinter@earthlink.net?subject=OGN%20receiver:09PA) |
 |  | [0B7](http://ognrange.onglide.com/#0B7) | Warren-Sugarbush Airport, Warren, Vermont (SSA funded Receiver) |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=09PA" alt="Status for 09PA" loading="lazy" /> | [Carl Johnson](mailto:cjohnson@alum.mit.edu?subject=OGN%20receiver:0B7) |

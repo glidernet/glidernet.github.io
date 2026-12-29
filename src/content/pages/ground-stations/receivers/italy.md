@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Italy
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [BELG](http://ognrange.onglide.com/#BELG) | Raspberry PI B, 16 el. collinear home made antenna on the roof 20m high ,cavity filter cause a telecom tower nearby,Uputronics preampli ,RTL-SDR dongle,wifi connection from the roof to router |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=BELG" alt="Status for BELG" loading="lazy" /> | [Luigi](mailto:gl.bonifacini@gmail.com?subject=OGN%20receiver:BELG) |
 |  | [Chavalats](http://ognrange.onglide.com/#Chavalats) | Receiver on top of the Piz Chavalatsch at amateur radio repeater IR3EB. [Installation](http://drc.bz/wordpress/standort-chavalatsch-ir3eb-sommereinsatz/) | [Shelter](https://sentres-cdn2-456069.c.cdn77.org/photos/52247/slider_large/sul-piz-chavalatsch-trekking--prato-allo-stelvio-val-venosta-alto-adige.jpg) [Mast](http://drc.bz/wordpress/wp-content/uploads/2016/08/02.jpg) [Webcam](https://www.foto-webcam.eu/webcam/chavalatsch/current/400.jpg) [WebcamHD](https://www.foto-webcam.eu/webcam/chavalatsch/current/1920.jpg) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Chavalats" alt="Status for Chavalats" loading="lazy" /> | [OGNKDF](mailto:ognkdf@gmx.de?subject=OGN%20receiver:%20Chavalats) |

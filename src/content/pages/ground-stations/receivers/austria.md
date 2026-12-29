@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/austria/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LOAA](http://ognrange.onglide.com/#LOAA) | Receiver located at the airfield Ottenschlag. [LOAA Union Segelflieger](http://www.flugplatz-ottenschlag.at/index.php/) | [Webcam](http://www.flugplatz-ottenschlag.at/index.php/webcam) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LOAA" alt="Status for LOAA" loading="lazy" /> | [EMail](mailto:airfield_ottenschlag_LOAA@gmx.com?subject=OGN%20receiver:%20LOAA) |
@@ -87,7 +87,7 @@ breadcrumb:
 
 ## Austria
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LOAG](http://ognrange.onglide.com/#LOAG) | Receiver located at the airfield Krems-Gneixendorf (LOAG) | [Webcam of the airfield](http://intra.flugplatz-krems.at/webcam/), | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LOAG" alt="Status for LOAG" loading="lazy" /> | [Stefan](mailto:stefan.krummholz@gmail.com?subject=OGN%20receiver:%20LOAG) [LOAG](http://www.airfield-krems.eu/) |

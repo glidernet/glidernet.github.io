@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Spain
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LECD](http://ognrange.onglide.com/#LECD) | Receiver located in La Cerdanya - LECD - Spain | Photo | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LECD" alt="Status for LECD" loading="lazy" /> | [Sergi](mailto:spujol@aeroclub.es?subject=OGN%20receiver:%20LECD) |

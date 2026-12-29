@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/new-zealand/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [Alexandra](http://ognrange.onglide.com/#Alexandra) | Receiver located at Springvale, near Alexandra airport. [Central Otago Flying Club](http://www.cofc.co.nz) |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Alexandra" alt="Status for Alexandra" loading="lazy" /> |  |
 |  | [Kaimata](http://ognrange.onglide.com/#Kaimata) | Receiver located near Inglewood, New Plymouth. RPi 2, 9dBi Antenna |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Kaimata" alt="Status for Kaimata" loading="lazy" /> | [Dougal](mailto:dougal@lofty.nz?subject=OGN%20receiver:%20Kaimata) |

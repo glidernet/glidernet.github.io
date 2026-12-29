@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/switzerland/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [AbtwilSG](http://ognrange.onglide.com/#AbtwilSG) | RPi B+. RTL2832/R820T USB-Stick. Homemade-Antenne 2x Lambda/2 |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=AbtwilSG" alt="Status for AbtwilSG" loading="lazy" /> | Martin |
 |  | [Aetingen](http://ognrange.onglide.com/#Aetingen) | RPi3B+. RTL2832/R820T USB-Stick. 9dBi Antenna ab Ende Nov |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Aetingen" alt="Status for Aetingen" loading="lazy" /> | [Joerg](mailto:thurnheer@hotmail.com?subject=OGN%20receiver:Aetingen) |

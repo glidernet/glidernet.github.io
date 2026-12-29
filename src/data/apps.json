@@ -37,6 +37,15 @@
     "contactHref": "https://groups.google.com/forum/#!forum/openglidernetwork"
   },
   {
+    "name": "FlightBook",
+    "url": "https://flightbook.glidernet.org/",
+    "kind": "Website",
+    "summary": "Takeoff and landing log built from OGN traffic.",
+    "uses": true,
+    "publishes": false,
+    "tocall": null
+  },
+  {
     "name": "Device Database",
     "url": "https://ddb.glidernet.org/",
     "kind": "Website",

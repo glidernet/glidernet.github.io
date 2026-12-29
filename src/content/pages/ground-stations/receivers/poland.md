@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Poland
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [EPBA](http://ognrange.onglide.com/#EPBA) |  |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EPBA" alt="Status for EPBA" loading="lazy" /> |  |

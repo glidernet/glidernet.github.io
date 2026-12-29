@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Belgium
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [EBBT](http://ognrange.onglide.com/#EBBT) | Receiver located at Brasschaat airfield. With 9db antenna. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EBBT" alt="Status for EBBT" loading="lazy" /> | Dieter |

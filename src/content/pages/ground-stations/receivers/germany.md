@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/germany/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [Agathazel](http://ognrange.onglide.com/#Agathazel) | Agathazell glider airfield. [Luftsportverein Agathazell](http://www.agathazell.info) | [Airfield](http://www.agathazell.info/images/joomlaplates/Banner.jpg) [Antenna](http://agathazell.info/images/joomlaplates/Open-Glider-Network-Antenna-Agathazell.JPG) [Receiver](http://agathazell.info/images/joomlaplates/Open-Glider-Network-Receiver-Agathazell.jpg) [Antenna2](http://agathazell.info/images/joomlaplates/Open-Glider-Network-Antenna2-Agathazell.JPG.jpg) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Agathazel" alt="Status for Agathazel" loading="lazy" /> | [LSG Oberallgäu e.V.](mailto:1.vorstand.lsg@agathazell.info?subject=OGN%20receiver:%20Agathazel) |

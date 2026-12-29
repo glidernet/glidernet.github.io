@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Argentina
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [Cordoba](http://ognrange.onglide.com/#Cordoba) | Receiver located at the gliderfield Juarez Celman - Córdoba | Antenna | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Cordoba" alt="Status for Cordoba" loading="lazy" /> | [Edu](mailto:edtoselli@gmail.com?subject=OGN%20receiver:%20Cordoba) |

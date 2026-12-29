@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Denmark
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [EKAB](http://ognrange.onglide.com/#EKAB) | [Denmark's national gliding center](https://medlem.dsvu.dk/Arnborg/), close to Arnborg city. RPi2 + Chinese 9db ANT 10m AGL placed on top of hangar. Best Range about 170 km. | Airfield | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EKLV" alt="Status for EKLV" loading="lazy" /> | [Slaglille](mailto:msf.slaglille1@gmail-com?subject=OGN%20receiver:%20EKSL) - Peter Pawnee |

@@ -17,7 +17,7 @@ breadcrumb:
 
 ## South Africa
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [JSPotch](http://ognrange.onglide.com/#JSPotch) | Receiver located in Potchs airport at the Jonker Sailplanes factory | Photo | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=JSPotch" alt="Status for JSPotch" loading="lazy" /> | [Angel](mailto:acasado@acm.orgm?subject=OGN%20receiver:JSPotch) |
 |  | [ZAKlerk](http://ognrange.onglide.com/#ZAKlerk) | Receiver located in Stillfontain factory | Antenna.jpg) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=ZAKlerk" alt="Status for ZAKlerk" loading="lazy" /> | [Angel](mailto:acasado@acm.orgm?subject=OGN%20receiver:%20ZAKlerk) |

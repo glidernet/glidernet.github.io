@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Slovenia
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [KranjZP](http://ognrange.onglide.com/#KranjZP) | Located at Kranj. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=KranjZP" alt="Status for KranjZP" loading="lazy" /> |  |
 |  | [Kunigunda](http://ognrange.onglide.com/#KUNIGUNDA,max,all,46.22232_15.853185,9,#ff0000ff:#800000ff,) | [<http://www.s5qrp.com/>] |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Kunigunda" alt="Status for Kunigunda" loading="lazy" /> | [U.K.](mailto:uros@krasovic.com?subject=OGN%20receiver:%20Kunigunda) |

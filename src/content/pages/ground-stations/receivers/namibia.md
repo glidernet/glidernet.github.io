@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Namibia
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [FYBJ](http://ognrange.onglide.com/#FYBJ) | Receiver located at [Bitterwasser](http://bitterwasser.com/) airfield |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=FYBJ" alt="Status for FYBJ" loading="lazy" /> | [streckenflug.at](mailto:chynek@streckenflug.at?subject=OGN%20receiver:%20FYBJ) |
 |  | [FYKH](http://ognrange.onglide.com/#FYKH) | Receiver located at [Kiripotib Soaring](http://kiripotib.com/soaring/) airfield |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=FYKH" alt="Status for FYKH" loading="lazy" /> | [streckenflug.at](mailto:chynek@streckenflug.at?subject=OGN%20receiver:%20FYKH) |

@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Slovakia
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LZHL](https://range.glidernet.org/?station=LZHL) | Located at Holic airfield, 12 element DIY antenna, OrangePi Zero |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LZHL" alt="Status for LZHL" loading="lazy" /> | [Peter](mailto:om2apf@gmail.com?subject=OGN%20receiver:%20LZHL) |

@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/uk/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [Balado](http://ognrange.onglide.com/#Balado) | Development in Progress |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Balado" alt="Status for Balado" loading="lazy" /> | [Peter R](mailto:exfirepro@gmail.com?subject=OGN%20receiver:Balado) |
@@ -214,7 +214,7 @@ breadcrumb:
 
 ## United Kingdom receivers
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [Alconbury](http://ognrange.onglide.com/#Alconbury) | In Little Stukeley, 400m S of Alconbury disused airfield, Pib with Chinese antenna - antenna now mounted on roof. 3/3/15 antenna height increased by about 1.5m, (getting it clear of the roof line) hopefully to increase sensitivity in the NE & SE quadrants. More cover into East Anglia I hope! 5M coax between antenna and Pi |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Alconbury" alt="Status for Alconbury" loading="lazy" /> | [Paul Ruskin](mailto:paul@ruskin.me.uk?subject=OGN%20receiver:%20ALCONBURY) |
 |  | [Crowland](http://ognrange.onglide.com/#Crowland) | Crowland airfield. Chinese antenna |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Crowland" alt="Status for Crowland" loading="lazy" /> | [Paul Ruskin](mailto:paul@ruskin.me.uk?subject=OGN%20receiver:%20Orwell) |

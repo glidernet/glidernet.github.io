@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Canada
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [CAT1a](http://ognrange.onglide.com/#CAT1a) | Receiver located at Atwood/Coghlin Aerodrome, graciously hosted by [Coghlin Aviation](https://skyvector.com/airport/CAT1/Atwood-Coghlin-Airport). Raspberry Pi 4b, [ADSBexchange Orange R860 RTL2832U](https://www.amazon.ca/dp/B09NJWMY56), [915MHz 8dBi Omni-Directional](https://www.amazon.ca/gp/product/B09H8FKTR6/), [10m Active USB Extension Cable](https://www.amazon.ca/dp/B00KY9M6P4) | [Album](https://photos.google.com/share/AF1QipMqJNErCfWxhVSI5P3EivXSLH22t9YMSD3oT_HStm9iaS6InGMx2xSfCJtf2LGT1Q?key=WHVBRnBYMkhULUc4OUNzS2dkYnFFelN6QXVxU2x3) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=CAT1a" alt="Status for CAT1a" loading="lazy" /> | [Rob](http://avia.tion.ca/) |
 |  | [CCN4a](http://ognrange.onglide.com/#CCN4a) | Receiver located at Deleurant Airfield, Toronto Soaring. Raspberry Pi 4b, [ADSBexchange Orange R860 RTL2832U](https://www.amazon.ca/dp/B09NJWMY56), [900MHz 8dBi Omni-Directional](https://www.data-alliance.net/antenna-900mhz-8dbi-omni-directional-w-n-female-pole-mount-gsm/), [10m Active USB Extension Cable](https://www.amazon.ca/dp/B00KY9M6P4) | [Album](https://photos.app.goo.gl/uwhyPUmqyiRk9rGQ8) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=CCN4a" alt="Status for CCN4a" loading="lazy" /> | [Rob](http://avia.tion.ca/) |

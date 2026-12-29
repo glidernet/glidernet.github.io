@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/czech-republic/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LKBE](http://ognrange.onglide.com/#LKBE) | Receiver located at Benesov Airport, RPI3, 12dBi colinear antenna |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LKBE" alt="Status for LKBE" loading="lazy" /> | [Filip Malina](mailto:malina@wia.cz?subject=OGN%20receiver:LKBE) |

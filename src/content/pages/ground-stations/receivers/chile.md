@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Chile
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [PoloCL](http://ognrange.onglide.com/#PoloCL) | At ~800 m west of Vitacura airfield. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=PoloCL" alt="Status for PoloCL" loading="lazy" /> |  |

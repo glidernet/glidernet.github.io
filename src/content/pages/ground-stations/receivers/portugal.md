@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Portugal
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LPCB](http://ognrange.onglide.com/#LPCB) | Receiver at Castelo Branco |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LPCB" alt="Status for LPCB" loading="lazy" /> | [Rui Costa](mailto:OGN@ct1aic.org?subject=OGN%20receiver:%20LPCB) |

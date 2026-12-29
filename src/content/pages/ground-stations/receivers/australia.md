@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Australia
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [YARA](http://ognrange.onglide.com/#YARA) | Ararat Airfeild, hosted by [Grampians Soaring Club](https://www.grampianssoaringclub.com/), VSA - RPI3, V3, LNA4ALL, 9db Antenna] |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YARA" alt="Status for YARA" loading="lazy" /> | [Steve](mailto:ogn@techexecs.com.au?subject=OGN%20receiver:%20YARA) |

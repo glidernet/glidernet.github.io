@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/the-netherlands/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [BHstede2](http://ognrange.onglide.com/#BHstede2) | RPi3B + 9 dBi antenna at my home 500 m east of Airfield Haamstede |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=BHstede2" alt="Status for BHstede2" loading="lazy" /> | [Kees](mailto:pe1rnl@zeelandnet.nl?subject=OGN%20receiver:BHstede2) |
 |  | [BOZ](http://ognrange.onglide.com/#BOZ) | RaspberryPi 2B with 6 element homemade collinear antenna. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=BOZ" alt="Status for BOZ" loading="lazy" /> | [Johan](mailto:johandanenwbac@gmail.com?subject=OGN%20receiver:%20BOZ) |

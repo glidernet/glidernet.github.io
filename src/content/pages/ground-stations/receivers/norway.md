@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Norway
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [ENHS](http://ognrange.onglide.com/#ENHS1) | Receiver located at Mjøndalen, at 7 km of Hokksund airfield. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=ENHS1" alt="Status for ENHS1" loading="lazy" /> |  |
 |  | [ENSM](https://range.glidernet.org/#ENSM,max,all,60.8782136_11.6742711,10,#80000040:#008000ff) | Receiver located at Starmoen. [Gardermoen seilflyklubb](http://www.gsfk.no) |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=ENSM" alt="Status for ENSM" loading="lazy" /> | [Jon S](mailto:jonsletvold@gmail.%20com?subject=OGN%20rx%20Starmoen) |

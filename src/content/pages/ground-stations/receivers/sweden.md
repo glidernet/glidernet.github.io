@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/sweden/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [ESGC](http://ognrange.onglide.com/#ESGC) | Receiver located at Ålleberg airfield |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=ESGC" alt="Status for ESGC" loading="lazy" /> |  |
 |  | [ESGE](http://ognrange.onglide.com/#ESGE) | Receiver located at [Borås airfield](http://www.borasflygplats.se). [Borås segelflygklubb](http://www.bsfk.com) | [Airfield](http://www.borasflygplats.se/wp-content/uploads/2016/07/20160719_ESGE_490x337.jpg) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=ESGE" alt="Status for ESGE" loading="lazy" /> | [Kjell](mailto:kjell@flygsport.org?subject=OGN%20receiver:%20ESGE) |

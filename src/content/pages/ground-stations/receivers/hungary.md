@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Hungary
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [LHAK](http://ognrange.onglide.com/#LHAK) |  |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LHAK" alt="Status for LHAK" loading="lazy" /> |  |
 |  | [LHBD](http://ognrange.onglide.com/#LHBD) | Receiver located at ALBA AIRPORT - Börgönd, Hungary; RPI2B+ [with GPU] - R820T2 tuner - Collinear Antenna |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LHBD" alt="Status for LHBD" loading="lazy" /> | [Lorand Csamer](mailto:lorandcsamer@airportconnect.hu?subject=OGN%20receiver:LHBD) |

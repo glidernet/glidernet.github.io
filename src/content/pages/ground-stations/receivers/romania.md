@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Romania
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LRTO](http://ognrange.onglide.com/#LRTO) | Receiver located at Topoloveni Airfield <http://www.xcro.ro/aerodromul-topoloveni> | [OGN\_Topoloveni](http://www.xcro.ro/wp-content/uploads/Overview-OGN-Antenna-Topoloveni-edit-1.jpeg) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LRTO" alt="Status for LRTO" loading="lazy" /> | [Bogdan Manoiu](mailto:bmanoiu@gmail.ro?subject=OGN%20receiver:%20LRTO) |

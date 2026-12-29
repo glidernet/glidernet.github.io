@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Finland
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [EFAH](http://ognrange.onglide.com/#EFAH) | [Ahmosuo Airfield](https://lentopaikat.fi/ahmosuo-efah/), rp3 + ebay antenna | [Webcam](http://efah.kapsi.fi/picture.jpg) | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EFAH" alt="Status for EFAH" loading="lazy" /> | [Juha](mailto:haapajarvi@gmail.com?subject=OGN%20receiver:%20EFAH) |

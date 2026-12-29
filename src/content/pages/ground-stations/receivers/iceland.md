@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Iceland
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | [BISS](http://ognrange.onglide.com/#BISS) | RaspberryPi receiver located at glider field Sandskeid, 15km sout-east of Reykjavik |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=BISS" alt="Status for BISS" loading="lazy" /> | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20BISS) |
 |  | [Moso](http://ognrange.onglide.com/#Moso) | RaspberryPi receiver located in Mosfellsbaer, 12km north east of Reykjavik |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=Moso" alt="Status for Moso" loading="lazy" /> | [Kurt](mailto:eldborg@gmail.com?subject=OGN%20receiver:%20Moso) |

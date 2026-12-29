@@ -15,7 +15,7 @@ breadcrumb:
     href: "/ground-stations/receivers/france/"
 ---
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [LFAD](http://ognrange.onglide.com/#LFAD) | Aérodrome de Compiègne - Margny, Oise. [Association Compiegnoise de Vol à Voile](http://www.planeurcompiegne.fr). **Raspberry Pi en panne**. Antenne Huahong 9 dBi en attente de pose. |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=LFAD" alt="Status for LFAD" loading="lazy" /> | Romain |

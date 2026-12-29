@@ -17,7 +17,7 @@ breadcrumb:
 
 ## Serbia
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [YU1WAT](http://ognrange.onglide.com/#YU1WAT) | Home based Raspberry Pi and OGN Ver-0.3.2 ARM , Petrovac na Mlavi, RS |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YU1WAT" alt="Status for YU1WAT" loading="lazy" /> | [Vinko](mailto:username@email?subject=OGN%20receiver:APRSNAME) |
@@ -27,7 +27,7 @@ breadcrumb:
 
 [[table style="align:left"]] [[row]] [[cell class="myclass"]]  
 
-| No. | APRS name | Description | Photo | Status | Contact |
+| No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
 |  | AIRFIELDS |  |  |  |  |
 |  | [YU1WAT](http://ognrange.onglide.com/#YU1WAT) | Home based Raspberry Pi and OGN Ver-0.2.6 RPI-GPU , Petrovac na Mlavi, RS |  | <img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=YU1WAT" alt="Status for YU1WAT" loading="lazy" /> | [Vinko](mailto:username@email?subject=OGN%20receiver:APRSNAME) |
