@@ -431,6 +431,21 @@ code {
   color: var(--ink);
 }
 
+.prose tr.receiver-section th.receiver-section-label {
+  background: #f4f6f8;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.page-wide .prose table tr.receiver-section th.receiver-section-label {
+  display: table-cell;
+  white-space: normal;
+  width: auto;
+}
+
 .table-wrap {
   overflow-x: auto;
   margin: 0 0 1.2rem;
@@ -743,9 +758,27 @@ code {
     margin-bottom: 0.15rem;
   }
 
+  .prose tr.receiver-section {
+    border: 0;
+    background: transparent;
+    padding: 0;
+    margin: 0.9rem 0 0.45rem;
+  }
+
+  .prose tr.receiver-section th.receiver-section-label {
+    display: block;
+    border: 0;
+    border-radius: 8px;
+    padding: 0.45rem 0.65rem;
+  }
+
   .page-wide .prose table th:first-child,
   .page-wide .prose table td:first-child {
     display: none;
+  }
+
+  .page-wide .prose table tr.receiver-section th.receiver-section-label {
+    display: block;
   }
 
   .page-wide .prose table th:nth-child(2),

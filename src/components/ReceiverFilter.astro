@@ -58,6 +58,7 @@ const placeholder =
 
   function isSectionRow(row: HTMLTableRowElement) {
     if (isHeaderRow(row)) return false;
+    if (row.classList.contains("receiver-section")) return true;
     if (aprsName(row) && row.querySelector("a")) return false;
     const filled = [...row.children].filter((cell) => (cell.textContent || "").trim());
     return filled.length > 0 && filled.length <= 2;
