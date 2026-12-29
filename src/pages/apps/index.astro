@@ -50,7 +50,15 @@ const kinds = [...new Set(apps.map((app) => app.kind))].sort();
           <h2>
             <a href={app.guideHref || app.url} {...externalLinkAttrs(app.guideHref || app.url)}>{app.name}</a>
           </h2>
-          <p>{app.summary}</p>
+          <p>
+            {app.summary}
+            {app.logbookHref && (
+              <>
+                {" "}
+                <a href={app.logbookHref} {...externalLinkAttrs(app.logbookHref)}>Flight logbook</a>
+              </>
+            )}
+          </p>
           <p>
             <span class="badge">{app.kind}</span>
             {app.publishes ? (

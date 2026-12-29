@@ -91,8 +91,10 @@
   {
     "name": "KTrax",
     "url": "https://ktrax.kisstech.ch/ktrax",
+    "logbookHref": "https://ktrax.kisstech.ch/logbook/",
+    "searchTerms": "KTrax Logbook",
     "kind": "Website",
-    "summary": "Live tracking integrated with logbook and range analysis.",
+    "summary": "Live tracking and a flight logbook of takeoffs and landings, including launch method detection.",
     "uses": true,
     "publishes": false,
     "tocall": null,
@@ -288,18 +290,6 @@
     "contactHref": "https://github.com/XCSoar/XCSoar/discussions"
   },
   {
-    "name": "KTrax Logbook",
-    "url": "https://ktrax.kisstech.ch/logbook/",
-    "kind": "Website",
-    "summary": "Takeoffs and landings with launch method detection.",
-    "uses": true,
-    "publishes": false,
-    "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook.",
-    "contactLabel": "gewesp@gmail.com",
-    "contactHref": "mailto:gewesp@gmail.com"
-  },
-  {
     "name": "Ibisek Logbook",
     "url": "https://logbook.ibisek.com/",
     "kind": "Website",
@@ -307,7 +297,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook.",
     "contactLabel": "Ibisek logbook issues",
     "contactHref": "https://github.com/ibisek/ognLogbook/issues"
   },
@@ -319,7 +308,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a logbook.",
     "contactLabel": "support@skyhop.org",
     "contactHref": "mailto:support@skyhop.org"
   },
@@ -331,7 +319,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as an analysis tool.",
     "contactLabel": "gewesp@gmail.com",
     "contactHref": "mailto:gewesp@gmail.com"
   },
@@ -343,7 +330,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app.",
     "contactLabel": "OGN Viewer issues",
     "contactHref": "https://github.com/Meisterschueler/ogn-viewer-android/issues"
   },
@@ -355,7 +341,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app.",
     "contactLabel": "info@radar2.org",
     "contactHref": "mailto:info@radar2.org"
   },
@@ -367,7 +352,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app.",
     "contactLabel": "hello@fifteenjugglers.com",
     "contactHref": "mailto:hello@fifteenjugglers.com"
   },
@@ -379,7 +363,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as PC software.",
     "contactLabel": "Xastir discussions",
     "contactHref": "https://github.com/Xastir/Xastir/discussions"
   },
@@ -403,7 +386,6 @@
     "uses": true,
     "publishes": false,
     "tocall": null,
-    "publisherNote": "Listed on the wiki as a live app.",
     "contactLabel": "indyflyersoft@gmail.com",
     "contactHref": "mailto:indyflyersoft@gmail.com"
   },
