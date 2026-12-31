@@ -112,7 +112,6 @@ Yes. Some community members and companies have offered ready-made OGN trackers. 
 | Supplier or project | Notes |
 | --- | --- |
 | [ibisek.com / OGN Cube](https://ogn.ibisek.com/index.php/en) | Ready-made OGN Cube tracker family; check current availability. |
-| [Soartronic](http://www.soartronic.net/) | Historical supplier link; verify current availability. |
 | [Avionix Engineering OGN/IGC Tracker](https://www.avionix-shop.eu/product/14989635/ogn-igc-tracker) | Commercial tracker; check current product page and stock status. |
 | *Please add your site/contact here if you are offering ready-to-buy OGN Trackers* |  |
 
@@ -139,7 +138,7 @@ See [OGN tracker FAQ](/pilots/trackers/).
 
 - Give ATCO's tools to hijack drone which is seen in unauthorized airspace and send it a command / vector to remove such airspace ( and / or descend )
 
-- There are FLARM modules (emitters) which can be used by [FLARM Pulse](http://flarm.com/solutions/for-organizations/uav-drone-operators)
+- [FLARM modules](https://www.flarm.com/en/integration/atom-system-on-chip/) can be integrated into UAVs.
 
 
 ### OGN-Tracker Frequently Asked Questions
@@ -179,3 +178,12 @@ Any NMEA capable GPS receiver can be used.
 In place of the GPS reciever MAVlink port of an drone can be used to provide position and other information to the OGN-Tracker to transmit.
 
 ## Software
+
+| Project | Overview | Protocols |
+| --- | --- | --- |
+| [ogn-tracker](https://github.com/pjalocha/ogn-tracker) | OGN tracker firmware for ESP32 and other supported modules. | OGN, ADS-L and FANET transmission; OGN tracker reception. |
+| [GATAS](https://github.com/gatasConspicuity/gatas) | Electronic conspicuity firmware aimed at general aviation. | OGN, FLARM, ADS-L and FANET (transmit and receive); ADS-B. |
+| [SoftRF by Moshe Braner](https://github.com/moshe-braner/SoftRF) | A SoftRF version for DIY tracking and traffic awareness. | OGN, FLARM, ADS-L, FANET and PilotAware; ADS-B reception with supported hardware. |
+| [GxAirCom](https://github.com/gereic/GXAirCom) | DIY tracking, variometer and messaging firmware. | FANET and FLARM; can forward FANET data to OGN as a ground station. |
+
+Available protocols and transmit or receive support depend on the hardware, firmware version and configuration. Check each project's documentation for details.
