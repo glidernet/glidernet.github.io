@@ -181,9 +181,9 @@ In place of the GPS reciever MAVlink port of an drone can be used to provide pos
 
 | Project | Overview | Protocols |
 | --- | --- | --- |
+| [ogn-tracker](https://github.com/pjalocha/ogn-tracker) | OGN tracker firmware for ESP32 and other supported modules. | OGN, ADS-L and FANET transmission; OGN tracker reception. |
 | [GATAS](https://github.com/gatasConspicuity/gatas) | Electronic conspicuity firmware aimed at general aviation. | OGN, FLARM, ADS-L and FANET (transmit and receive); ADS-B. |
 | [SoftRF by Moshe Braner](https://github.com/moshe-braner/SoftRF) | A SoftRF version for DIY tracking and traffic awareness. | OGN, FLARM, ADS-L, FANET and PilotAware; ADS-B reception with supported hardware. |
-| [ogn-tracker](https://github.com/pjalocha/ogn-tracker) | OGN tracker firmware for ESP32 and other supported modules. | OGN, ADS-L and FANET transmission; OGN tracker reception. |
 | [GxAirCom](https://github.com/gereic/GXAirCom) | DIY tracking, variometer and messaging firmware. | FANET and FLARM; can forward FANET data to OGN as a ground station. |
 
 Available protocols and transmit or receive support depend on the hardware, firmware version and configuration. Check each project's documentation for details.
