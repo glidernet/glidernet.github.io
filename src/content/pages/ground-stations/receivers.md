@@ -32,6 +32,7 @@ An up-to-date map with all OGN receivers can be seen in the [OGN range tool](htt
   <li><a href="/ground-stations/receivers/finland/">Finland</a></li>
   <li><a href="/ground-stations/receivers/france/">France</a></li>
   <li><a href="/ground-stations/receivers/germany/">Germany</a></li>
+  <li><a href="/ground-stations/receivers/greece/">Greece</a></li>
   <li><a href="/ground-stations/receivers/hungary/">Hungary</a></li>
   <li><a href="/ground-stations/receivers/iceland/">Iceland</a></li>
   <li><a href="/ground-stations/receivers/india/">India</a></li>
