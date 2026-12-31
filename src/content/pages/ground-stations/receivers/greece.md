@@ -19,4 +19,4 @@ breadcrumb:
 
 | No. | Name | Description | Photo | Status | Contact |
 | --- | --- | --- | --- | --- | --- |
-|  | [EdessaGR](https://range.onglide.com/?station=EdessaGR) | Raspberry Pi 3 B+ running rtlsdr-ogn at Edessa airfield, Panagitsa, near Edessa (40.8418° N, 21.8246° E, 635 m) |  | [<img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EdessaGR" alt="Status for EdessaGR" loading="lazy" />](https://range.onglide.com/?station=EdessaGR) |  |
+|  | [EdessaGR](https://range.onglide.com/?station=EdessaGR) | Raspberry Pi 3 B+ running rtlsdr-ogn at Edessa airfield, Panagitsa, near Edessa (40.8418° N, 21.8246° E, 635 m) |  | [<img class="receiver-status" src="https://glidertracking.fai.org/availability.php?station=EdessaGR" alt="Status for EdessaGR" loading="lazy" />](https://range.onglide.com/?station=EdessaGR) | [Thanos](mailto:thanos.papantonopoulos@gmail.com?subject=OGN%20receiver:%20EdessaGR) |
